@@ -21,6 +21,8 @@ entries=(
   "Figures/manuscript/site_context_usgs.png|figures/ch03-environ/site_context_usgs.png|eeef68672852e4a5362455147b84212ca5bd28d02f9774bb40bdc2a495dc8d8c|eeef68672852e4a5362455147b84212ca5bd28d02f9774bb40bdc2a495dc8d8c"
   "Figures/manuscript/predictive_synthesis_2022_12_25.pdf|figures/ch03-environ/predictive_synthesis_2022_12_25.pdf|48fc5c19a82454783826f1750676c4461ec6e648f1d11fd44774dd8a76dba9eb|48fc5c19a82454783826f1750676c4461ec6e648f1d11fd44774dd8a76dba9eb"
   "Figures/manuscript/no_refit_quantile_reliability.png|figures/ch03-environ/no_refit_quantile_reliability.png|c0097bd2684b17565c328871d08c3b0ee7117cf2be3d5fb9833906f885e8d4e6|c0097bd2684b17565c328871d08c3b0ee7117cf2be3d5fb9833906f885e8d4e6"
+  "Figures/manuscript/historical_summary_dry_period.png|figures/ch03-environ/historical_summary_dry_period.png|5e89ea1cd49566adfd8b27cef10723d4babf834178ae8e770bef3996e5e57a78|5e89ea1cd49566adfd8b27cef10723d4babf834178ae8e770bef3996e5e57a78"
+  "Figures/manuscript/historical_summary_wet_period.png|figures/ch03-environ/historical_summary_wet_period.png|c81b3cc77c9a230ac1bfa94430a4820e8046b3eb1bdf730a76de2a624a5f18c4|c81b3cc77c9a230ac1bfa94430a4820e8046b3eb1bdf730a76de2a624a5f18c4"
   "tables/compact_publication/main_quantile_loss.tex|tables/ch03-environ/corrected3/main_quantile_loss.tex|7c1a3c228a745a4c1770eac7f3aa70b7333395b6ef750b2c4deacfbdd667a5b7|7c1a3c228a745a4c1770eac7f3aa70b7333395b6ef750b2c4deacfbdd667a5b7"
   "tables/compact_publication/si_origin_crps.tex|tables/ch03-environ/corrected3/si_origin_crps.tex|7788901838b02db4605c4bd9fc3fae8f98b4e53882df09a0de6f115e81483bb4|7788901838b02db4605c4bd9fc3fae8f98b4e53882df09a0de6f115e81483bb4"
   "tables/compact_publication/si_component_comparison.tex|tables/ch03-environ/corrected3/si_component_comparison.tex|e30b9dd76cfe68320f8128a4d9bd746747a8c4addd43b1db4e86f9494351e266|e30b9dd76cfe68320f8128a4d9bd746747a8c4addd43b1db4e86f9494351e266"
@@ -96,3 +98,55 @@ if [[ "$actual_calibration_destination_sha256" != "$calibration_destination_sha2
   exit 1
 fi
 echo "$calibration_destination  $actual_calibration_destination_sha256 (verified thesis adaptation)"
+
+# The fitted-parameter tables are readable dissertation projections of the
+# authoritative selected-fit CSVs. Verify every rounded median and interval
+# endpoint without making the dissertation build depend on an external clone.
+parameter_entries=(
+  "gamma|artifacts/representative_selected_model_2022_12_25/gamma_summary.csv|tables/ch03-environ/corrected3/appendix_gamma_summary.tex|def2439211e9db70077da9b6bca9c8cb4d375615c6d7c4d6c8121ae0f9c4bf59|4de12b2fd81b5894cd2829d92ee0d2e060d1caad910dcded0d4fc7071ee258e4"
+  "sigma|artifacts/representative_selected_model_2022_12_25/sigma_summary.csv|tables/ch03-environ/corrected3/appendix_sigma_summary.tex|9c914511690ad29fc5d7e6b86cabc41792f58c35efaf07eba7b6c8fca965f910|171770288e8eaf56459fb9059981dcb9fb9cc0d656ed7ab6e3191dec854ff63a"
+)
+
+for entry in "${parameter_entries[@]}"; do
+  IFS='|' read -r parameter source_path destination source_sha256 destination_sha256 <<< "$entry"
+  source_csv="$temporary_dir/${parameter}_summary.csv"
+  git -C "$source_repo" show "${source_commit}:${source_path}" > "$source_csv"
+  actual_source_sha256=$(sha256sum "$source_csv" | awk '{print $1}')
+  if [[ "$actual_source_sha256" != "$source_sha256" ]]; then
+    echo "hash mismatch for $source_path" >&2
+    exit 1
+  fi
+  actual_destination_sha256=$(sha256sum "$project_root/$destination" | awk '{print $1}')
+  if [[ "$actual_destination_sha256" != "$destination_sha256" ]]; then
+    echo "destination hash mismatch for $destination" >&2
+    exit 1
+  fi
+  python3.11 - "$source_csv" "$project_root/$destination" <<'PY'
+import csv
+import sys
+from pathlib import Path
+
+source = Path(sys.argv[1])
+destination = Path(sys.argv[2])
+rows = list(csv.DictReader(source.open(encoding="utf-8")))
+if len(rows) != 21:
+    raise SystemExit(f"expected 21 parameter rows in {source}, found {len(rows)}")
+text = destination.read_text(encoding="utf-8")
+for quantile in (5, 20, 35, 50, 65, 80, 95):
+    for source_name in ("USGS", "GLOFAS", "NWS"):
+        row = next(
+            item
+            for item in rows
+            if int(item["quantile"]) == quantile and item["source"] == source_name
+        )
+        expected = (
+            f"${float(row['center']):.4f}$\\\\"
+            f"$[{float(row['q2_5']):.4f},\\ {float(row['q97_5']):.4f}]$"
+        )
+        if expected not in text:
+            raise SystemExit(
+                f"missing rounded {row['stat']} entry for {source_name} at {quantile}"
+            )
+PY
+  echo "$destination  $actual_destination_sha256 (verified 21-row thesis projection)"
+done

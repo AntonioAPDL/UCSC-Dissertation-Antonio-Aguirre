@@ -6,6 +6,22 @@
   "production_pdf_status": "UNTAGGED_BASELINE_NOT_ACCESSIBILITY_CONFORMANT",
   "graphics": [
     {
+      "source_path": "appendices/c-hydrology-technical.tex",
+      "graphic": "figures/ch03-environ/historical_summary_dry_period.png",
+      "figure_label": "env:fig:fitted-quantile-trajectories",
+      "alt_text": "Two vertically arranged historical time-series panels show fitted USGS gauge quantile locations from the selected exAL-M-T1 model. The upper panel covers 2012 through 2016 and the lower panel covers 2017 through 2019. In each panel, black points and lines show observed transformed discharge; red, green, and blue curves and faint bands show the fitted 0.05, 0.50, and 0.95 quantile locations and their central 95 percent variational credible bands. Gray dashed horizontal lines give current-rating minor and major operational magnitude references.",
+      "description_source": "figalt",
+      "status": "REVIEWED"
+    },
+    {
+      "source_path": "appendices/c-hydrology-technical.tex",
+      "graphic": "figures/ch03-environ/historical_summary_wet_period.png",
+      "figure_label": "env:fig:fitted-quantile-trajectories",
+      "alt_text": "Two vertically arranged historical time-series panels show fitted USGS gauge quantile locations from the selected exAL-M-T1 model. The upper panel covers 2012 through 2016 and the lower panel covers 2017 through 2019. In each panel, black points and lines show observed transformed discharge; red, green, and blue curves and faint bands show the fitted 0.05, 0.50, and 0.95 quantile locations and their central 95 percent variational credible bands. Gray dashed horizontal lines give current-rating minor and major operational magnitude references.",
+      "description_source": "figalt",
+      "status": "REVIEWED"
+    },
+    {
       "source_path": "chapters/02-research-a.tex",
       "graphic": "figures/ch02-exdqlm/ex1quants.png",
       "figure_label": "exd:fig:ex1quants",

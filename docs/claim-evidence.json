@@ -512,6 +512,45 @@
       "qualification": "This is a selected high-flow origin. The exAL-M-T1 comparison changes the complete information set and does not isolate the effect of any one source channel.",
       "dissertation_disposition": "Figure 2.2 and the paired gauge-based/source-inclusive discussion; all-origin context retained in Table B.1",
       "editorial_evidence": "docs/post-defense-river-comparison-20261203.md"
+    },
+    {
+      "id": "ART-ENV-008",
+      "classification": "empirical_result",
+      "claim": "For the selected December 25, 2022 exAL-M-T1 fit, the central 95% variational credible intervals for all 21 source-specific shape parameters exclude zero, with source-dependent changes in sign across the seven fitted probability levels.",
+      "source_id": "SRC-ENVIRON",
+      "commit": "c0bfccaa7cec698c016626ee30187f18a56d495c",
+      "source_path": "artifacts/representative_selected_model_2022_12_25/gamma_summary.csv",
+      "locator": "all 21 rows; quantiles 5, 20, 35, 50, 65, 80, and 95 for USGS, GLOFAS, and NWS",
+      "evidence_level": "E2",
+      "verification_status": "all medians and interval endpoints checked against the fixed CSV and the four-decimal thesis projection",
+      "qualification": "The intervals arise from one selected variational fit. The admissible range of gamma depends on the probability level, and exclusion of zero does not establish uniform forecast improvement or frequentist coverage.",
+      "dissertation_disposition": "concise Chapter 2 interpretation with exact summaries in Appendix B"
+    },
+    {
+      "id": "ART-ENV-009",
+      "classification": "empirical_result",
+      "claim": "For the same selected fit, the GloFAS working-likelihood scale is smaller than the corresponding USGS and NWS scales at all seven fitted probability levels, and each source has larger fitted scale at central or moderately upper levels than at the two reported extremes.",
+      "source_id": "SRC-ENVIRON",
+      "commit": "c0bfccaa7cec698c016626ee30187f18a56d495c",
+      "source_path": "artifacts/representative_selected_model_2022_12_25/sigma_summary.csv",
+      "locator": "all 21 rows; quantiles 5, 20, 35, 50, 65, 80, and 95 for USGS, GLOFAS, and NWS",
+      "evidence_level": "E2",
+      "verification_status": "all medians and interval endpoints checked against the fixed CSV and the four-decimal thesis projection",
+      "qualification": "Sigma is the scale of the working quantile likelihood, not a predictive standard deviation or a complete measure of forecast uncertainty.",
+      "dissertation_disposition": "concise Chapter 2 interpretation with exact summaries in Appendix B"
+    },
+    {
+      "id": "ART-ENV-010",
+      "classification": "empirical_result",
+      "claim": "The selected-fit historical gauge diagnostics display recurring within-year variation and increased separation among the fitted 0.05, 0.50, and 0.95 quantile locations around high-flow episodes in the 2012--2016 and 2017--2019 windows.",
+      "source_id": "SRC-ENVIRON",
+      "commit": "c0bfccaa7cec698c016626ee30187f18a56d495c",
+      "source_path": "Figures/manuscript/historical_summary_dry_period.png",
+      "locator": "paired with Figures/manuscript/historical_summary_wet_period.png; selected exAL-M-T1 historical quantile diagnostics",
+      "evidence_level": "E2",
+      "verification_status": "both thesis images match the authoritative Corrected-3 manuscript images byte for byte and were visually inspected",
+      "qualification": "The curves are total fitted gauge quantile locations that combine shared, discrepancy, and transfer terms; they do not identify the contribution of an individual latent component and are not forecast-validation evidence.",
+      "dissertation_disposition": "one combined supporting figure in Appendix B"
     }
   ]
 }

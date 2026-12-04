@@ -1,0 +1,27 @@
+\begin{table}[!htbp]
+\centering
+\begin{threeparttable}
+\caption{Source-specific exAL shape summaries at the December 25, 2022 origin}
+\label{env:tab:selected-gamma-summary}
+\begin{tabularx}{\textwidth}{@{}l*{3}{>{\centering\arraybackslash}X}@{}}
+\toprule
+$p_0$ & USGS & GloFAS & NWS \\
+\midrule
+0.05 & \shortstack{$0.8452$\\$[0.8306,\ 0.8588]$} & \shortstack{$0.9750$\\$[0.9603,\ 0.9892]$} & \shortstack{$0.4812$\\$[0.4704,\ 0.4926]$} \\
+0.20 & \shortstack{$0.0942$\\$[0.0819,\ 0.1070]$} & \shortstack{$0.3354$\\$[0.3220,\ 0.3488]$} & \shortstack{$-0.0067$\\$[-0.0092,\ -0.0041]$} \\
+0.35 & \shortstack{$-0.0276$\\$[-0.0330,\ -0.0223]$} & \shortstack{$0.1622$\\$[0.1524,\ 0.1724]$} & \shortstack{$-0.0428$\\$[-0.0471,\ -0.0384]$} \\
+0.50 & \shortstack{$-0.1320$\\$[-0.1401,\ -0.1232]$} & \shortstack{$0.0634$\\$[0.0567,\ 0.0705]$} & \shortstack{$-0.1325$\\$[-0.1394,\ -0.1252]$} \\
+0.65 & \shortstack{$-0.3107$\\$[-0.3224,\ -0.2985]$} & \shortstack{$0.0198$\\$[0.0151,\ 0.0247]$} & \shortstack{$-0.2708$\\$[-0.2807,\ -0.2603]$} \\
+0.80 & \shortstack{$-0.6854$\\$[-0.7027,\ -0.6683]$} & \shortstack{$-0.0510$\\$[-0.0620,\ -0.0405]$} & \shortstack{$-0.4972$\\$[-0.5112,\ -0.4828]$} \\
+0.95 & \shortstack{$-2.1380$\\$[-2.1679,\ -2.1081]$} & \shortstack{$-0.7278$\\$[-0.7397,\ -0.7163]$} & \shortstack{$-1.4920$\\$[-1.5126,\ -1.4705]$} \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}
+\item \textit{Note:} Each cell gives the variational posterior median of
+$\gamma^s(p_0)$ and, beneath it, the central 95\% variational credible
+interval. The summaries concern the selected exAL-M-T1 fit at the December
+25, 2022 origin. The admissible range of $\gamma^s(p_0)$ depends on $p_0$;
+$\gamma^s(p_0)=0$ gives the AL working likelihood.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

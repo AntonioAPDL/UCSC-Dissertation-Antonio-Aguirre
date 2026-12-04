@@ -1,11 +1,14 @@
 \chapter{Technical details and supplementary results for hydrologic synthesis}
 \label{app:hydrology-technical}
 
+\begin{advisorrevision}
 This appendix retains the definitions needed to reproduce the construction in
-Chapter~\ref{ch:research-b} and three tables needed to assess its principal
-empirical claims. Complete origin-by-quantile losses, coefficient summaries,
-forecast panels, and additional numerical diagnostics are available in the
+Chapter~\ref{ch:research-b}, selected tables needed to assess its principal
+empirical claims, and one fitted-quantile display. Complete
+origin-by-quantile losses, remaining coefficient and state summaries, forecast
+panels, and additional numerical diagnostics are available in the
 reproducibility materials \citep{env-deleon2026sanlorenzo_reproducibility}.
+\end{advisorrevision}
 
 % migration-id: MIG-CH03-02
 \section{Additional forecast evidence}
@@ -43,6 +46,59 @@ the extreme-tail sensitivity of N-M-T1 and exAL-M-T0.
 \footnotesize
 \input{tables/ch03-environ/corrected3/si_discharge_score.tex}
 \endgroup
+
+\begin{advisorrevision}
+\section{Source-specific exAL parameter summaries}
+\label{env:app:sourceparams}
+
+The following summaries concern the selected exAL-M-T1 fit at the December
+25, 2022 forecast origin. Tables~\ref{env:tab:selected-gamma-summary}
+and~\ref{env:tab:selected-sigma-summary} report approximate posterior
+summaries from the variational fit; they are not all-origin performance
+comparisons.
+\end{advisorrevision}
+
+\begin{advisorrevision}
+\input{tables/ch03-environ/corrected3/appendix_gamma_summary.tex}
+\end{advisorrevision}
+
+\begin{advisorrevision}
+\input{tables/ch03-environ/corrected3/appendix_sigma_summary.tex}
+\end{advisorrevision}
+
+\begin{advisorrevision}
+Figure~\ref{env:fig:fitted-quantile-trajectories} places the fitted gauge
+quantiles in two hydrologically distinct periods. The displayed locations
+combine all state and transfer terms in the selected model and do not isolate
+the contribution of any one component.
+
+\begin{figure}[!htbp]
+\centering
+\figalt{Two vertically arranged historical time-series panels show fitted
+USGS gauge quantile locations from the selected exAL-M-T1 model. The upper
+panel covers 2012 through 2016 and the lower panel covers 2017 through 2019.
+In each panel, black points and lines show observed transformed discharge;
+red, green, and blue curves and faint bands show the fitted 0.05, 0.50, and
+0.95 quantile locations and their central 95 percent variational credible
+bands. Gray dashed horizontal lines give current-rating minor and major
+operational magnitude references.}
+\includegraphics[width=0.96\textwidth]{figures/ch03-environ/historical_summary_dry_period.png}
+
+\vspace{0.5em}
+
+\includegraphics[width=0.96\textwidth]{figures/ch03-environ/historical_summary_wet_period.png}
+\caption[Fitted gauge quantiles in drier and wetter periods]{Fitted USGS gauge
+quantile locations from the selected exAL-M-T1 model for 2012--2016 (top) and
+2017--2019 (bottom), on the $\log(1+x)$ scale with $x$ in $\mathrm{m}^3/\mathrm{s}$.
+Black points and lines are observed discharge; red, green, and blue denote the
+0.05, 0.50, and 0.95 fitted quantile locations, with faint central 95\%
+variational credible bands. The dashed lines are approximate current-rating
+discharge equivalents for the NWS minor and major stage categories at the
+gauge; they provide operational magnitude references rather than historical
+stage classifications.}
+\label{env:fig:fitted-quantile-trajectories}
+\end{figure}
+\end{advisorrevision}
 
 \section{State construction}
 

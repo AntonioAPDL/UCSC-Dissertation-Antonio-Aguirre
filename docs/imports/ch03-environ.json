@@ -73,6 +73,20 @@
         "handling": "byte-for-byte copy of the authoritative manuscript display"
       },
       {
+        "source_path": "Figures/manuscript/historical_summary_dry_period.png",
+        "destination": "figures/ch03-environ/historical_summary_dry_period.png",
+        "source_sha256": "5e89ea1cd49566adfd8b27cef10723d4babf834178ae8e770bef3996e5e57a78",
+        "destination_sha256": "5e89ea1cd49566adfd8b27cef10723d4babf834178ae8e770bef3996e5e57a78",
+        "handling": "byte-for-byte copy of the authoritative selected-fit dry-period diagnostic"
+      },
+      {
+        "source_path": "Figures/manuscript/historical_summary_wet_period.png",
+        "destination": "figures/ch03-environ/historical_summary_wet_period.png",
+        "source_sha256": "c81b3cc77c9a230ac1bfa94430a4820e8046b3eb1bdf730a76de2a624a5f18c4",
+        "destination_sha256": "c81b3cc77c9a230ac1bfa94430a4820e8046b3eb1bdf730a76de2a624a5f18c4",
+        "handling": "byte-for-byte copy of the authoritative selected-fit wet-period diagnostic"
+      },
+      {
         "source_path": "tables/compact_publication/main_aggregate.tex",
         "destination": "tables/ch03-environ/corrected3/main_aggregate.tex",
         "source_sha256": "794bd770af9e8628513f70943cd7f991535673f7905edcc793ecacc0a979f991",
@@ -113,6 +127,20 @@
         "source_sha256": "cefddc0abfb2a78f058ced16ae3a28c155c158616494e12c710dbcd833d9af80",
         "destination_sha256": "21b101ee9562877fb77834723a11607c7e444c74f4a3365b2a4a2bf33dcac66e",
         "handling": "layout-normalized dissertation projection; values, labels, caption, and notes unchanged"
+      },
+      {
+        "source_path": "artifacts/representative_selected_model_2022_12_25/gamma_summary.csv",
+        "destination": "tables/ch03-environ/corrected3/appendix_gamma_summary.tex",
+        "source_sha256": "def2439211e9db70077da9b6bca9c8cb4d375615c6d7c4d6c8121ae0f9c4bf59",
+        "destination_sha256": "4de12b2fd81b5894cd2829d92ee0d2e060d1caad910dcded0d4fc7071ee258e4",
+        "handling": "readable thesis table derived from the authoritative 21-row CSV; medians and interval endpoints are rounded to four decimal places"
+      },
+      {
+        "source_path": "artifacts/representative_selected_model_2022_12_25/sigma_summary.csv",
+        "destination": "tables/ch03-environ/corrected3/appendix_sigma_summary.tex",
+        "source_sha256": "9c914511690ad29fc5d7e6b86cabc41792f58c35efaf07eba7b6c8fca965f910",
+        "destination_sha256": "171770288e8eaf56459fb9059981dcb9fb9cc0d656ed7ab6e3191dec854ff63a",
+        "handling": "readable thesis table derived from the authoritative 21-row CSV; medians and interval endpoints are rounded to four decimal places"
       }
     ],
     "derived_displays": [

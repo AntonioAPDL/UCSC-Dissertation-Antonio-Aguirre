@@ -92,9 +92,37 @@ def validate(input_root: Path | None = None, require_complete: bool = False) -> 
                 raise SystemExit(f"author input hash mismatch: {path.name}")
 
     display = json.loads((ROOT / "docs/display-ledger.json").read_text(encoding="utf-8"))
-    dispositions = Counter(record["disposition"] for record in display["records"])
-    if len(display["records"]) != 36 or dispositions != Counter({"KEEP": 34, "OMIT": 2}):
-        raise SystemExit("display ledger must retain 36 records: 34 KEEP and 2 OMIT")
+    records = display["records"]
+    ids = [record["id"] for record in records]
+    if len(ids) != len(set(ids)):
+        raise SystemExit("display ledger contains duplicate IDs")
+    required_postbaseline = {
+        "env:fig:gauge-based-forecasts",
+        "env:fig:fitted-quantile-trajectories",
+        "env:tab:selected-gamma-summary",
+        "env:tab:selected-sigma-summary",
+    }
+    missing = sorted(required_postbaseline - set(ids))
+    if missing:
+        raise SystemExit("post-baseline displays are missing: " + ", ".join(missing))
+    dispositions = Counter(record["disposition"] for record in records)
+    minimum_records = baseline["protected_counts"]["display_records"] + len(required_postbaseline)
+    minimum_keep = baseline["protected_counts"]["display_keep"] + len(required_postbaseline)
+    expected_omit = {
+        "rqr2026:fig:mean-tilt-cf-anchors",
+        "rqr2026:tab:mean-tilt-cf-mini-study",
+    }
+    actual_omit = {record["id"] for record in records if record["disposition"] == "OMIT"}
+    if (
+        len(records) < minimum_records
+        or dispositions["KEEP"] < minimum_keep
+        or actual_omit != expected_omit
+        or set(dispositions) - {"KEEP", "OMIT"}
+    ):
+        raise SystemExit(
+            "display ledger must preserve the author-comment baseline, approved "
+            "post-baseline displays, and the two historical OMIT decisions"
+        )
 
     if complete:
         active_text = "\n".join(

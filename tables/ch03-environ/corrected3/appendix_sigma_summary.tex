@@ -1,0 +1,27 @@
+\begin{table}[!htbp]
+\centering
+\begin{threeparttable}
+\caption{Source-specific exAL scale summaries at the December 25, 2022 origin}
+\label{env:tab:selected-sigma-summary}
+\begin{tabularx}{\textwidth}{@{}l*{3}{>{\centering\arraybackslash}X}@{}}
+\toprule
+$p_0$ & USGS & GloFAS & NWS \\
+\midrule
+0.05 & \shortstack{$0.0292$\\$[0.0288,\ 0.0296]$} & \shortstack{$0.0208$\\$[0.0205,\ 0.0210]$} & \shortstack{$0.0283$\\$[0.0279,\ 0.0287]$} \\
+0.20 & \shortstack{$0.0587$\\$[0.0579,\ 0.0595]$} & \shortstack{$0.0395$\\$[0.0390,\ 0.0400]$} & \shortstack{$0.0657$\\$[0.0648,\ 0.0666]$} \\
+0.35 & \shortstack{$0.0752$\\$[0.0741,\ 0.0762]$} & \shortstack{$0.0483$\\$[0.0477,\ 0.0490]$} & \shortstack{$0.0935$\\$[0.0922,\ 0.0950]$} \\
+0.50 & \shortstack{$0.0807$\\$[0.0796,\ 0.0819]$} & \shortstack{$0.0525$\\$[0.0519,\ 0.0532]$} & \shortstack{$0.1069$\\$[0.1053,\ 0.1084]$} \\
+0.65 & \shortstack{$0.0769$\\$[0.0758,\ 0.0780]$} & \shortstack{$0.0532$\\$[0.0525,\ 0.0539]$} & \shortstack{$0.1078$\\$[0.1063,\ 0.1093]$} \\
+0.80 & \shortstack{$0.0677$\\$[0.0668,\ 0.0686]$} & \shortstack{$0.0442$\\$[0.0435,\ 0.0447]$} & \shortstack{$0.0946$\\$[0.0934,\ 0.0958]$} \\
+0.95 & \shortstack{$0.0463$\\$[0.0458,\ 0.0468]$} & \shortstack{$0.0232$\\$[0.0229,\ 0.0235]$} & \shortstack{$0.0560$\\$[0.0553,\ 0.0567]$} \\
+\bottomrule
+\end{tabularx}
+\begin{tablenotes}
+\item \textit{Note:} Each cell gives the variational posterior median of
+$\sigma^s(p_0)$ and, beneath it, the central 95\% variational credible
+interval for the selected exAL-M-T1 fit at the December 25, 2022 origin.
+The parameter is the scale of a working quantile likelihood, not a predictive
+standard deviation.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

@@ -47,10 +47,36 @@ class StructureValidationTests(unittest.TestCase):
         dispositions = {
             record["id"]: record["disposition"] for record in refreshed["records"]
         }
-        self.assertEqual(36, len(refreshed["records"]))
+        self.assertGreaterEqual(len(refreshed["records"]), 39)
         self.assertEqual("KEEP", dispositions["env:fig:gauge-based-forecasts"])
+        self.assertEqual("KEEP", dispositions["env:fig:fitted-quantile-trajectories"])
+        self.assertEqual("KEEP", dispositions["env:tab:selected-gamma-summary"])
+        self.assertEqual("KEEP", dispositions["env:tab:selected-sigma-summary"])
         self.assertEqual("OMIT", dispositions["rqr2026:fig:mean-tilt-cf-anchors"])
         self.assertEqual("OMIT", dispositions["rqr2026:tab:mean-tilt-cf-mini-study"])
+
+    def test_river_fitted_interpretation_is_selective_and_qualified(self):
+        chapter = (ROOT / "chapters/03-research-b.tex").read_text(encoding="utf-8")
+        appendix = (ROOT / "appendices/c-hydrology-technical.tex").read_text(
+            encoding="utf-8"
+        )
+        gamma = (
+            ROOT / "tables/ch03-environ/corrected3/appendix_gamma_summary.tex"
+        ).read_text(encoding="utf-8")
+        sigma = (
+            ROOT / "tables/ch03-environ/corrected3/appendix_sigma_summary.tex"
+        ).read_text(encoding="utf-8")
+
+        self.assertIn(r"The AL working likelihood is recovered at", chapter)
+        self.assertIn(r"not predictive standard deviations", chapter)
+        self.assertIn(r"rather than a decomposition into individual", chapter)
+        self.assertIn(r"\label{env:app:sourceparams}", appendix)
+        self.assertIn(r"\label{env:fig:fitted-quantile-trajectories}", appendix)
+        self.assertNotIn("resizebox", gamma)
+        self.assertNotIn("resizebox", sigma)
+        self.assertEqual(21, gamma.count(r"\shortstack"))
+        self.assertEqual(21, sigma.count(r"\shortstack"))
+        self.assertNotIn("historical_component_80month", appendix)
 
     def test_active_graph_contains_scientific_appendices_not_demo(self):
         files, _ = MODULE.active_tex_files()

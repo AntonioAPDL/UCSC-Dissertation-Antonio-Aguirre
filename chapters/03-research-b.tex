@@ -154,7 +154,8 @@ env-sriram2013theoretical}. We use the extended asymmetric Laplace (exAL)
 distribution, $\operatorname{exAL}_{p_0}(\mu,\sigma,\gamma)$, developed by
 \citet{exd-yan2025family}. Its location $\mu$ is the $p_0$-quantile,
 $\sigma>0$ controls scale, and $\gamma$ provides additional skewness
-flexibility. To preserve the specified quantile, $\gamma$ lies in an interval
+flexibility. \begin{advisorrevision}The AL working likelihood is recovered at
+$\gamma=0$.\end{advisorrevision} To preserve the specified quantile, $\gamma$ lies in an interval
 $(L_\gamma(p_0),U_\gamma(p_0))$ whose endpoints depend on $p_0$.
 Appendix~\ref{env:app:augmentation} gives the endpoints and the conditional
 Gaussian augmentation used in computation.
@@ -632,6 +633,40 @@ GloFAS/NWS, EMOS-GLOFAS, and seasonal climatology; the diagonal denotes
 nominal probabilities. NWS is available over eight days.}
 \label{env:fig:no-refit-reliability}
 \end{figure}
+
+\subsection{Fitted shape, scale, and quantile trajectories}
+\label{env:sec:fitted-interpretation}
+
+\begin{advisorrevision}
+Appendix~\ref{env:app:sourceparams} reports posterior medians and central 95\%
+variational credible intervals for the source-specific exAL shape and scale
+parameters in the exAL-M-T1 fit at the December 25, 2022 origin. All 21
+reported intervals for $\gamma^s(p_0)$ exclude zero. The intervals are
+positive for USGS at probabilities 0.05 and 0.20, for GloFAS through 0.65,
+and for NWS at 0.05; they are negative at the remaining reported levels for
+each source. Since the admissible range of $\gamma^s(p_0)$ depends on $p_0$,
+these sign changes are more directly comparable across levels than the raw
+magnitudes.
+
+The fitted scale $\sigma^s(p_0)$ is smaller for GloFAS than for USGS and NWS
+at all seven levels. For each source, the scale is larger at central or
+moderately upper levels than at 0.05 and 0.95. These are scales of the working
+quantile likelihoods, not predictive standard deviations. Together with the
+exclusion of $\gamma^s(p_0)=0$, they show that the selected fit uses the
+additional exAL shape flexibility. They do not imply uniform forecast gains:
+exAL-M-T1 has the smallest aggregate 28-day CRPS, while AL-M-T1 has smaller
+check loss at the three upper reported probabilities, smaller mean interval
+scores, and coverage closer to the nominal level.
+
+Figure~\ref{env:fig:fitted-quantile-trajectories} shows fitted 0.05, 0.50, and
+0.95 gauge quantile locations during the drier 2012--2016 period and the
+wetter 2017--2019 period. The trajectories display recurring within-year
+variation and greater quantile separation around high-flow episodes. Each
+curve combines the shared state, source-specific discrepancies, and transfer
+terms in the fitted observation quantile. The panels therefore describe the
+total fitted quantile structure rather than a decomposition into individual
+state components.
+\end{advisorrevision}
 
 \subsection{Component sensitivity and interpretation}
 \label{env:sec:interpretation}
