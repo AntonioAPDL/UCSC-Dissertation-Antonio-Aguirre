@@ -69,7 +69,7 @@ class StructureValidationTests(unittest.TestCase):
 
         self.assertIn(r"The AL working likelihood is recovered at", chapter)
         self.assertIn(r"not predictive standard deviations", chapter)
-        self.assertIn(r"rather than a decomposition into individual", chapter)
+        self.assertIn(r"rather than source-discrepancy trajectories", chapter)
         self.assertIn(r"\label{env:app:sourceparams}", appendix)
         self.assertIn(r"\label{env:fig:fitted-quantile-trajectories}", appendix)
         self.assertNotIn("resizebox", gamma)
@@ -77,6 +77,30 @@ class StructureValidationTests(unittest.TestCase):
         self.assertEqual(21, gamma.count(r"\shortstack"))
         self.assertEqual(21, sigma.count(r"\shortstack"))
         self.assertNotIn("historical_component_80month", appendix)
+
+    def test_river_discrepancy_is_a_source_location_difference(self):
+        chapter = (ROOT / "chapters/03-research-b.tex").read_text(encoding="utf-8")
+        evidence = json.loads(
+            (ROOT / "docs/claim-evidence.json").read_text(encoding="utf-8")
+        )
+        record = next(
+            item for item in evidence["records"] if item["id"] == "CLM-ENV-011"
+        )
+
+        self.assertIn(r"d^j_{p_0,t}", chapter)
+        self.assertIn(
+            r"=\mu^j_{p_0,t}-\mu^o_{p_0,t}",
+            chapter,
+        )
+        self.assertIn("but no source-discrepancy term", chapter)
+        self.assertIn("a realized product--gauge error nor a fixed additive bias", chapter)
+        self.assertNotIn(
+            "curve combines the shared state, source-specific discrepancies",
+            chapter,
+        )
+        self.assertEqual("definition_or_setup", record["classification"])
+        self.assertIn("gauge conditional-quantile target excludes", record["claim"])
+        self.assertIn("not a realized product--gauge error", record["qualification"])
 
     def test_river_forecast_figures_share_a_white_canvas_and_table_is_curated(self):
         renderer = (

@@ -219,17 +219,28 @@ y_T^{j,i}(k)
 \endgroup
 
 \begin{advisorrevision}
-The first three observation equations distinguish the gauge target from the
-retrospective and forecast products. Before the origin, paired values
-$y_t^o$ and $z_t^j$ inform the shared state $\boldsymbol\theta_t$ and the
-source discrepancy $\boldsymbol\delta_t^j$. At lead $k$, an issued member
-$y_T^{j,i}(k)$ enters source $j$ through the evolved discrepancy
-$\boldsymbol\delta_{T+k}^j$, whereas the conditional gauge quantile depends on
-$\boldsymbol\theta_{T+k}$ and $\zeta_{T+k}$ without a source-discrepancy term.
-The issued member therefore informs the common future river-flow state after
-accounting for the corresponding source's historical departure from the
-gauge. The discrepancy is a dynamic statistical component of the joint model,
-not a causal effect or a fixed additive bias.
+The observation equations distinguish the gauge target from the retrospective
+and forecast products.  For source $j$, define the aggregate discrepancy
+contribution at probability level $p_0$ as
+\[
+d^j_{p_0,t}
+=\mathbf F_t'\boldsymbol\delta_t^j
+=\mu^j_{p_0,t}-\mu^o_{p_0,t}.
+\]
+Thus, positive and negative values place the fitted source quantile location
+above and below, respectively, the fitted gauge quantile location on the
+transformed-discharge scale.  This time-varying latent difference is neither
+a realized product--gauge error nor a fixed additive bias, and it has no
+causal interpretation.
+
+Before the origin, paired values $y_t^o$ and $z_t^j$ inform the shared state
+$\boldsymbol\theta_t$ and source discrepancy $\boldsymbol\delta_t^j$.  At
+lead $k$, an issued member $y_T^{j,i}(k)$ enters source $j$ through the evolved
+discrepancy $\boldsymbol\delta_{T+k}^j$.  The member therefore informs the
+common future river-flow state after accounting for the corresponding
+source's historical departure from the gauge.  The forecast target remains
+$\mu^o_{p_0,T+k}$, which contains the shared state and transfer contribution
+but no source-discrepancy term.
 
 The remaining equations evolve the common river-flow state, the product
 discrepancies, and the transfer contribution. The transition $\mathbf G_t$ and
@@ -663,10 +674,11 @@ Figure~\ref{env:fig:fitted-quantile-trajectories} shows fitted 0.05, 0.50, and
 0.95 gauge quantile locations during the drier 2012--2016 period and the
 wetter 2017--2019 period. The trajectories display recurring within-year
 variation and greater quantile separation around high-flow episodes. Each
-curve combines the shared state, source-specific discrepancies, and transfer
-terms in the fitted observation quantile. The panels therefore describe the
-total fitted quantile structure rather than a decomposition into individual
-state components.
+curve combines the shared trend--seasonal state and transfer contribution in
+the fitted gauge quantile. Source-specific discrepancies instead enter the
+retrospective and forecast product equations. The panels therefore describe
+the fitted gauge quantiles rather than source-discrepancy trajectories or a
+decomposition into individual state components.
 \end{advisorrevision}
 
 \subsection{Component sensitivity and interpretation}

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "recorded_at": "2026-11-12",
+  "recorded_at": "2026-12-04",
   "evidence_scale": {
     "E0": "assertion only",
     "E1": "exact locator at an immutable snapshot",
@@ -549,8 +549,21 @@
       "locator": "paired with Figures/manuscript/historical_summary_wet_period.png; selected exAL-M-T1 historical quantile diagnostics",
       "evidence_level": "E2",
       "verification_status": "both thesis images match the authoritative Corrected-3 manuscript images byte for byte and were visually inspected",
-      "qualification": "The curves are total fitted gauge quantile locations that combine shared, discrepancy, and transfer terms; they do not identify the contribution of an individual latent component and are not forecast-validation evidence.",
+      "qualification": "The curves are fitted gauge quantile locations that combine the shared trend--seasonal state and transfer contribution. Source-specific discrepancies enter the product equations instead; the curves are neither discrepancy trajectories nor forecast-validation evidence.",
       "dissertation_disposition": "one combined supporting figure in Appendix B"
+    },
+    {
+      "id": "CLM-ENV-011",
+      "classification": "definition_or_setup",
+      "claim": "For source j and probability level p0, the aggregate discrepancy contribution is F_t' delta_t^j = mu^j_{p0,t} - mu^o_{p0,t}; the gauge conditional-quantile target excludes this source-specific term.",
+      "source_id": "SRC-ENVIRON",
+      "commit": "c0bfccaa7cec698c016626ee30187f18a56d495c",
+      "source_path": "wileyNJD-APA.tex",
+      "locator": "State-Space Model Specification, observation equations and paragraph defining the conditional gauge and source quantiles",
+      "evidence_level": "E2",
+      "verification_status": "the algebraic identity and channel roles were cross-checked against the fixed source equations and the dissertation state-space specification",
+      "qualification": "The discrepancy is a time-varying latent conditional-location difference on the transformed-discharge scale. It is not a realized product--gauge error, a fixed additive bias, or a causal effect.",
+      "dissertation_disposition": "mandatory Chapter 2 model interpretation; no discrepancy plot without current selected-fit trajectories and uncertainty summaries"
     }
   ]
 }

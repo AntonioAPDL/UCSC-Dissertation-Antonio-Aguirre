@@ -679,3 +679,18 @@ plotted or discussed in the figure-specific paragraph. The AL and exAL panels
 retain common dates, observations, axes, and interval definitions. The figure
 was reproduced twice from five hash-locked inputs; no fit, score, data source,
 or research repository changed.
+
+2026-12-04: At the author's direction, AI assistance implemented the bounded
+river discrepancy-interpretation revision. The fixed Corrected-3 observation
+equations were used to define the aggregate source contribution as the fitted
+source conditional-quantile location minus the fitted gauge location. The
+chapter now distinguishes that latent, time-varying difference from a realized
+error, fixed bias, causal effect, and gauge-equation component. The fitted
+gauge-trajectory paragraph and claim ledger were corrected consistently. No
+discrepancy plot was added because the current archive lacks complete
+selected-fit trajectories and uncertainty summaries; incomplete terminal
+diagnostics and unverified historical graphics remain excluded. No model,
+numerical result, figure, table, appendix unit, research source, or concurrent
+run changed. The 74-test fast gate, blue/black 198-page builds, identical
+extracted text, log and font checks, and inspection of physical pages 29--45
+passed.

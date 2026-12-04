@@ -1,5 +1,36 @@
 # Validation record
 
+## 2026-12-04 post-defense river discrepancy interpretation
+
+Chapter 2 now records the algebraic identity
+`F_t' delta_t^j = mu^j_{p0,t} - mu^o_{p0,t}` and the corresponding channel
+interpretation. The fitted-trajectory prose and `ART-ENV-010` record were
+corrected so that the gauge location contains the shared trend--seasonal state
+and transfer contribution, while source discrepancies enter the product
+equations. `CLM-ENV-011` records this boundary at the fixed Corrected-3 commit
+`c0bfccaa7cec698c016626ee30187f18a56d495c`. No incomplete terminal diagnostic
+or historical discrepancy graphic was activated.
+
+The complete fast gate passes all 74 tests and all source, style, provenance,
+advisor, import, structure, and dependency controls. The blue proof is
+`build/postdefense-river-discrepancy-blue/main.pdf`: 198 US-Letter pages,
+8,312,640 bytes, SHA-256
+`53b95dd79cfa706211cd6b14fcae84acb9aa38152047736596bf25c56aef8bcb`.
+The black comparison proof has 198 pages, 8,312,264 bytes, SHA-256
+`c0212e13e51e6310f7f89b1117a6dcd935ce7774b07465359998eb5887e2a7ea`.
+Their extracted layout text is byte-identical. Both logs have ten underfull and
+zero overfull notices and no blocking citation, reference, duplicate-label,
+rerun, emergency-stop, or fatal diagnostic. All 32 fonts are embedded and none
+is Type 3; the PDFs remain untagged.
+
+Physical pages 29--45 of the blue proof were reviewed for the equation,
+revision color, continued paragraph, headings, floats, tables, page breaks,
+and corrected fitted-trajectory paragraph. No layout defect was found. The
+complete scope and evidence are in
+`docs/post-defense-river-discrepancy-20261204.md`. This validation does not
+claim a scientific refit, independent Overleaf build, advisor approval, or
+remote publication.
+
 ## 2026-12-03 river-display consistency and Table B.3 curation
 
 The Figure 2.2 renderer now uses the white canvas, title/axis treatment, and

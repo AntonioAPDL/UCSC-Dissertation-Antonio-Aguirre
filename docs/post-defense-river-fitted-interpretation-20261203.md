@@ -62,9 +62,11 @@ variational fit at one forecast origin.
   the asymmetric-Laplace value of the shape parameter shows that the selected
   fit uses the extra exAL flexibility; it does not establish uniformly better
   forecast loss or calibration.
-- The dry/wet display represents total fitted observational-quantile
-  locations. It is not a decomposition of the shared state, source-specific
-  discrepancies, and transfer terms.
+- The dry/wet display represents fitted gauge quantile locations, which
+  combine the shared trend--seasonal state and transfer contribution. The
+  source-specific discrepancies enter the product equations instead, so the
+  display is neither a discrepancy trajectory nor a decomposition of the
+  individual state components.
 
 These qualifications connect the new summaries to the existing forecast
 evidence: exAL-M-T1 has the smallest aggregate 28-day CRPS, while AL-M-T1 has

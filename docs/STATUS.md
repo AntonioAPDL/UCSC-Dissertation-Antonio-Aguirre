@@ -1,5 +1,32 @@
 # Project status
 
+## 2026-12-04 post-defense river discrepancy interpretation
+
+The third currently authorized river-analysis point is implemented and locally
+validated on `post-defense/river-objective-20261203`. Chapter 2 now defines
+the aggregate source discrepancy
+`F_t' delta_t^j = mu^j_{p0,t} - mu^o_{p0,t}`, explains its retrospective and
+forecast roles, and keeps it distinct from a realized product--gauge error,
+fixed bias, or causal effect. The fitted dry/wet trajectory paragraph and its
+claim record now correctly state that gauge quantile locations combine the
+shared trend--seasonal state and transfer contribution; source discrepancies
+enter the product equations instead.
+
+No discrepancy plot was added. The fixed Corrected-3 archive does not retain
+complete selected-fit trajectories and uncertainty summaries, and the older
+historical graphics do not have current provenance. The proposed
+origin-specific quantile/Gaussian comparison and time-varying-shape note remain
+deferred at the author's direction. No model, numerical result, figure, table,
+appendix unit, research source, or concurrent run changed.
+
+All 74 fast-gate tests pass. The 198-page blue and black proofs have
+byte-identical extracted text, ten underfull and zero overfull notices, and no
+blocking TeX diagnostic. Physical pages 29--45 were reviewed after the local
+reflow. Exact evidence, exclusions, hashes, and checks are recorded in
+`docs/post-defense-river-discrepancy-20261204.md`. The review-color switch
+remains on. No push, merge, GitHub publication, Overleaf synchronization, or
+advisor circulation is included.
+
 ## 2026-12-03 river-display consistency and Table B.3 curation
 
 Figures 2.2 and 2.3 now use the same white background, core typography,
