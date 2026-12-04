@@ -1,5 +1,31 @@
 # Validation record
 
+## 2026-12-04 river chapter presentation pass
+
+Chapter 2 and Appendix B incorporate the author's prose cuts and the
+variational state projection. The four table notes and Figure B.1 headings
+were checked in the compiled document. The frozen Corrected-3 table inputs
+and numerical entries were verified, and the importer reproduced the four
+revised tables in an isolated copy.
+
+The full fast validation passed all 74 tests. Both proofs have 195 US-Letter
+pages, 32 embedded fonts, ten underfull notices, and zero overfull boxes or
+blocking reference, citation, or label diagnostics. The PDFs are untagged.
+
+- Blue proof: `build/postdefense-river-polish-blue-final/main.pdf`
+  (SHA-256 `7291f8e529b1d011e8a671add0e844f839b90da293da98d51b765bd6de1e8ab2`).
+- Black proof: `build/postdefense-river-polish-black-final/main.pdf`
+  (SHA-256 `e0d0557ce49ef8cacb87a7a93f2e310e9b2bb61b11185c9d327318f0740ef642`).
+- The extracted layout text is byte-identical
+  (SHA-256 `3d49f3fc8e35bcc0ac5f0bc4eedf62e466bb8c27cc8a9ead07fc2256fcdfecb7`).
+
+The Chapter 2 discrepancy definition is on printed page 17 and the Appendix
+B.3.2 projection is on printed page 142. The rendered review covered the
+December forecast figures, the revised table notes, the fitted-quantile
+headings, and the discrepancy and variational update equations. See
+`docs/post-defense-river-discrepancy-20261204.md` for the presentation changes
+and prior verification.
+
 ## 2026-12-04 post-defense river discrepancy interpretation
 
 Chapter 2 now records the algebraic identity
@@ -9,23 +35,33 @@ corrected so that the gauge location contains the shared trend--seasonal state
 and transfer contribution, while source discrepancies enter the product
 equations. `CLM-ENV-011` records this boundary at the fixed Corrected-3 commit
 `c0bfccaa7cec698c016626ee30187f18a56d495c`. No incomplete terminal diagnostic
-or historical discrepancy graphic was activated.
+or historical discrepancy graphic was activated. Appendix B gives the
+posterior mean and variance of the projected discrepancy from the smoothed
+state moments and distinguishes this latent quantity from an observed
+product--gauge difference.
 
 The complete fast gate passes all 74 tests and all source, style, provenance,
 advisor, import, structure, and dependency controls. The blue proof is
-`build/postdefense-river-discrepancy-blue/main.pdf`: 198 US-Letter pages,
-8,312,640 bytes, SHA-256
-`53b95dd79cfa706211cd6b14fcae84acb9aa38152047736596bf25c56aef8bcb`.
-The black comparison proof has 198 pages, 8,312,264 bytes, SHA-256
-`c0212e13e51e6310f7f89b1117a6dcd935ce7774b07465359998eb5887e2a7ea`.
-Their extracted layout text is byte-identical. Both logs have ten underfull and
-zero overfull notices and no blocking citation, reference, duplicate-label,
-rerun, emergency-stop, or fatal diagnostic. All 32 fonts are embedded and none
-is Type 3; the PDFs remain untagged.
+`build/postdefense-river-discrepancy-blue-final/main.pdf`: 198 US-Letter pages,
+8,314,613 bytes, SHA-256
+`502876838eddb238166654bb41f96857a4b11609508d40a7154eca6c79a49d24`.
+The black comparison proof has 198 pages, 8,314,048 bytes, SHA-256
+`ae3939b8ab5c567d766b863a477d3206276f72a25c291720ab1f4350e22ecc9b`.
+Their extracted layout text is byte-identical
+with SHA-256
+`a21039a652b22a4cb905a57580ac43ef4c83b4c48668aa6044bf5eb9a0f64056`.
+Both logs have ten underfull and zero overfull notices and no blocking citation,
+reference, duplicate-label, rerun, emergency-stop, or fatal diagnostic. All 32
+fonts are embedded and none is Type 3; the PDFs remain untagged.
 
-Physical pages 29--45 of the blue proof were reviewed for the equation,
-revision color, continued paragraph, headings, floats, tables, page breaks,
-and corrected fitted-trajectory paragraph. No layout defect was found. The
+The chapter and appendix sources passed the final voice/style scan and a
+targeted check for first-person singular, third-person self-reference,
+engineering terminology, generic promotional language, and process-oriented
+prose. The active river figures have white canvases, coherent units and flow
+references, and uncertainty definitions matched by their captions. Physical
+pages 29 and 154--160 were rendered and inspected. The float boundary keeps
+the definitions and posterior projection together on page 155, and the
+condensed final computational paragraph prevents an orphan appendix page. The
 complete scope and evidence are in
 `docs/post-defense-river-discrepancy-20261204.md`. This validation does not
 claim a scientific refit, independent Overleaf build, advisor approval, or

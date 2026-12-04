@@ -403,6 +403,7 @@
       "appendices/c-hydrology-technical.tex::heading::subsection::forecast-window-covariance-prior::occurrence::1",
       "appendices/c-hydrology-technical.tex::heading::subsection::joint-scale-skewness-update::occurrence::1",
       "appendices/c-hydrology-technical.tex::heading::subsection::seasonal-rotations-and-stacked-states::occurrence::1",
+      "appendices/c-hydrology-technical.tex::heading::subsection::variational-moments-of-the-source-discrepancy::occurrence::1",
       "appendices/c-hydrology-technical.tex::label::env:fig:fitted-quantile-trajectories",
       "appendices/d-qdesn-technical.tex::heading::section::glofas-reference-discrepancy-correction::occurrence::1",
       "appendices/d-qdesn-technical.tex::heading::section::posterior-computation::occurrence::1",
@@ -3830,6 +3831,7 @@
         "appendices/c-hydrology-technical.tex::heading::subsection::forecast-window-covariance-prior::occurrence::1",
         "appendices/c-hydrology-technical.tex::heading::subsection::joint-scale-skewness-update::occurrence::1",
         "appendices/c-hydrology-technical.tex::heading::subsection::seasonal-rotations-and-stacked-states::occurrence::1",
+        "appendices/c-hydrology-technical.tex::heading::subsection::variational-moments-of-the-source-discrepancy::occurrence::1",
         "appendices/c-hydrology-technical.tex::heading::section::markov-chain-monte-carlo-algorithms::occurrence::1"
       ],
       "risk": "MODERATE",
@@ -3837,7 +3839,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "3a85e080ad49c556a93f5fbabec0cf074db75451",
-        "final_sha256": "e507b448f21240f25676b9d20dcb457f93f85422220f5683472971f2af848a81",
+        "final_sha256": "3b40964da4ea2ef0652ec46b0a9cefb9660cb9ad0e4694f2e7fd5704a20a67a8",
         "validation": "Post-defense river display consistency: deterministic duplicate render; fixed-source table projection; 73-test fast gate; 198-page blue build; Figures 2.2--2.3 and Table B.3 rendered and inspected; recorded in docs/river-display-consistency-20261203.md"
       }
     },
@@ -3890,7 +3892,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "3a85e080ad49c556a93f5fbabec0cf074db75451",
-        "final_sha256": "e507b448f21240f25676b9d20dcb457f93f85422220f5683472971f2af848a81",
+        "final_sha256": "3b40964da4ea2ef0652ec46b0a9cefb9660cb9ad0e4694f2e7fd5704a20a67a8",
         "validation": "Post-defense river display consistency: deterministic duplicate render; fixed-source table projection; 73-test fast gate; 198-page blue build; Figures 2.2--2.3 and Table B.3 rendered and inspected; recorded in docs/river-display-consistency-20261203.md"
       }
     },
@@ -3959,7 +3961,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "3a85e080ad49c556a93f5fbabec0cf074db75451",
-        "final_sha256": "e507b448f21240f25676b9d20dcb457f93f85422220f5683472971f2af848a81",
+        "final_sha256": "3b40964da4ea2ef0652ec46b0a9cefb9660cb9ad0e4694f2e7fd5704a20a67a8",
         "validation": "Post-defense river display consistency: deterministic duplicate render; fixed-source table projection; 73-test fast gate; 198-page blue build; Figures 2.2--2.3 and Table B.3 rendered and inspected; recorded in docs/river-display-consistency-20261203.md"
       }
     },
@@ -4012,7 +4014,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "3a85e080ad49c556a93f5fbabec0cf074db75451",
-        "final_sha256": "e507b448f21240f25676b9d20dcb457f93f85422220f5683472971f2af848a81",
+        "final_sha256": "3b40964da4ea2ef0652ec46b0a9cefb9660cb9ad0e4694f2e7fd5704a20a67a8",
         "validation": "Post-defense river display consistency: deterministic duplicate render; fixed-source table projection; 73-test fast gate; 198-page blue build; Figures 2.2--2.3 and Table B.3 rendered and inspected; recorded in docs/river-display-consistency-20261203.md"
       }
     },
@@ -4069,7 +4071,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "3a85e080ad49c556a93f5fbabec0cf074db75451",
-        "final_sha256": "e507b448f21240f25676b9d20dcb457f93f85422220f5683472971f2af848a81",
+        "final_sha256": "3b40964da4ea2ef0652ec46b0a9cefb9660cb9ad0e4694f2e7fd5704a20a67a8",
         "validation": "Post-defense river display consistency: deterministic duplicate render; fixed-source table projection; 73-test fast gate; 198-page blue build; Figures 2.2--2.3 and Table B.3 rendered and inspected; recorded in docs/river-display-consistency-20261203.md"
       }
     },
@@ -4124,7 +4126,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "3a85e080ad49c556a93f5fbabec0cf074db75451",
-        "final_sha256": "e507b448f21240f25676b9d20dcb457f93f85422220f5683472971f2af848a81",
+        "final_sha256": "3b40964da4ea2ef0652ec46b0a9cefb9660cb9ad0e4694f2e7fd5704a20a67a8",
         "validation": "Post-defense river display consistency: deterministic duplicate render; fixed-source table projection; 73-test fast gate; 198-page blue build; Figures 2.2--2.3 and Table B.3 rendered and inspected; recorded in docs/river-display-consistency-20261203.md"
       }
     },
@@ -4179,7 +4181,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "3a85e080ad49c556a93f5fbabec0cf074db75451",
-        "final_sha256": "e507b448f21240f25676b9d20dcb457f93f85422220f5683472971f2af848a81",
+        "final_sha256": "3b40964da4ea2ef0652ec46b0a9cefb9660cb9ad0e4694f2e7fd5704a20a67a8",
         "validation": "Post-defense river display consistency: deterministic duplicate render; fixed-source table projection; 73-test fast gate; 198-page blue build; Figures 2.2--2.3 and Table B.3 rendered and inspected; recorded in docs/river-display-consistency-20261203.md"
       }
     },
@@ -16497,7 +16499,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "3a85e080ad49c556a93f5fbabec0cf074db75451",
-        "final_sha256": "e507b448f21240f25676b9d20dcb457f93f85422220f5683472971f2af848a81",
+        "final_sha256": "3b40964da4ea2ef0652ec46b0a9cefb9660cb9ad0e4694f2e7fd5704a20a67a8",
         "validation": "Post-defense river display consistency: deterministic duplicate render; fixed-source table projection; 73-test fast gate; 198-page blue build; Figures 2.2--2.3 and Table B.3 rendered and inspected; recorded in docs/river-display-consistency-20261203.md"
       }
     },
@@ -16556,7 +16558,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "3a85e080ad49c556a93f5fbabec0cf074db75451",
-        "final_sha256": "e507b448f21240f25676b9d20dcb457f93f85422220f5683472971f2af848a81",
+        "final_sha256": "3b40964da4ea2ef0652ec46b0a9cefb9660cb9ad0e4694f2e7fd5704a20a67a8",
         "validation": "Post-defense river display consistency: deterministic duplicate render; fixed-source table projection; 73-test fast gate; 198-page blue build; Figures 2.2--2.3 and Table B.3 rendered and inspected; recorded in docs/river-display-consistency-20261203.md"
       }
     },

@@ -1,5 +1,14 @@
 # Project status
 
+## 2026-12-04 river chapter presentation pass
+
+Chapter 2 and Appendix B incorporate the author's prose cuts and the final
+review corrections. Appendix B.3.2 states the historical and forecast
+discrepancy moments under the variational approximation. The four river
+table notes use the same configuration definitions as the chapter, and
+Figure B.1 has clearer panel headings. The current local proof and its
+validation are recorded in `docs/VALIDATION.md`. Review markup is active.
+
 ## 2026-12-04 post-defense river discrepancy interpretation
 
 The third currently authorized river-analysis point is implemented and locally
@@ -10,19 +19,24 @@ forecast roles, and keeps it distinct from a realized product--gauge error,
 fixed bias, or causal effect. The fitted dry/wet trajectory paragraph and its
 claim record now correctly state that gauge quantile locations combine the
 shared trend--seasonal state and transfer contribution; source discrepancies
-enter the product equations instead.
+enter the product equations instead. Appendix B now gives the corresponding
+posterior mean and variance from the smoothed state moments and states the
+source, time, and probability-level comparisons supported by that projection.
 
 No discrepancy plot was added. The fixed Corrected-3 archive does not retain
 complete selected-fit trajectories and uncertainty summaries, and the older
 historical graphics do not have current provenance. The proposed
 origin-specific quantile/Gaussian comparison and time-varying-shape note remain
 deferred at the author's direction. No model, numerical result, figure, table,
-appendix unit, research source, or concurrent run changed.
+research source, or concurrent run changed.
 
-All 74 fast-gate tests pass. The 198-page blue and black proofs have
+All 74 fast-gate tests pass. The final 198-page blue and black proofs have
 byte-identical extracted text, ten underfull and zero overfull notices, and no
-blocking TeX diagnostic. Physical pages 29--45 were reviewed after the local
-reflow. Exact evidence, exclusions, hashes, and checks are recorded in
+blocking TeX diagnostic. The chapter and appendix sources received a final
+statistical-style review; the active river displays and affected physical
+pages 29 and 154--160 were inspected. A float boundary keeps the complete
+posterior projection together, and Appendix B ends without an orphan page.
+Exact evidence, exclusions, hashes, and checks are recorded in
 `docs/post-defense-river-discrepancy-20261204.md`. The review-color switch
 remains on. No push, merge, GitHub publication, Overleaf synchronization, or
 advisor circulation is included.

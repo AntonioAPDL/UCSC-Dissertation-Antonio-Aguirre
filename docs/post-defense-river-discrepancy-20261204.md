@@ -83,13 +83,18 @@ predictive intervals or realized forecast errors.
    trend--seasonal state and transfer contribution as the components of the
    gauge quantile location. It no longer characterizes those curves as
    containing product discrepancies.
-4. `ART-ENV-010` is corrected and `CLM-ENV-011` records the algebraic identity,
+4. Appendix B gives the posterior mean and variance of the projected
+   discrepancy in terms of the smoothed state moments. The accompanying text
+   states the source, time, and probability-level comparisons supported by
+   that projection and distinguishes it from an observed product--gauge
+   difference.
+5. `ART-ENV-010` is corrected and `CLM-ENV-011` records the algebraic identity,
    channel distinction, authority, and interpretation boundary.
-5. A focused regression test prevents the incorrect fitted-curve description
-   from returning and checks the new claim-evidence record.
+6. A focused regression test prevents the incorrect fitted-curve description
+   from returning and checks the formula and claim-evidence record.
 
-No figure, table, appendix unit, numerical result, model label, citation, or
-source snapshot changes in this unit.
+No figure, table, numerical result, model label, citation, or source snapshot
+changes in this unit.
 
 ## Acceptance checks
 
@@ -98,6 +103,8 @@ The revision is accepted only if all of the following hold:
 - the scalar identity agrees with both conditional-location equations;
 - the chapter does not call the discrepancy an observed residual, fixed bias,
   causal effect, or gauge-equation component;
+- the Appendix B moments agree with the linear projection of the smoothed
+  state mean and covariance;
 - the fitted-trajectory text and claim ledger agree;
 - GloFAS and NWS availability are not extended beyond their documented
   horizons;
@@ -108,7 +115,32 @@ The revision is accepted only if all of the following hold:
 - affected pages are rendered and inspected for equation placement, blue
   marking, page breaks, and legibility.
 
-## Validation result
+## Author's presentation pass
+
+The author identified several paragraph endings that repeated a definition,
+listed interpretations the text had already ruled out, or restated the design
+after the comparison was clear. Chapter 2 now defines the discrepancy in one
+place, describes synthesis after the separate fits, and ends the December
+2022 comparison with the two CRPS values. The fitted-results subsection ends
+with what the plotted gauge quantiles contain. The forecast results retain
+the differences in CRPS, upper-quantile loss, and interval coverage.
+
+Appendix B.3.2 now gives the discrepancy projection beside the stacked state
+definition. Its notation identifies the Gaussian variational marginal for
+each probability level. The historical fit supplies smoothing moments
+through the origin. Forecast-window moments use the active state and the
+issued members available at the origin. The appendix also gives a direct
+distinction between this latent quantity and a difference of observations.
+
+Four table notes now define U, M, T1, and T0 consistently with Chapter 2.
+The fixed-source importer reproduces the new notes with the existing
+numerical entries and the Table B.3 row selection. Figure B.1 uses thesis-set
+panel headings above the original graphic regions. The lower and upper flow
+guides in Figures 2.2 and 2.3 have different numerical values from the
+current-rating stage references in Figures 2.1 and B.1, so the labels remain
+specific to each pair.
+
+## Validation before the presentation pass
 
 The complete fast gate passes all 74 tests together with the research,
 editorial, advisor, author-comment, final voice/style, Chapter 5,
@@ -116,24 +148,24 @@ manuscript-import, provenance, accessibility, citation, label, dependency,
 and structure controls.
 
 - Blue advisor proof:
-  `build/postdefense-river-discrepancy-blue/main.pdf`, 198 US-Letter pages,
-  8,312,640 bytes, SHA-256
-  `53b95dd79cfa706211cd6b14fcae84acb9aa38152047736596bf25c56aef8bcb`.
+  `build/postdefense-river-discrepancy-blue-final/main.pdf`, 198 US-Letter
+  pages, 8,314,613 bytes, SHA-256
+  `502876838eddb238166654bb41f96857a4b11609508d40a7154eca6c79a49d24`.
 - Black comparison proof:
-  `build/postdefense-river-discrepancy-black/main.pdf`, 198 US-Letter pages,
-  8,312,264 bytes, SHA-256
-  `c0212e13e51e6310f7f89b1117a6dcd935ce7774b07465359998eb5887e2a7ea`.
+  `build/postdefense-river-discrepancy-black-final/main.pdf`, 198 US-Letter
+  pages, 8,314,048 bytes, SHA-256
+  `ae3939b8ab5c567d766b863a477d3206276f72a25c291720ab1f4350e22ecc9b`.
 - Extracted layout text is byte-identical between the two proofs, with SHA-256
-  `c249385e634c06abce0d3c00371cdb4b37bdab2d227ffc06e140f2e0213f2dc4`.
+  `a21039a652b22a4cb905a57580ac43ef4c83b4c48668aa6044bf5eb9a0f64056`.
 - Each final log has ten underfull and zero overfull notices and no unresolved
   citation, reference, duplicate-label, rerun, emergency-stop, or fatal
   diagnostic.
 - All 32 fonts are embedded and none is Type 3. The PDFs remain untagged under
   the existing TeX Live 2018 accessibility boundary.
-- Physical pages 29--45 of the blue proof were reviewed after the new equation
-  reflowed the remainder of Chapter 2. The equation, blue revision marking,
-  headings, floats, tables, page breaks, and corrected fitted-trajectory
-  paragraph are complete and legible.
+- The final source and display review covered the complete Chapter 2 and
+  Appendix B argument, with focused rendering of physical pages 29 and
+  154--160. The posterior projection remains together on page 155, and the
+  appendix ends without an orphan page.
 
 This local unit does not itself authorize a push, merge, Overleaf
 synchronization, advisor circulation, or an independent Overleaf-build claim.

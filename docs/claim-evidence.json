@@ -562,8 +562,8 @@
       "locator": "State-Space Model Specification, observation equations and paragraph defining the conditional gauge and source quantiles",
       "evidence_level": "E2",
       "verification_status": "the algebraic identity and channel roles were cross-checked against the fixed source equations and the dissertation state-space specification",
-      "qualification": "The discrepancy is a time-varying latent conditional-location difference on the transformed-discharge scale. It is not a realized product--gauge error, a fixed additive bias, or a causal effect.",
-      "dissertation_disposition": "mandatory Chapter 2 model interpretation; no discrepancy plot without current selected-fit trajectories and uncertainty summaries"
+      "qualification": "The discrepancy is a time-varying latent conditional-location difference on the transformed-discharge scale. Its mean and variance are projections of the variational state moments, using the historical smoother through the origin and the active forecast state at subsequent leads where the source contributes members.",
+      "dissertation_disposition": "Chapter 2 model interpretation and Appendix B.3 state projection. The application reports fitted gauge quantiles and gauge forecasts."
     }
   ]
 }

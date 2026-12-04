@@ -34,33 +34,27 @@ ensembles play distinct statistical roles.
 At a forecast origin, the primary target is the predictive distribution of
 future daily discharge at the USGS gauge, with particular attention to its
 quantiles. Paired gauge observations and retrospective hydrologic products
-inform a dynamic discrepancy for each external source. During the forecast
-period, issued ensemble members enter source channels whose discrepancy states
-are evolved to the corresponding leads. The external products therefore inform
-the predictive distribution for gauge discharge without being treated as
-measurements at the gauge. Forecast-period precipitation, soil-water, and
+inform a dynamic discrepancy for each external source. Issued ensemble members
+inform the gauge forecast through source-specific observation equations.
+Forecast-period precipitation, soil-water, and
 climate inputs enter through a separate dynamic transfer component.
 
 Within dynamic quantile linear models (DQLMs;
-\citealp{env-gourieroux2008dqlm,env-goncalves,exd-me}), the chapter makes
-three related contributions. First, we formulate a shared latent quantile
-process that
+\citealp{env-gourieroux2008dqlm,env-goncalves,exd-me}), we make three
+contributions. First, we formulate a shared latent quantile process that
 distinguishes the gauge target from retrospective products and issued
 ensembles. Source-specific dynamic discrepancies are estimated from the paired
 historical records and propagated into the forecast period, allowing products
 with different horizons to inform posterior predictive quantiles of future
 gauge discharge. Second, we develop a Laplace--Delta variational approximation
-for joint nonconjugate updates of the scale and skewness parameters in the
-extended DQLM. The earlier importance-sampling update can concentrate nearly
-all weight on a small number of sampled particles. Avoiding this
-importance-weight degeneracy while treating scale and skewness jointly was the
-principal computational challenge in fitting the variational model; the
-Laplace--Delta update makes repeated fits to the multi-decade daily record
-practical. Third, the resulting quantile-specific fits motivate an additional
-post-fit synthesis procedure. It combines their predictive distributions,
-including the outer fitted tails, into a nondecreasing marginal quantile
-function. The primary analysis remains quantile-specific inference and
-forecasting; synthesis assembles information from the completed fits.
+for joint nonconjugate updates of scale and skewness in the extended DQLM.
+The approximation replaces the importance-sampling step of \citet{exd-me}.
+In our application, concentration of the importance weights on a few
+particles was the main obstacle to stable joint updates. The Laplace--Delta
+update makes repeated fits to the multi-decade daily record practical.
+Third, we use the completed quantile fits to construct
+a nondecreasing marginal quantile function by combining their predictive
+distributions, including the tails of the outer fits.
 \end{advisorrevision}
 
 The application concerns daily San Lorenzo River flow at Big Trees,
@@ -98,12 +92,10 @@ classifications of daily means.}
 \label{env:fig:sanlorenzo}
 \end{figure}
 
-A forecast origin, or cutoff, is denoted by $T$; the first verification date
-is $T+1$. Paired gauge and retrospective records estimate each source's
-discrepancy before $T$. External ensembles then inform future flow through the
-discrepancy-adjusted source channels. Precipitation, soil moisture, and a
-climate summary enter a separate transfer component of the latent quantile
-process.
+\begin{advisorrevision}
+We denote the forecast origin by $T$. Historical observations through $T$
+enter the fit, and the first verification date is $T+1$.
+\end{advisorrevision}
 
 \subsection{External products and covariates}
 
@@ -219,28 +211,24 @@ y_T^{j,i}(k)
 \endgroup
 
 \begin{advisorrevision}
-The observation equations distinguish the gauge target from the retrospective
-and forecast products.  For source $j$, define the aggregate discrepancy
-contribution at probability level $p_0$ as
+For source $j$, the discrepancy at probability level $p_0$ is the
+difference between the source and gauge conditional quantile locations.
 \[
 d^j_{p_0,t}
 =\mathbf F_t'\boldsymbol\delta_t^j
 =\mu^j_{p_0,t}-\mu^o_{p_0,t}.
 \]
-Thus, positive and negative values place the fitted source quantile location
-above and below, respectively, the fitted gauge quantile location on the
-transformed-discharge scale.  This time-varying latent difference is neither
-a realized product--gauge error nor a fixed additive bias, and it has no
-causal interpretation.
+Positive values place the source quantile above the gauge quantile on the
+transformed-discharge scale. The discrepancy can vary over time and across
+the lower, central, and upper quantiles. Appendix~\ref{env:app:discrepancy-moments}
+gives the variational mean and variance for this difference.
 
-Before the origin, paired values $y_t^o$ and $z_t^j$ inform the shared state
-$\boldsymbol\theta_t$ and source discrepancy $\boldsymbol\delta_t^j$.  At
-lead $k$, an issued member $y_T^{j,i}(k)$ enters source $j$ through the evolved
-discrepancy $\boldsymbol\delta_{T+k}^j$.  The member therefore informs the
-common future river-flow state after accounting for the corresponding
-source's historical departure from the gauge.  The forecast target remains
-$\mu^o_{p_0,T+k}$, which contains the shared state and transfer contribution
-but no source-discrepancy term.
+Through the origin $T$, paired values $y_t^o$ and $z_t^j$ inform the shared
+state $\boldsymbol\theta_t$ and source discrepancy $\boldsymbol\delta_t^j$.
+At lead $k$, the likelihood for an issued member $y_T^{j,i}(k)$ includes
+the evolved discrepancy $\boldsymbol\delta_{T+k}^j$. The member informs the
+shared state used to forecast the gauge quantile location
+$\mu^o_{p_0,T+k}=\mathbf F_{T+k}'\boldsymbol\theta_{T+k}+\zeta_{T+k}$.
 
 The remaining equations evolve the common river-flow state, the product
 discrepancies, and the transfer contribution. The transition $\mathbf G_t$ and
@@ -304,44 +292,31 @@ VB Laplace--Delta matches a mode and curvature on an unconstrained
 parameterization; a second-order Delta approximation supplies nonlinear
 expectations \citep{exd-wang2013nonconjugatevb}.
 Appendix~\ref{app:hydrology-technical}, especially
-Section~\ref{env:app:vblad}, states the factorization and update boundary.
+Section~\ref{env:app:vblad}, gives the factorization and updates.
 
 \begin{advisorrevision}
-The ISVB procedure of \citet{exd-me} uses weighted particles to approximate the
-nonconjugate scale--skewness block and fixes the scale using an AL fit to aid
-convergence. If the importance weights concentrate on only a few particles,
-the effective sample size declines sharply. This
-importance-weight degeneracy was the principal obstacle to a stable joint
-variational treatment of scale and skewness in the present analysis.
-Laplace--Delta replaces the stochastic importance-sampling step with a
-deterministic approximation on transformed coordinates and estimates both
-parameters jointly. For the full record, a 34-dimensional state, and seven
-quantile models, full-data Markov chain Monte Carlo (MCMC) would repeatedly
-sample
-latent trajectories, observation-specific augmentation variables, and
-nonconjugate parameters. The hydrologic study therefore uses parallel VB;
-\texttt{exdqlm} gives a representative
-combined fitting and forecasting time of approximately two hours on the stated
-server configuration. A matched full-model MCMC analysis remains future work;
-it is needed to assess how the variational approximation affects posterior
-uncertainty and whether it contributes to the observed predictive
-undercoverage.
+In the importance-sampling VB procedure of \citet{exd-me}, scale is fixed
+using an AL fit, and the effective sample size declines when a few particles
+receive most of the weight. The Laplace--Delta update approximates the joint
+variational distribution of scale and skewness on unconstrained coordinates.
+With the full daily record and a 34-dimensional state, a representative
+\texttt{exdqlm} run took about two hours to fit the seven quantile models in
+parallel and produce forecasts. A matched Markov chain Monte Carlo (MCMC)
+analysis remains future work for assessing posterior approximation error.
 \end{advisorrevision}
 
 \subsection{Predictive synthesis across quantiles}
 \label{env:subsec:quantilesynthesis}
 
 \begin{advisorrevision}
-The primary analysis estimates and forecasts gauge-discharge quantiles through
-separate model fits. Predictive synthesis is applied afterward to combine the
-information in those fitted models; it is not a separate inferential target.
-\end{advisorrevision}
-The source-specific model is fitted at probabilities
-$0<\tau_1<\cdots<\tau_L<1$, setting $p_0=\tau_\ell$ in fit $\ell$. These
-fits need not produce ordered predictive quantiles. Let
+We fit the model separately at probabilities
+$0<\tau_1<\cdots<\tau_L<1$, setting $p_0=\tau_\ell$ in fit $\ell$.
+Predictive synthesis combines the resulting posterior predictive
+distributions. Let
 $Y_{\ell,t}^{(r)}$, $r=1,\ldots,R$, denote predictive draws from fit $\ell$,
-and let $q_{\ell,t}$ be their empirical $\tau_\ell$-quantile. Isotonic
-regression first orders these quantiles \citep{exd-barlow1972}:
+and let $q_{\ell,t}$ be their empirical $\tau_\ell$-quantile. We first order
+these quantiles by isotonic regression \citep{exd-barlow1972}.
+\end{advisorrevision}
 \[
 \mathbf m_t^*=\underset{m_1\le\cdots\le m_L}{\arg\min}
 \sum_{\ell=1}^L(q_{\ell,t}-m_\ell)^2.
@@ -431,10 +406,7 @@ predicts discharge at the same gauge.
 Within each group, N denotes the Gaussian dynamic model. The AL and exAL
 models are fitted at probabilities
 $0.05,0.20,0.35,0.50,0.65,0.80,0.95$ and their predictive distributions are
-then synthesized. Comparisons within a likelihood assess the combined change
-in the stated information set; they do not form a fully crossed component
-experiment. In particular, M-T0 retains the issued discharge ensembles and
-suppresses only the forecast-period transfer contribution.
+then synthesized.
 \end{advisorrevision}
 
 External references are seasonal climatology, persistence, EMOS-GLOFAS, and
@@ -489,15 +461,11 @@ sensitivity.
 \subsection{Gauge-based forecasts at the December 2022 origin}
 \label{env:subsec:gaugebasedforecasts}
 
-Figure~\ref{env:fig:gauge-based-forecasts} compares the AL-U-T1 and exAL-U-T1
-specifications, which exclude the GloFAS/NWS discharge channels. This origin
-precedes several high-flow observations and provides a direct comparison of
-the two quantile syntheses under the same gauge history and transfer inputs.
-Their predictive means and intervals are similar: both vary over the forecast
-window, but their intervals fall below the later high-flow observations. The
-corresponding 28-day CRPS values are 1.73376 and 1.70548, respectively. The
-remaining origins in Table~\ref{tab:crps_all_origins} show that the magnitude
-of this difference varies across forecast windows.
+Figure~\ref{env:fig:gauge-based-forecasts} compares AL-U-T1 and exAL-U-T1
+using the same gauge history and transfer inputs. Their predictive means and
+intervals are similar. Several later high-flow observations exceed both
+upper predictive limits. The 28-day CRPS values are 1.73376 for AL-U-T1
+and 1.70548 for exAL-U-T1.
 
 \begin{figure}[!htbp]
 \ifAdvisorRevisionColor\color{advisorrevisionblue}\else\color{black}\fi
@@ -537,10 +505,8 @@ covariates. Each panel synthesizes seven quantile-specific predictive fits.}
 \begin{advisorrevision}
 Figure~\ref{env:fig:synth1} shows the exAL-M-T1 synthesis for the same origin
 after adding the retrospective product channels, their estimated discrepancy
-states, and the issued ensembles. Its mean and pointwise interval change with
-the source forecasts, discrepancy corrections, and transfer inputs. The band
-includes observation variation and propagated model uncertainty; it is not an
-interval for a fitted conditional-quantile location.
+states, and the issued ensembles. The predictive band includes observation
+variation and propagated model uncertainty.
 \end{advisorrevision}
 
 \begin{figure}[!htbp]
@@ -559,22 +525,18 @@ source context. Horizontal guides mark approximately 182 and 429~m$^3$/s.}
 
 \begin{advisorrevision}
 At this origin, exAL-M-T1 has 28-day CRPS 0.53806, compared with 1.70548 for
-exAL-U-T1. The difference pertains to the complete source-inclusive
-specification: the comparison jointly adds the historical product channels,
-their discrepancy corrections, and the issued ensembles, rather than
-isolating any one of these inputs.
+exAL-U-T1.
 \end{advisorrevision}
 
 \subsection{Distributional forecast performance}
 \label{env:subsec:benchmarkresults}
 
 \begin{advisorrevision}
-Table~\ref{tab:external_benchmarks} groups the Bayesian configurations by
-forecast information and then gives the external references. The exAL-M-T1
-mean-score reductions relative to climatology are 68.6\% over 28 days and
-59.0\% over eight days. EMOS-GLOFAS also has smaller CRPS than climatology,
-with skill 0.288 and 0.391; persistence has negative skill at both horizons.
-Raw NWS is scored only over its eight valid daily leads.
+Relative to seasonal climatology, exAL-M-T1 reduces mean CRPS by 68.6\%
+over 28 days and 59.0\% over eight days
+(Table~\ref{tab:external_benchmarks}). EMOS-GLOFAS has skill 0.288 and 0.391
+over the two horizons, respectively. Persistence has negative skill at both
+horizons. Raw NWS is scored over its eight valid daily leads.
 \end{advisorrevision}
 
 \begin{advisorrevision}
@@ -585,8 +547,7 @@ Raw NWS is scored only over its eight valid daily leads.
 Among the gauge-based specifications, pooled 28-day CRPS is 0.59631 for
 exAL-U-T1, 0.60367 for AL-U-T1, and 0.87008 for N-U-T1. Within the AL and exAL
 models, the full M-T1 specification has smaller 28-day CRPS than U-T1 and
-M-T0 at every origin. These comparisons concern the stated information sets,
-not the separate effect of each source channel. The exAL-M-T1 model has the
+M-T0 at every origin. The exAL-M-T1 model has the
 lowest score among the nine Bayesian variants and raw products at all five
 28-day origins. The pattern does not extend uniformly across likelihoods and
 horizons: N-M-T1 has larger CRPS than N-M-T0 at every origin, and the best
@@ -600,16 +561,14 @@ EMOS-GLOFAS has smaller CRPS than exAL-M-T1 in May 2022: 28-day CRPS is
 all three benchmarks at the other four origins. On the discharge scale,
 exAL-M-T1 has the smallest aggregate 28-day CRPS, whereas raw NWS has the
 smallest aggregate eight-day CRPS. Appendix~\ref{env:app:additional-results}
-reports the origin-specific and discharge-scale values. The 28-day comparison
-favors exAL-M-T1, but the evidence does not show uniform dominance across
-origins, horizons, scores, or scales.
+reports the origin-specific and discharge-scale values.
 
 \subsection{Quantile performance and calibration}
 
 Table~\ref{tab:quantile_check_loss_pooled} reports pooled 28-day check losses
 for four quantile-synthesis competitors. ExAL-M-T1 has the smallest losses at
-probabilities 0.05--0.50, whereas AL-M-T1 is best at 0.65--0.95. The targeted
-losses therefore qualify the distribution-wide CRPS comparison.
+probabilities 0.05--0.50, whereas AL-M-T1 has the smallest losses at
+0.65--0.95.
 
 \input{tables/ch03-environ/corrected3/main_quantile_loss.tex}
 
@@ -653,32 +612,23 @@ nominal probabilities. NWS is available over eight days.}
 Appendix~\ref{env:app:sourceparams} reports posterior medians and central 95\%
 variational credible intervals for the source-specific exAL shape and scale
 parameters in the exAL-M-T1 fit at the December 25, 2022 origin. All 21
-reported intervals for $\gamma^s(p_0)$ exclude zero. The intervals are
+reported intervals for $\gamma^s(p_0)$ exclude zero, the value that recovers
+the AL likelihood. The intervals are
 positive for USGS at probabilities 0.05 and 0.20, for GloFAS through 0.65,
 and for NWS at 0.05; they are negative at the remaining reported levels for
 each source. Since the admissible range of $\gamma^s(p_0)$ depends on $p_0$,
 these sign changes are more directly comparable across levels than the raw
 magnitudes.
 
-The fitted scale $\sigma^s(p_0)$ is smaller for GloFAS than for USGS and NWS
-at all seven levels. For each source, the scale is larger at central or
-moderately upper levels than at 0.05 and 0.95. These are scales of the working
-quantile likelihoods, not predictive standard deviations. Together with the
-exclusion of $\gamma^s(p_0)=0$, they show that the selected fit uses the
-additional exAL shape flexibility. They do not imply uniform forecast gains:
-exAL-M-T1 has the smallest aggregate 28-day CRPS, while AL-M-T1 has smaller
-check loss at the three upper reported probabilities, smaller mean interval
-scores, and coverage closer to the nominal level.
+The fitted working-likelihood scale $\sigma^s(p_0)$ is smaller for GloFAS
+than for USGS and NWS at all seven levels. For each source, the scale is larger
+at central or moderately upper levels than at 0.05 and 0.95.
 
 Figure~\ref{env:fig:fitted-quantile-trajectories} shows fitted 0.05, 0.50, and
 0.95 gauge quantile locations during the drier 2012--2016 period and the
 wetter 2017--2019 period. The trajectories display recurring within-year
 variation and greater quantile separation around high-flow episodes. Each
-curve combines the shared trend--seasonal state and transfer contribution in
-the fitted gauge quantile. Source-specific discrepancies instead enter the
-retrospective and forecast product equations. The panels therefore describe
-the fitted gauge quantiles rather than source-discrepancy trajectories or a
-decomposition into individual state components.
+curve combines the shared trend--seasonal state and transfer contribution.
 \end{advisorrevision}
 
 \subsection{Component sensitivity and interpretation}
@@ -693,14 +643,12 @@ locations range from 10.53 to 10.81 against transformed verification values
 of 0.42--0.57, illustrating the consequence of removing the transfer term in
 that setting.
 
-The transfer coefficients are conditional adjustments alongside source
-products, discrepancies, seasonality, nonlinear terms, and lags; they have no
-causal interpretation. Their variational credible intervals concern
-parameters under an approximate posterior. The predictive intervals instead
-concern future discharge observations and combine latent-state and parameter
-uncertainty with observation variation and synthesis. Predictive agreement
-does not establish accurate parameter credible intervals, and parameter
-accuracy alone would not establish predictive calibration.
+\begin{advisorrevision}
+The transfer coefficients describe conditional associations with the
+covariates after accounting for the other state components. Variational
+credible intervals summarize uncertainty about those coefficients. Predictive
+intervals for future discharge also include observation variation.
+\end{advisorrevision}
 
 \section{Conclusions and limitations}
 \label{env:sec5}
@@ -720,8 +668,7 @@ than that of EMOS at four of five origins; its aggregate 28-day advantage
 persists on the discharge scale.
 However, EMOS performs better in May 2022, raw NWS leads at two winter
 eight-day origins, and AL-M-T1 has smaller pooled upper-quantile losses and
-better interval calibration. The evidence therefore favors the fuller model
-for the principal 28-day target while identifying material qualifications.
+better interval calibration.
 
 The analysis depends on aligned external products and conditions on one
 precipitation and soil-water path at each origin. The likelihood assumes

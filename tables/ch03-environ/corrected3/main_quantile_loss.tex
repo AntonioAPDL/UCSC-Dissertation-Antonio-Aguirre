@@ -16,7 +16,9 @@ exAL-U-T1 & 0.04985 & 0.15945 & 0.25790 & 0.32564 & 0.38671 & 0.43920 & 0.45631 
 \hline
 \end{tabular}
 \begin{tablenotes}\footnotesize
-\item \textit{Note:} Columns are target probabilities; each entry averages 140 archived daily losses. Lower values are better; bold marks the minimum in each column. Scores use $\log(1+x)$ discharge, with $x$ in m$^3$/s. N, AL and exAL denote normal, asymmetric Laplace and extended asymmetric Laplace likelihoods; U and M denote one and multiple observation sources. T1 retains the transfer contribution at forecast leads and T0 omits it.
+\item \textit{Note:} Columns are target probabilities; each entry averages 140 archived daily losses. Lower values are better; bold marks the minimum in each column. Scores use $\log(1+x)$ discharge, with $x$ in m$^3$/s. N, AL and exAL denote normal, asymmetric Laplace and extended asymmetric Laplace likelihoods. \begin{advisorrevision}U uses gauge discharge and transfer covariates.
+M adds retrospective and issued GloFAS/NWS discharge.
+T1 retains and T0 omits the transfer contribution at forecast leads.\end{advisorrevision}
 \end{tablenotes}
 \end{threeparttable}
 \end{table}

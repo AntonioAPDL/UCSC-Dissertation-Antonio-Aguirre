@@ -68,8 +68,11 @@ class StructureValidationTests(unittest.TestCase):
         ).read_text(encoding="utf-8")
 
         self.assertIn(r"The AL working likelihood is recovered at", chapter)
-        self.assertIn(r"not predictive standard deviations", chapter)
-        self.assertIn(r"rather than source-discrepancy trajectories", chapter)
+        self.assertIn(r"The fitted working-likelihood scale", chapter)
+        self.assertIn(
+            "curve combines the shared trend--seasonal state and transfer contribution",
+            chapter,
+        )
         self.assertIn(r"\label{env:app:sourceparams}", appendix)
         self.assertIn(r"\label{env:fig:fitted-quantile-trajectories}", appendix)
         self.assertNotIn("resizebox", gamma)
@@ -80,6 +83,10 @@ class StructureValidationTests(unittest.TestCase):
 
     def test_river_discrepancy_is_a_source_location_difference(self):
         chapter = (ROOT / "chapters/03-research-b.tex").read_text(encoding="utf-8")
+        appendix = (ROOT / "appendices/c-hydrology-technical.tex").read_text(
+            encoding="utf-8"
+        )
+        normalized_appendix = " ".join(appendix.split())
         evidence = json.loads(
             (ROOT / "docs/claim-evidence.json").read_text(encoding="utf-8")
         )
@@ -92,15 +99,27 @@ class StructureValidationTests(unittest.TestCase):
             r"=\mu^j_{p_0,t}-\mu^o_{p_0,t}",
             chapter,
         )
-        self.assertIn("but no source-discrepancy term", chapter)
-        self.assertIn("a realized product--gauge error nor a fixed additive bias", chapter)
+        self.assertIn(
+            r"$\mu^o_{p_0,T+k}=\mathbf F_{T+k}'\boldsymbol\theta_{T+k}+\zeta_{T+k}$",
+            chapter,
+        )
         self.assertNotIn(
             "curve combines the shared state, source-specific discrepancies",
             chapter,
         )
         self.assertEqual("definition_or_setup", record["classification"])
         self.assertIn("gauge conditional-quantile target excludes", record["claim"])
-        self.assertIn("not a realized product--gauge error", record["qualification"])
+        self.assertIn("variational state moments", record["qualification"])
+        self.assertIn(
+            r"\mathbb E_{r_{p_0,t}}(d^j_{p_0,t})", appendix
+        )
+        self.assertIn(
+            r"\operatorname{Var}_{r_{p_0,t}}(d^j_{p_0,t})", appendix
+        )
+        self.assertIn("For $t\\le T$, these are the smoothing moments", normalized_appendix)
+        self.assertIn("For $t>T$, use the forecast-window moments", normalized_appendix)
+        self.assertIn(r"\ref{env:app:discrepancy-moments}", chapter)
+        self.assertNotIn("observed-discrepancy-quantiles", appendix)
 
     def test_river_forecast_figures_share_a_white_canvas_and_table_is_curated(self):
         renderer = (

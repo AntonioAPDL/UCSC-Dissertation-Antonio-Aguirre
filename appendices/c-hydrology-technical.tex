@@ -2,11 +2,10 @@
 \label{app:hydrology-technical}
 
 \begin{advisorrevision}
-This appendix retains the definitions needed to reproduce the construction in
-Chapter~\ref{ch:research-b}, selected tables needed to assess its principal
-empirical claims, and one fitted-quantile display. Complete
-origin-by-quantile losses, remaining coefficient and state summaries, forecast
-panels, and additional numerical diagnostics are available in the
+This appendix gives additional forecast comparisons, fitted quantile and
+parameter summaries, and details of the state construction and variational
+updates for Chapter~\ref{ch:research-b}. Further forecast panels and numerical
+summaries are available in the
 reproducibility materials \citep{env-deleon2026sanlorenzo_reproducibility}.
 \end{advisorrevision}
 
@@ -15,14 +14,10 @@ reproducibility materials \citep{env-deleon2026sanlorenzo_reproducibility}.
 \label{env:app:additional-results}
 
 Table~\ref{tab:crps_all_origins} separates the aggregate CRPS comparisons in
-Chapter~\ref{ch:research-b} by forecast origin. It shows the heterogeneity
-behind the pooled skill scores: EMOS-GLOFAS is best in May 2022 over both
-horizons, and the best eight-day method differs across origins.
-
-\begin{advisorrevision}
-The December 2022 column supplies the origin-specific context for
-Figure~\ref{env:fig:gauge-based-forecasts}; the other four columns show why
-that high-flow case does not represent the pooled comparison.
+Chapter~\ref{ch:research-b} by forecast origin.
+\begin{advisorrevision}The December 2022 column gives the scores for the
+forecast window in Figures~\ref{env:fig:gauge-based-forecasts}
+and~\ref{env:fig:synth1}.
 \end{advisorrevision}
 
 \input{tables/ch03-environ/corrected3/si_origin_crps.tex}
@@ -51,11 +46,9 @@ the extreme-tail sensitivity of exAL-M-T0.
 \section{Source-specific exAL parameter summaries}
 \label{env:app:sourceparams}
 
-The following summaries concern the selected exAL-M-T1 fit at the December
-25, 2022 forecast origin. Tables~\ref{env:tab:selected-gamma-summary}
-and~\ref{env:tab:selected-sigma-summary} report approximate posterior
-summaries from the variational fit; they are not all-origin performance
-comparisons.
+Tables~\ref{env:tab:selected-gamma-summary}
+and~\ref{env:tab:selected-sigma-summary} give variational summaries for the
+exAL-M-T1 fit at the December 25, 2022 origin.
 \end{advisorrevision}
 
 \begin{advisorrevision}
@@ -67,11 +60,6 @@ comparisons.
 \end{advisorrevision}
 
 \begin{advisorrevision}
-Figure~\ref{env:fig:fitted-quantile-trajectories} places the fitted gauge
-quantiles in two hydrologically distinct periods. The displayed locations
-combine all state and transfer terms in the selected model and do not isolate
-the contribution of any one component.
-
 \begin{figure}[!htbp]
 \centering
 \figalt{Two vertically arranged historical time-series panels show fitted
@@ -82,11 +70,18 @@ red, green, and blue curves and faint bands show the fitted 0.05, 0.50, and
 0.95 quantile locations and their central 95 percent variational credible
 bands. Gray dashed horizontal lines give current-rating minor and major
 operational magnitude references.}
-\includegraphics[width=0.96\textwidth]{figures/ch03-environ/historical_summary_dry_period.png}
+% Crop the archived titles above the plotting region and typeset both headings.
+\begin{advisorrevision}
+\small\bfseries Fitted gauge quantiles, 2012--2016\par
+\end{advisorrevision}
+\includegraphics[width=0.96\textwidth,trim=0 0 0 30bp,clip]{figures/ch03-environ/historical_summary_dry_period.png}
 
 \vspace{0.5em}
 
-\includegraphics[width=0.96\textwidth]{figures/ch03-environ/historical_summary_wet_period.png}
+\begin{advisorrevision}
+\small\bfseries Fitted gauge quantiles, 2017--2019\par
+\end{advisorrevision}
+\includegraphics[width=0.96\textwidth,trim=0 0 0 30bp,clip]{figures/ch03-environ/historical_summary_wet_period.png}
 \caption[Fitted gauge quantiles in drier and wetter periods]{Fitted USGS gauge
 quantile locations from the selected exAL-M-T1 model for 2012--2016 (top) and
 2017--2019 (bottom), on the $\log(1+x)$ scale with $x$ in $\mathrm{m}^3/\mathrm{s}$.
@@ -98,6 +93,7 @@ gauge; they provide operational magnitude references rather than historical
 stage classifications.}
 \label{env:fig:fitted-quantile-trajectories}
 \end{figure}
+\clearpage
 \end{advisorrevision}
 
 \section{State construction}
@@ -153,9 +149,33 @@ y_t^s\mid\boldsymbol\eta_t,\sigma^s,\gamma^s
 During forecasting, the analogous selector $\mathbf e_{T+k,j}$ retains the
 shared state, active source discrepancy, and transfer block. When a source
 ceases to be available, states, selectors, and covariance matrices are
-restricted to the retained coordinates before propagation. This restriction
-accounts for unequal source horizons without treating a missing source as an
-observed zero.
+restricted to the retained coordinates before propagation.
+
+\begin{advisorrevision}
+\subsection{Variational moments of the source discrepancy}
+\label{env:app:discrepancy-moments}
+
+For the fit at probability level $p_0$, let $r_{p_0,t}$ denote the Gaussian
+variational marginal of $\boldsymbol\eta_t$ and write $\mathbf m_{p_0,t}$
+and $\mathbf C_{p_0,t}$ for its mean and covariance. For $t\le T$, these are
+the smoothing moments from the historical fit through $T$. Let $\mathbf B_j$
+select source $j$'s discrepancy block from the stacked state. The discrepancy
+$d^j_{p_0,t}=\mathbf F_t'\mathbf B_j\boldsymbol\eta_t$ has variational moments
+\[
+\mathbb E_{r_{p_0,t}}(d^j_{p_0,t})
+=\mathbf F_t'\mathbf B_j\mathbf m_{p_0,t},
+\qquad
+\operatorname{Var}_{r_{p_0,t}}(d^j_{p_0,t})
+=\mathbf F_t'\mathbf B_j\mathbf C_{p_0,t}\mathbf B_j'\mathbf F_t.
+\]
+The Gaussian projection gives pointwise variational credible intervals.
+A difference between a retrospective product value and the corresponding
+gauge observation also contains observation-level variation.
+
+For $t>T$, use the forecast-window moments updated with the issued members
+available at $T$ and the selector for the active state. The projection for
+source $j$ applies at leads where that source contributes members.
+\end{advisorrevision}
 
 \subsection{Forecast-window covariance prior}
 \label{env:app:forecastcovariance}
@@ -198,8 +218,7 @@ quantiles used in isotonic projection use the interpolation rule commonly
 called type 7, while stochastic-model quantiles used for calibration and
 displayed interval limits use type 8 \citep{env-hyndman1996sample}. Raw
 ensembles and deterministic quantile grids use their empirical generalized
-inverse. These finite-representation conventions do not change the fitted
-models.
+inverse.
 
 For an equally weighted empirical distribution
 $G_m=m^{-1}\sum_{i=1}^m\delta_{x_i}$, write
@@ -217,11 +236,8 @@ adjustment are
 The adjustment estimates the parent-distribution score only under independent,
 identically distributed sampling \citep{env-ferro2014fair}; that condition is
 additional for a physical ensemble. It is not applied to deterministic grids
-or point masses. The quantile-grid and exact empirical scores are therefore
-reported as distinct finite-representation calculations
-\citep{env-zamo2018crps}. Pairing symmetric rank levels yields the weighted
-interval-score representation \citep{env-bracher2021evaluating}, but does not
-turn the seven fitted quantiles alone into a complete predictive distribution.
+or point masses. We report the quantile-grid and exact empirical scores
+separately \citep{env-zamo2018crps}.
 
 For EMOS, each lead-specific fit minimizes analytic truncated-normal CRPS
 using four deterministic initial values and bounded L-BFGS-B optimization.
@@ -281,10 +297,9 @@ The inverse transformation is
 +\{U_\gamma(p_0)-L_\gamma(p_0)\}
 \operatorname{logit}^{-1}(\eta).
 \]
-Let $\boldsymbol\alpha=(\eta,\ell)'$ contain these coordinates for one
-channel, and let $\boldsymbol\beta$ contain the state trajectory and
-observation-specific augmentation variables. Under a mean-field
-factorization, define
+Let $\boldsymbol\alpha=(\eta,\ell)'$ and collect the state trajectory and
+observation-specific augmentation variables in $\boldsymbol\beta$. The
+variational update uses
 \[
 \ell(\boldsymbol\alpha)=
 \mathbb E_{r(\boldsymbol\beta)}
@@ -310,14 +325,12 @@ These moments enter the Gaussian state and augmentation updates. Scale and
 skewness remain dependent within each channel's Laplace factor, while factors
 are separated across channels and from the state trajectory.
 
-One outer iteration consists of four operations: (i) filter and smooth the
-stacked Gaussian state using expected observation precisions and offsets;
-(ii) update the positive generalized inverse-Gaussian augmentation variables;
-(iii) update the positive truncated-normal augmentation variables; and (iv)
-optimize each channel's scale--skewness block and recompute its Delta moments.
-The evidence lower bound, state moments, scale moments, and skewness moments
-are monitored after required minimum iteration counts. Forecast-member
-observations use the same observation-level updates with their active source
-selector. This description specifies the posterior approximation used in the
-application; the reproducibility materials provide the full numerical
-diagnostics.
+\begin{advisorrevision}
+Each outer iteration (i) filters and smooths the stacked Gaussian state using
+expected observation precisions and offsets; (ii) updates the positive
+generalized inverse-Gaussian and truncated-normal variables; and (iii)
+optimizes each channel's scale--skewness block and recomputes its Delta
+moments. After the prescribed minimum, the evidence lower bound and the state,
+scale, and skewness moments are monitored for convergence. Updates for issued
+members use the corresponding active source selectors.
+\end{advisorrevision}

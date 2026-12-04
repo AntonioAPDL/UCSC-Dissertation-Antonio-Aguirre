@@ -1,5 +1,11 @@
 # Assistance log
 
+2026-12-04: AI assistance applied the author's Chapter 2 and Appendix B prose
+cuts, clarified the notation and time range of the variational state
+projection, revised four table notes, and replaced the panel headings in
+Figure B.1. The numerical entries, forecasts, and fixed research sources are
+unchanged. Local build and inspection evidence is in `docs/VALIDATION.md`.
+
 2026-12-03: At the author's request, AI assistance aligned the presentation of
 the two December 2022 river-forecast figures and omitted N-M-T1 from Table B.3.
 It changed only display styling, the selected appendix row, connected prose,
@@ -694,3 +700,17 @@ numerical result, figure, table, appendix unit, research source, or concurrent
 run changed. The 74-test fast gate, blue/black 198-page builds, identical
 extracted text, log and font checks, and inspection of physical pages 29--45
 passed.
+
+2026-12-04: At the author's direction, AI assistance completed the final river
+chapter and appendix polish without adding a discrepancy figure. The chapter
+now states the comparisons supported by the latent source--gauge quantile
+location difference. Appendix B gives its posterior projection from the
+smoothed state moments and distinguishes it from an observed product--gauge
+difference. The review removed an unsupported rolling-quantile display from
+the uncommitted work, tightened process-oriented prose, preserved all
+scientific results and imported displays, and corrected float placement so the
+projection remains together and the appendix has no orphan final page. No
+model was refitted and no numerical result, table, tracked figure, research
+source, or concurrent run changed. The 74-test gate, final blue and black
+198-page builds, identical extracted text, log and font checks, and rendered
+inspection passed.

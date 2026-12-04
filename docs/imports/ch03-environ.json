@@ -97,22 +97,22 @@
         "source_path": "tables/compact_publication/main_quantile_loss.tex",
         "destination": "tables/ch03-environ/corrected3/main_quantile_loss.tex",
         "source_sha256": "7c1a3c228a745a4c1770eac7f3aa70b7333395b6ef750b2c4deacfbdd667a5b7",
-        "destination_sha256": "7c1a3c228a745a4c1770eac7f3aa70b7333395b6ef750b2c4deacfbdd667a5b7",
-        "handling": "byte-for-byte copy of the authoritative compact table"
+        "destination_sha256": "3f4a91355b4ebc8f102f4f38b7dd2d3f06471aca9e4ce3eec953220abb21e0ef",
+        "handling": "thesis table adaptation with clarified forecast configuration definitions and unchanged numerical entries"
       },
       {
         "source_path": "tables/compact_publication/main_calibration.tex",
         "destination": "tables/ch03-environ/corrected3/main_calibration.tex",
         "source_sha256": "104f62fbed21cd05724a87d7d1b73943a66469d3df8b0ded001e2d5f9da95838",
-        "destination_sha256": "7801e0506b1632c998463189802f4909436cb91fc8f186c14424990756df5b38",
-        "handling": "dissertation table projection; source counts and scores unchanged; exact count percentages and criterion-aligned emphasis added"
+        "destination_sha256": "fb15dba7cba6c6ee27b315b84aa0b2eec228ebdcae270fe2d5cc848276100e93",
+        "handling": "dissertation table projection with exact count percentages, criterion-aligned emphasis, and clarified forecast configuration definitions. Source counts and scores are unchanged"
       },
       {
         "source_path": "tables/compact_publication/si_origin_crps.tex",
         "destination": "tables/ch03-environ/corrected3/si_origin_crps.tex",
         "source_sha256": "7788901838b02db4605c4bd9fc3fae8f98b4e53882df09a0de6f115e81483bb4",
-        "destination_sha256": "7788901838b02db4605c4bd9fc3fae8f98b4e53882df09a0de6f115e81483bb4",
-        "handling": "byte-for-byte copy of the authoritative compact table"
+        "destination_sha256": "897cc480c859f29df7528d637e650c5a464eadc8a9d759ec8296f09d414ea151",
+        "handling": "thesis table adaptation with clarified forecast configuration definitions and unchanged numerical entries"
       },
       {
         "source_path": "tables/compact_publication/si_component_comparison.tex",
@@ -125,8 +125,8 @@
         "source_path": "tables/compact_publication/si_discharge_score.tex",
         "destination": "tables/ch03-environ/corrected3/si_discharge_score.tex",
         "source_sha256": "cefddc0abfb2a78f058ced16ae3a28c155c158616494e12c710dbcd833d9af80",
-        "destination_sha256": "075f58784ac6db11064000ef1fea49c5223bf32ca2181627fe4ab28517faec42",
-        "handling": "layout-normalized dissertation projection; N-M-T1 row omitted at the author's request; all retained values, labels, caption, and notes unchanged"
+        "destination_sha256": "6e77130d4aa4c4b83555f99a91429a125ab1eccb5bc32aa9e9b0f825581a643c",
+        "handling": "layout-normalized thesis table with clarified forecast configuration definitions. The N-M-T1 row is omitted at the author's request. Retained numerical entries are unchanged"
       },
       {
         "source_path": "artifacts/representative_selected_model_2022_12_25/gamma_summary.csv",
