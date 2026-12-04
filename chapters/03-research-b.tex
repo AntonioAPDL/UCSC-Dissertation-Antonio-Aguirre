@@ -403,15 +403,27 @@ members and one supplied covariate path at each origin; later USGS measurements
 provide verification. Comparisons use 28 leads and the common eight-day
 horizon, with channels entering only while available.
 
-Nine Bayesian variants combine likelihoods N (Gaussian), AL, or exAL with
-configurations U-T1, M-T0, or M-T1. U denotes gauge-only observations and M
-includes external-product channels; every model predicts one gauge. T1
-retains transfer during forecasting. T0 suppresses transfer only during
-forecasting after fitting it historically. AL and exAL models are fitted at
-probabilities $0.05,0.20,0.35,0.50,0.65,0.80,0.95$ and then synthesized.
-These comparisons assess likelihood flexibility, source inclusion, and
-forecast transfer; they are a selected set rather than a fully crossed
-factorial experiment.
+\begin{advisorrevision}
+The nine Bayesian specifications form three groups according to the
+information used during forecasting. The gauge-based specifications N-U-T1,
+AL-U-T1, and exAL-U-T1 use the gauge record and the precipitation,
+soil-water, climate, and lagged transfer covariates. They exclude both the
+retrospective GloFAS/NWS discharge channels and the issued discharge
+ensembles. The source-inclusive, transfer-suppressed specifications N-M-T0,
+AL-M-T0, and exAL-M-T0 use the historical product discrepancies and issued
+discharge ensembles but omit the transfer contribution after the origin. The
+full specifications N-M-T1, AL-M-T1, and exAL-M-T1 retain both the source
+channels and the forecast-period transfer contribution. Every specification
+predicts discharge at the same gauge.
+
+Within each group, N denotes the Gaussian dynamic model. The AL and exAL
+models are fitted at probabilities
+$0.05,0.20,0.35,0.50,0.65,0.80,0.95$ and their predictive distributions are
+then synthesized. Comparisons within a likelihood assess the combined change
+in the stated information set; they do not form a fully crossed component
+experiment. In particular, M-T0 retains the issued discharge ensembles and
+suppresses only the forecast-period transfer contribution.
+\end{advisorrevision}
 
 External references are seasonal climatology, persistence, EMOS-GLOFAS, and
 the raw GloFAS and NWS ensembles. Seasonal climatology is the empirical
@@ -461,15 +473,67 @@ sensitivity.
 \section{Forecast results}
 \label{env:sec:forecastvalidation}
 
-\subsection{Predictive synthesis at a representative origin}
-\label{env:subsec:synthillustration}
+\begin{advisorrevision}
+\subsection{Gauge-based forecasts at the December 2022 origin}
+\label{env:subsec:gaugebasedforecasts}
 
-Figure~\ref{env:fig:synth1} shows the December 25, 2022 exAL-M-T1 predictive
-synthesis alongside the source products. Its mean and pointwise interval
-change with the source forecasts, discrepancy corrections, and transfer
-inputs. The band includes observation variation and propagated model
-uncertainty; it is not an interval for a fitted conditional-quantile
-location.
+Figure~\ref{env:fig:gauge-based-forecasts} compares the three specifications
+that exclude the GloFAS/NWS discharge channels. This origin precedes several
+high-flow observations and provides a direct comparison of the likelihood
+constructions under the same gauge history and transfer inputs. The Gaussian
+forecast remains near the preceding low-flow range. The AL and exAL syntheses
+vary more over the forecast window and are similar to one another, but their
+intervals also fall below the later high-flow observations.
+The corresponding 28-day CRPS values are 2.49968, 1.73376, and 1.70548 for
+N-U-T1, AL-U-T1, and exAL-U-T1, respectively. The remaining origins in
+Table~\ref{tab:crps_all_origins} show that the magnitude of these differences
+varies across forecast windows.
+
+\begin{figure}[!htbp]
+\ifAdvisorRevisionColor\color{advisorrevisionblue}\else\color{black}\fi
+\ifAdvisorRevisionColor
+\captionsetup{font={color=advisorrevisionblue},labelfont={bf,color=advisorrevisionblue}}
+\else
+\captionsetup{font={color=black},labelfont={bf,color=black}}
+\fi
+\centering
+\figalt{Three vertically arranged time-series panels compare Gaussian,
+asymmetric Laplace, and extended asymmetric Laplace gauge-based forecasts for
+December 26, 2022 through January 22, 2023. All panels show the same green
+gauge history, red held-out observations, maroon predictive mean, and pink
+central 95 percent predictive interval. The Gaussian forecast remains near
+low flow, while the two quantile syntheses respond more strongly but remain
+below the largest held-out flows.}
+\includegraphics[width=0.97\textwidth]{figures/ch03-environ/gauge_based_forecasts_2022_12_25.png}
+\caption[Gauge-based forecasts at the December 2022 origin]{Gauge-based
+predictive distributions at the December 25, 2022 origin on the
+$\log(1+x)$ scale, with $x$ in m$^3$/s. Panels show N-U-T1, AL-U-T1, and
+exAL-U-T1 using common dates, observations, axes, and interval definitions.
+The green line gives gauge history, the red dashed line gives held-out USGS
+observations, the maroon line is the predictive mean, and the pink band is the
+pointwise central 95\% predictive interval. The vertical dotted line marks the
+origin; horizontal dashed lines give the same approximate flow references as
+Figure~\ref{env:fig:synth1}. The U specifications exclude retrospective and
+issued GloFAS/NWS discharge channels but retain the forecast-period transfer
+covariates. N gives one Gaussian predictive distribution; the AL and exAL
+panels synthesize seven quantile-specific predictive fits.}
+\label{env:fig:gauge-based-forecasts}
+\end{figure}
+\end{advisorrevision}
+
+\begin{advisorrevision}
+\subsection{Source-inclusive synthesis at the December 2022 origin}
+\label{env:subsec:synthillustration}
+\end{advisorrevision}
+
+\begin{advisorrevision}
+Figure~\ref{env:fig:synth1} shows the exAL-M-T1 synthesis for the same origin
+after adding the retrospective product channels, their estimated discrepancy
+states, and the issued ensembles. Its mean and pointwise interval change with
+the source forecasts, discrepancy corrections, and transfer inputs. The band
+includes observation variation and propagated model uncertainty; it is not an
+interval for a fitted conditional-quantile location.
+\end{advisorrevision}
 
 \begin{figure}[!htbp]
 \centering
@@ -485,25 +549,43 @@ source context. Horizontal guides mark approximately 182 and 429~m$^3$/s.}
 \label{env:fig:synth1}
 \end{figure}
 
+\begin{advisorrevision}
+At this origin, exAL-M-T1 has 28-day CRPS 0.53806, compared with 1.70548 for
+exAL-U-T1. The difference pertains to the complete source-inclusive
+specification: the comparison jointly adds the historical product channels,
+their discrepancy corrections, and the issued ensembles, rather than
+isolating any one of these inputs.
+\end{advisorrevision}
+
 \subsection{Distributional forecast performance}
 \label{env:subsec:benchmarkresults}
 
-Table~\ref{tab:external_benchmarks} compares the nine Bayesian configurations
-and external references. The exAL-M-T1 mean-score reductions relative to
-climatology are 68.6\% over 28 days and 59.0\% over eight days. EMOS-GLOFAS
-also improves on climatology, with skill 0.288 and 0.391; persistence has
-negative skill at both horizons. Raw NWS is scored only over its eight valid
-daily leads.
+\begin{advisorrevision}
+Table~\ref{tab:external_benchmarks} groups the Bayesian configurations by
+forecast information and then gives the external references. The exAL-M-T1
+mean-score reductions relative to climatology are 68.6\% over 28 days and
+59.0\% over eight days. EMOS-GLOFAS also has smaller CRPS than climatology,
+with skill 0.288 and 0.391; persistence has negative skill at both horizons.
+Raw NWS is scored only over its eight valid daily leads.
+\end{advisorrevision}
 
+\begin{advisorrevision}
 \input{tables/ch03-environ/corrected3/main_aggregate.tex}
+\end{advisorrevision}
 
-Within AL and exAL models, source inclusion and retention of forecast transfer
-improve 28-day CRPS at every origin. The exAL-M-T1 model has the lowest score
-among the nine Bayesian variants and raw products at all five 28-day origins.
-The 28-day ranking is not uniform across other likelihoods and horizons:
-N-M-T1 is worse than N-M-T0 at every origin, and the best eight-day method
-varies by origin. Raw NWS has the lowest score in December 2021 and December
-2022, AL-U-T1 in January 2021, and exAL-M-T1 in November 2021 and May 2022.
+\begin{advisorrevision}
+Among the gauge-based specifications, pooled 28-day CRPS is 0.59631 for
+exAL-U-T1, 0.60367 for AL-U-T1, and 0.87008 for N-U-T1. Within the AL and exAL
+models, the full M-T1 specification has smaller 28-day CRPS than U-T1 and
+M-T0 at every origin. These comparisons concern the stated information sets,
+not the separate effect of each source channel. The exAL-M-T1 model has the
+lowest score among the nine Bayesian variants and raw products at all five
+28-day origins. The pattern does not extend uniformly across likelihoods and
+horizons: N-M-T1 has larger CRPS than N-M-T0 at every origin, and the best
+eight-day method varies by origin. Raw NWS has the lowest score in December
+2021 and December 2022, AL-U-T1 in January 2021, and exAL-M-T1 in November
+2021 and May 2022.
+\end{advisorrevision}
 
 EMOS-GLOFAS has smaller CRPS than exAL-M-T1 in May 2022: 28-day CRPS is
 0.01763 versus 0.02273, and eight-day CRPS is 0.02381 versus 0.02567. ExAL-M-T1 improves on

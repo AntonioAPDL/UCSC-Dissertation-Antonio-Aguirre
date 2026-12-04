@@ -1,5 +1,39 @@
 # Validation record
 
+## 2026-12-03 post-defense river comparison revision
+
+The second river unit adds one deterministic three-panel gauge-based forecast
+display, reorganizes the unchanged aggregate results by forecast information,
+and supplies the corresponding main-text and Appendix B interpretation. The
+renderer requires the clean Corrected-3 commit
+`c0bfccaa7cec698c016626ee30187f18a56d495c`, verifies six input hashes and the
+saved representation dimensions, and performs no fitting or resampling. Two
+renders and the tracked PNG have the same SHA-256,
+`ade0d96d3a4919bf0ff4dd9672ab7d5d3dd50aae5371086450c73a35a37dae17`.
+An independent row-keyed comparison confirms that all nine Bayesian rows in
+Table 2.1 retain their source values.
+
+The 71-test fast gate passes together with the research, editorial, advisor,
+author-comment, final voice/style, Chapter 5, manuscript-import, appendix,
+display, accessibility, citation, label, dependency, path, secret, and
+structure controls. The blue review artifact is
+`build/postdefense-river-comparison-blue/main.pdf`: 193 US-Letter pages,
+4,285,898 bytes, SHA-256
+`a847e9fe0ed64965239bdfe9671304f851598ee05b5ed62ea63bd48ecac45459`.
+The black artifact has 193 pages, 4,285,572 bytes, SHA-256
+`99f3a4fc4371d7f6c273530e001f8ce527c25b82a1f1e3e0f151f6cf8366b13d`,
+and byte-identical extracted layout text. Both logs have ten underfull and
+zero overfull boxes, with no blocking citation, reference, label, rerun,
+missing-file, or fatal diagnostic. All 32 fonts are embedded and none is
+Type 3; the PDF remains untagged under the recorded TeX Live 2018 boundary.
+
+Physical pages 36--41 and 146--148 of the blue proof were inspected. The new
+figure and caption, grouped aggregate table, source-inclusive transition,
+all-origin qualification, margins, and page breaks are complete and legible.
+The exact evidence and reproduction command are in
+`docs/post-defense-river-comparison-20261203.md`. This validation does not
+claim an independent Overleaf build, advisor approval, or remote publication.
+
 ## 2026-12-03 post-defense river objective revision
 
 The first river revision changes only `chapters/03-research-b.tex` and the

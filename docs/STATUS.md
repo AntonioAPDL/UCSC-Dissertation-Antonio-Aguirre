@@ -1,5 +1,31 @@
 # Project status
 
+## 2026-12-03 post-defense river comparison revision
+
+The second river-analysis unit is implemented on
+`post-defense/river-objective-20261203`. Chapter 2 now groups the nine
+Bayesian specifications by forecast information, presents a common-scale
+comparison of the three gauge-based forecasts at the December 2022 high-flow
+origin, and then turns to the source-inclusive exAL-M-T1 analysis. The
+aggregate table is reorganized into U-T1, M-T0, and M-T1 groups without a
+numerical change. Appendix B retains the all-origin table and explicitly
+qualifies the selected high-flow case.
+
+The new figure is a deterministic thesis display from six hash-locked saved
+outputs in the clean Corrected-3 authority at
+`c0bfccaa7cec698c016626ee30187f18a56d495c`; no model was refitted and no
+research repository was modified. The figure reproduced byte-for-byte, and
+the article import helper now verifies the thesis-adapted tables without
+overwriting them.
+
+The 71-test fast gate and all source/style/provenance controls pass. Blue and
+black builds contain 193 pages, have identical extracted layout text, and
+have no overfull box or blocking TeX diagnostic. Nine affected pages were
+inspected. The implementation and exact hashes are recorded in
+`docs/post-defense-river-comparison-20261203.md`. The review-color switch
+remains on; no push, merge, GitHub publication, or Overleaf synchronization is
+part of this local unit.
+
 ## 2026-12-03 first post-defense river objective revision
 
 The first river-analysis correction is implemented on

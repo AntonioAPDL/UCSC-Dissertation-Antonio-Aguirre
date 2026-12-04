@@ -636,3 +636,17 @@ inferential target. The model, equations, results, figures, tables, data, and
 research repositories were unchanged. The 71-test gate, blue and black
 191-page builds, text comparison, log checks, and rendered inspection of three
 affected pages passed.
+
+2026-12-03: At the author's direction, AI assistance implemented the second
+post-defense river revision. It organized the nine Bayesian specifications by
+forecast information, produced a deterministic common-scale comparison of the
+three gauge-based forecasts from fixed saved outputs, and placed that evidence
+before the source-inclusive analysis. The aggregate table was regrouped with
+all numerical entries unchanged, and Appendix B was linked to the selected
+high-flow illustration. The revision used the clean Corrected-3 commit and six
+hash-locked inputs; no fitting, simulation, resampling, data change, or
+research-source modification occurred. New prose and displays obey the blue
+advisor-review switch and the established statistical writing and authorial
+voice controls. The 71-test gate, deterministic-render comparison, numerical
+table comparison, blue and black 193-page builds, log and font checks,
+identical extracted text, and inspection of nine affected pages passed.

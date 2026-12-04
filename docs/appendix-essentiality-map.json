@@ -533,7 +533,7 @@
       "action": "RETAIN_CHAPTER_BRIDGE",
       "target_label": "app:hydrology-technical",
       "status": "IMPLEMENTED",
-      "implementation_commit": "c2e4855",
+      "implementation_commit": "WORKTREE-20261203",
       "final_location": "app:hydrology-technical"
     },
     {
@@ -545,7 +545,7 @@
       "action": "RETARGET",
       "target_label": "app:hydrology-mcmc",
       "status": "IMPLEMENTED",
-      "implementation_commit": "c2e4855",
+      "implementation_commit": "WORKTREE-20261203",
       "final_location": "app:hydrology-mcmc"
     },
     {
@@ -557,7 +557,7 @@
       "action": "RETARGET",
       "target_label": "app:hydrology-vb",
       "status": "IMPLEMENTED",
-      "implementation_commit": "c2e4855",
+      "implementation_commit": "WORKTREE-20261203",
       "final_location": "app:hydrology-vb"
     },
     {
@@ -569,7 +569,7 @@
       "action": "REPLACE_WITH_BODY_EVIDENCE",
       "target_label": "",
       "status": "IMPLEMENTED",
-      "implementation_commit": "c2e4855",
+      "implementation_commit": "WORKTREE-20261203",
       "final_location": "body evidence at the former bridge location"
     },
     {
@@ -3833,9 +3833,9 @@
       "reviewer": "Antonio de Leon and dissertation advisors",
       "status": "IMPLEMENTED",
       "implementation": {
-        "commit": "c2e4855",
-        "final_sha256": "8aa802272a12ffce5ca1bfba3d853bbf9765834e44116a6ce3a2ff7cff580d0d",
-        "validation": "Fast, chapter, and release validation passed; clean 184-page build; extracted-text and rendered-page review completed"
+        "commit": "WORKTREE-20261203",
+        "final_sha256": "0954ed4765764e3616d6dfaff02656278b1a4172e3b03b66f69698e0986d6364",
+        "validation": "Post-defense river comparison: fixed-source and deterministic-render checks; 71-test fast gate; 193-page blue/black builds with identical extracted text; affected-page inspection recorded in docs/post-defense-river-comparison-20261203.md"
       }
     },
     {
@@ -3887,9 +3887,9 @@
       "reviewer": "Antonio de Leon and dissertation advisors",
       "status": "IMPLEMENTED",
       "implementation": {
-        "commit": "c2e4855",
-        "final_sha256": "8aa802272a12ffce5ca1bfba3d853bbf9765834e44116a6ce3a2ff7cff580d0d",
-        "validation": "Fast, chapter, and release validation passed; clean 184-page build; extracted-text and rendered-page review completed"
+        "commit": "WORKTREE-20261203",
+        "final_sha256": "0954ed4765764e3616d6dfaff02656278b1a4172e3b03b66f69698e0986d6364",
+        "validation": "Post-defense river comparison: fixed-source and deterministic-render checks; 71-test fast gate; 193-page blue/black builds with identical extracted text; affected-page inspection recorded in docs/post-defense-river-comparison-20261203.md"
       }
     },
     {
@@ -3940,9 +3940,9 @@
       "reviewer": "Antonio de Leon and dissertation advisors",
       "status": "IMPLEMENTED",
       "implementation": {
-        "commit": "c2e4855",
-        "final_sha256": "8aa802272a12ffce5ca1bfba3d853bbf9765834e44116a6ce3a2ff7cff580d0d",
-        "validation": "Fast, chapter, and release validation passed; clean 184-page build; extracted-text and rendered-page review completed"
+        "commit": "WORKTREE-20261203",
+        "final_sha256": "0954ed4765764e3616d6dfaff02656278b1a4172e3b03b66f69698e0986d6364",
+        "validation": "Post-defense river comparison: fixed-source and deterministic-render checks; 71-test fast gate; 193-page blue/black builds with identical extracted text; affected-page inspection recorded in docs/post-defense-river-comparison-20261203.md"
       }
     },
     {
@@ -3993,9 +3993,9 @@
       "reviewer": "Antonio de Leon and dissertation advisors",
       "status": "IMPLEMENTED",
       "implementation": {
-        "commit": "c2e4855",
-        "final_sha256": "8aa802272a12ffce5ca1bfba3d853bbf9765834e44116a6ce3a2ff7cff580d0d",
-        "validation": "Fast, chapter, and release validation passed; clean 184-page build; extracted-text and rendered-page review completed"
+        "commit": "WORKTREE-20261203",
+        "final_sha256": "0954ed4765764e3616d6dfaff02656278b1a4172e3b03b66f69698e0986d6364",
+        "validation": "Post-defense river comparison: fixed-source and deterministic-render checks; 71-test fast gate; 193-page blue/black builds with identical extracted text; affected-page inspection recorded in docs/post-defense-river-comparison-20261203.md"
       }
     },
     {
@@ -4050,9 +4050,9 @@
       "reviewer": "Antonio de Leon and dissertation advisors",
       "status": "IMPLEMENTED",
       "implementation": {
-        "commit": "c2e4855",
-        "final_sha256": "8aa802272a12ffce5ca1bfba3d853bbf9765834e44116a6ce3a2ff7cff580d0d",
-        "validation": "Fast, chapter, and release validation passed; clean 184-page build; extracted-text and rendered-page review completed"
+        "commit": "WORKTREE-20261203",
+        "final_sha256": "0954ed4765764e3616d6dfaff02656278b1a4172e3b03b66f69698e0986d6364",
+        "validation": "Post-defense river comparison: fixed-source and deterministic-render checks; 71-test fast gate; 193-page blue/black builds with identical extracted text; affected-page inspection recorded in docs/post-defense-river-comparison-20261203.md"
       }
     },
     {
@@ -4105,9 +4105,9 @@
       "reviewer": "Antonio de Leon and dissertation advisors",
       "status": "IMPLEMENTED",
       "implementation": {
-        "commit": "c2e4855",
-        "final_sha256": "8aa802272a12ffce5ca1bfba3d853bbf9765834e44116a6ce3a2ff7cff580d0d",
-        "validation": "Fast, chapter, and release validation passed; clean 184-page build; extracted-text and rendered-page review completed"
+        "commit": "WORKTREE-20261203",
+        "final_sha256": "0954ed4765764e3616d6dfaff02656278b1a4172e3b03b66f69698e0986d6364",
+        "validation": "Post-defense river comparison: fixed-source and deterministic-render checks; 71-test fast gate; 193-page blue/black builds with identical extracted text; affected-page inspection recorded in docs/post-defense-river-comparison-20261203.md"
       }
     },
     {
@@ -4160,9 +4160,9 @@
       "reviewer": "Antonio de Leon and dissertation advisors",
       "status": "IMPLEMENTED",
       "implementation": {
-        "commit": "c2e4855",
-        "final_sha256": "8aa802272a12ffce5ca1bfba3d853bbf9765834e44116a6ce3a2ff7cff580d0d",
-        "validation": "Fast, chapter, and release validation passed; clean 184-page build; extracted-text and rendered-page review completed"
+        "commit": "WORKTREE-20261203",
+        "final_sha256": "0954ed4765764e3616d6dfaff02656278b1a4172e3b03b66f69698e0986d6364",
+        "validation": "Post-defense river comparison: fixed-source and deterministic-render checks; 71-test fast gate; 193-page blue/black builds with identical extracted text; affected-page inspection recorded in docs/post-defense-river-comparison-20261203.md"
       }
     },
     {
@@ -16478,9 +16478,9 @@
       "reviewer": "Antonio de Leon and dissertation advisors",
       "status": "IMPLEMENTED",
       "implementation": {
-        "commit": "c2e4855",
-        "final_sha256": "8aa802272a12ffce5ca1bfba3d853bbf9765834e44116a6ce3a2ff7cff580d0d",
-        "validation": "Fast, chapter, and release validation passed; clean 184-page build; extracted-text and rendered-page review completed"
+        "commit": "WORKTREE-20261203",
+        "final_sha256": "0954ed4765764e3616d6dfaff02656278b1a4172e3b03b66f69698e0986d6364",
+        "validation": "Post-defense river comparison: fixed-source and deterministic-render checks; 71-test fast gate; 193-page blue/black builds with identical extracted text; affected-page inspection recorded in docs/post-defense-river-comparison-20261203.md"
       }
     },
     {
@@ -16537,9 +16537,9 @@
       "reviewer": "Antonio de Leon and dissertation advisors",
       "status": "IMPLEMENTED",
       "implementation": {
-        "commit": "c2e4855",
-        "final_sha256": "8aa802272a12ffce5ca1bfba3d853bbf9765834e44116a6ce3a2ff7cff580d0d",
-        "validation": "Fast, chapter, and release validation passed; clean 184-page build; extracted-text and rendered-page review completed"
+        "commit": "WORKTREE-20261203",
+        "final_sha256": "0954ed4765764e3616d6dfaff02656278b1a4172e3b03b66f69698e0986d6364",
+        "validation": "Post-defense river comparison: fixed-source and deterministic-render checks; 71-test fast gate; 193-page blue/black builds with identical extracted text; affected-page inspection recorded in docs/post-defense-river-comparison-20261203.md"
       }
     },
     {

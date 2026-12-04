@@ -76,8 +76,8 @@
         "source_path": "tables/compact_publication/main_aggregate.tex",
         "destination": "tables/ch03-environ/corrected3/main_aggregate.tex",
         "source_sha256": "794bd770af9e8628513f70943cd7f991535673f7905edcc793ecacc0a979f991",
-        "destination_sha256": "794bd770af9e8628513f70943cd7f991535673f7905edcc793ecacc0a979f991",
-        "handling": "byte-for-byte copy of the authoritative compact table"
+        "destination_sha256": "a0bdecb7a6671e9c2330a0fe55cc088b061079a9e1f4db155e3d41d9fcb9dd72",
+        "handling": "thesis display adaptation; numerical entries are unchanged and Bayesian rows are grouped by forecast information set"
       },
       {
         "source_path": "tables/compact_publication/main_quantile_loss.tex",
@@ -113,6 +113,41 @@
         "source_sha256": "cefddc0abfb2a78f058ced16ae3a28c155c158616494e12c710dbcd833d9af80",
         "destination_sha256": "21b101ee9562877fb77834723a11607c7e444c74f4a3365b2a4a2bf33dcac66e",
         "handling": "layout-normalized dissertation projection; values, labels, caption, and notes unchanged"
+      }
+    ],
+    "derived_displays": [
+      {
+        "destination": "figures/ch03-environ/gauge_based_forecasts_2022_12_25.png",
+        "destination_sha256": "ade0d96d3a4919bf0ff4dd9672ab7d5d3dd50aae5371086450c73a35a37dae17",
+        "renderer": "scripts/render_river_gauge_based_comparison.R",
+        "renderer_sha256": "31fd8bb12af46b7a37aa02661243832e411d4e0be82e823d9580eb371540f85d",
+        "handling": "deterministic thesis display derived from fixed saved prediction matrices and observations; no model fit, resampling, or research-source modification",
+        "sources": [
+          {
+            "source_path": "artifacts/no_refit_revision/inputs/predictions/20221225__N-U-T1.rds",
+            "source_sha256": "e008e24d11b9fa07af5808a3b6b81d1d452adc6e50ea2daba32a8a0dd77804b9"
+          },
+          {
+            "source_path": "artifacts/no_refit_revision/inputs/predictions/20221225__AL-U-T1.rds",
+            "source_sha256": "b7de58f982ad73ec8efeeb006b311d33d17db8b940ce72f32c32821246d12798"
+          },
+          {
+            "source_path": "artifacts/no_refit_revision/inputs/predictions/20221225__exAL-U-T1.rds",
+            "source_sha256": "2c60deb8b6e02addb9a7fcad35cc7d119369041968b96039a73693116849d4ce"
+          },
+          {
+            "source_path": "artifacts/no_refit_revision/inputs/usgs_verification.csv",
+            "source_sha256": "acab96303293f2e6b396fcb49270b549df07b8290134de8bec55ff687612465c"
+          },
+          {
+            "source_path": "artifacts/predictive_synthesis_figures/inputs/20221225/retros_post_adapter.csv",
+            "source_sha256": "544108dc35b258df2bda49ebfbba4d979cffc1c3941ddcf8f8a0b49300f12d0e"
+          },
+          {
+            "source_path": "artifacts/no_refit_revision/inputs/representations.csv",
+            "source_sha256": "948d46e27c40ca00ab19e5bfdabbb15cab75d6987d336455675c7aef56a73e31"
+          }
+        ]
       }
     ]
   },

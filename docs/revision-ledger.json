@@ -103,7 +103,7 @@
     {
       "path": "chapters/03-research-b.tex",
       "baseline_sha256": "740e1b2710134fddfeed39bc5b52e4d663f5ef3ef146f49612cc5ac7f39f8fe2",
-      "current_sha256": "afaea2256c270fb9cbd5ec42284364ad8930b3be318dfc7d43cfeb4d0b8f66ba",
+      "current_sha256": "c0d0e42e547ab6d81f952d266096bcea5f125f1b928304acd0a145e18774246d",
       "state": "EDITED",
       "revision_ids": [
         "REV-GLOBAL-BIB-20260916",
@@ -121,7 +121,8 @@
         "REV-AUTHOR-COMMENTS-20261110",
         "REV-FINAL-AUTHOR-STYLE-20261110",
         "REV-FINAL-VOICE-EXDQLM-MTI-20261110",
-        "REV-POSTDEFENSE-RIVER-OBJECTIVE-20261203"
+        "REV-POSTDEFENSE-RIVER-OBJECTIVE-20261203",
+        "REV-POSTDEFENSE-RIVER-COMPARISON-20261203"
       ]
     },
     {
@@ -229,7 +230,7 @@
     {
       "path": "appendices/c-hydrology-technical.tex",
       "baseline_sha256": null,
-      "current_sha256": "8aa802272a12ffce5ca1bfba3d853bbf9765834e44116a6ce3a2ff7cff580d0d",
+      "current_sha256": "0954ed4765764e3616d6dfaff02656278b1a4172e3b03b66f69698e0986d6364",
       "state": "DERIVED_NEW",
       "derived_from": [
         "chapters/03-research-b.tex"
@@ -241,7 +242,46 @@
         "REV-ADVISOR-HYDROLOGY-20261109",
         "REV-ADVISOR-GLOBAL-20261109",
         "REV-FINAL-AUTHOR-STYLE-20261110",
-        "REV-FINAL-VOICE-EXDQLM-MTI-20261110"
+        "REV-FINAL-VOICE-EXDQLM-MTI-20261110",
+        "REV-POSTDEFENSE-RIVER-COMPARISON-20261203"
+      ]
+    },
+    {
+      "path": "tables/ch03-environ/corrected3/main_aggregate.tex",
+      "baseline_sha256": "794bd770af9e8628513f70943cd7f991535673f7905edcc793ecacc0a979f991",
+      "current_sha256": "a0bdecb7a6671e9c2330a0fe55cc088b061079a9e1f4db155e3d41d9fcb9dd72",
+      "state": "EDITED",
+      "revision_ids": [
+        "REV-POSTDEFENSE-RIVER-COMPARISON-20261203"
+      ]
+    },
+    {
+      "path": "figures/ch03-environ/gauge_based_forecasts_2022_12_25.png",
+      "baseline_sha256": null,
+      "current_sha256": "ade0d96d3a4919bf0ff4dd9672ab7d5d3dd50aae5371086450c73a35a37dae17",
+      "state": "DERIVED_NEW",
+      "derived_from": [
+        "artifacts/no_refit_revision/inputs/predictions/20221225__N-U-T1.rds",
+        "artifacts/no_refit_revision/inputs/predictions/20221225__AL-U-T1.rds",
+        "artifacts/no_refit_revision/inputs/predictions/20221225__exAL-U-T1.rds",
+        "artifacts/no_refit_revision/inputs/usgs_verification.csv",
+        "artifacts/predictive_synthesis_figures/inputs/20221225/retros_post_adapter.csv",
+        "artifacts/no_refit_revision/inputs/representations.csv"
+      ],
+      "revision_ids": [
+        "REV-POSTDEFENSE-RIVER-COMPARISON-20261203"
+      ]
+    },
+    {
+      "path": "scripts/render_river_gauge_based_comparison.R",
+      "baseline_sha256": null,
+      "current_sha256": "31fd8bb12af46b7a37aa02661243832e411d4e0be82e823d9580eb371540f85d",
+      "state": "DERIVED_NEW",
+      "derived_from": [
+        "AntonioAPDL/Evironmetrics----Corrected-3@c0bfccaa7cec698c016626ee30187f18a56d495c"
+      ],
+      "revision_ids": [
+        "REV-POSTDEFENSE-RIVER-COMPARISON-20261203"
       ]
     },
     {
@@ -1265,6 +1305,22 @@
       "summary": "Recasts the river chapter around predictive quantiles of future gauge discharge, explains how retrospective product discrepancies connect issued ensemble members to the common future state, identifies importance-weight degeneracy as the obstacle addressed by joint Laplace--Delta scale--skewness updates, and presents predictive synthesis as an additional post-fit procedure. A switchable review environment renders the post-defense revisions in blue without changing the final black-text content.",
       "evidence": "docs/post-defense-river-objective-20261203.md; post-defense committee instructions summarized on 2026-12-02; AntonioAPDL/Evironmetrics----Corrected-3 at c0bfccaa7cec698c016626ee30187f18a56d495c; ignored river-analysis implementation plan.",
       "validation": "Revision-ledger and fixed-source controls, voice/style tests, clean dissertation build, blue/black text comparison, and rendered inspection of the affected chapter pages required before commit."
+    },
+    {
+      "id": "REV-POSTDEFENSE-RIVER-COMPARISON-20261203",
+      "date": "2026-12-03",
+      "paths": [
+        "appendices/c-hydrology-technical.tex",
+        "chapters/03-research-b.tex",
+        "figures/ch03-environ/gauge_based_forecasts_2022_12_25.png",
+        "preamble.tex",
+        "scripts/import_corrected3_hydrology_assets.sh",
+        "scripts/render_river_gauge_based_comparison.R",
+        "tables/ch03-environ/corrected3/main_aggregate.tex"
+      ],
+      "summary": "Organizes the nine river specifications by forecast information, adds a common-scale gauge-based comparison at the December 2022 high-flow origin, and then contrasts that evidence with the complete source-inclusive exAL specification. The aggregate table is regrouped without changing any numerical entry, and the appendix supplies all-origin context for the selected illustration.",
+      "evidence": "docs/post-defense-river-comparison-20261203.md; AntonioAPDL/Evironmetrics----Corrected-3 at c0bfccaa7cec698c016626ee30187f18a56d495c; six hash-locked saved prediction and observation inputs recorded by the deterministic renderer.",
+      "validation": "Fixed-source hashes, deterministic duplicate rendering, table-value preservation, source/style tests, blue and black builds, extracted-text comparison, and rendered inspection of the affected main-text and appendix pages required before commit."
     }
   ]
 }

@@ -47,7 +47,8 @@ class StructureValidationTests(unittest.TestCase):
         dispositions = {
             record["id"]: record["disposition"] for record in refreshed["records"]
         }
-        self.assertEqual(35, len(refreshed["records"]))
+        self.assertEqual(36, len(refreshed["records"]))
+        self.assertEqual("KEEP", dispositions["env:fig:gauge-based-forecasts"])
         self.assertEqual("OMIT", dispositions["rqr2026:fig:mean-tilt-cf-anchors"])
         self.assertEqual("OMIT", dispositions["rqr2026:tab:mean-tilt-cf-mini-study"])
 

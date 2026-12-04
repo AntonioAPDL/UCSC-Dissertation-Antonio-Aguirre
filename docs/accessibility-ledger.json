@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "recorded_at": "2026-11-11",
+  "recorded_at": "2026-12-03",
   "scope": "Every active figure or included graphic in the compiler-recorded thesis graph.",
   "conformance_boundary": "This ledger provides source descriptions only. The muscat TeX Live 2018 PDF is untagged; WCAG 2.1 AA and PDF/UA conformance require a modern tagged build and external checker plus manual review.",
   "production_pdf_status": "UNTAGGED_BASELINE_NOT_ACCESSIBILITY_CONFORMANT",
@@ -43,6 +43,14 @@
       "figure_label": "env:fig:sanlorenzo",
       "alt_text": "Observed USGS daily water flow on the (1 + x) scale, with x measured in m^3/s, May 29, 1987 through December 25, 2022. Horizontal dashed lines show approximate current-rating discharge equivalents of the current NWS minor and major stage categories at BTEC1/USGS 11160500, computed from USGS stage-discharge rating 40.0 and transformed to the plotting scale env-cnrfc_btec1,env-usgs_11160500_rating40. They are operational magnitude references for the discharge scale, not historical flood-stage classifications of daily-mean observations.",
       "description_source": "caption",
+      "status": "REVIEWED"
+    },
+    {
+      "source_path": "chapters/03-research-b.tex",
+      "graphic": "figures/ch03-environ/gauge_based_forecasts_2022_12_25.png",
+      "figure_label": "env:fig:gauge-based-forecasts",
+      "alt_text": "Three vertically arranged time-series panels compare Gaussian, asymmetric Laplace, and extended asymmetric Laplace gauge-based forecasts for December 26, 2022 through January 22, 2023. All panels show the same green gauge history, red held-out observations, maroon predictive mean, and pink central 95 percent predictive interval. The Gaussian forecast remains near low flow, while the two quantile syntheses respond more strongly but remain below the largest held-out flows.",
+      "description_source": "figalt",
       "status": "REVIEWED"
     },
     {

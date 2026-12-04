@@ -41,12 +41,12 @@
       "locator": "docs/display-ledger.json",
       "issue_type": "figure_table_essentiality",
       "severity": "major",
-      "evidence": "The active display ledger contains 35 records: 33 KEEP and 2 OMIT; the compiled lists contain only the retained reader-facing displays.",
+      "evidence": "The active display ledger contains 36 records: 34 KEEP and 2 OMIT; the additional retained display is the post-defense gauge-based river comparison, and the compiled lists contain only retained reader-facing displays.",
       "proposed_action": "Preserve the current display and appendix essentiality decisions unless a scientific claim changes.",
       "source_provenance": "research chapters and their transitive TeX inputs",
       "author_input_required": false,
       "validation": "display-ledger completeness, list lengths, citations, and rendered-page review",
-      "resolution_status": "RESOLVED_AND_REVALIDATED_20261110"
+      "resolution_status": "RESOLVED_AND_REVALIDATED_20261203"
     },
     {
       "id": "ED-GLOBAL-004",

@@ -44,7 +44,7 @@
 \definecolor{advisorrevisionblue}{RGB}{0,65,180}
 \newenvironment{advisorrevision}{%
   \begingroup
-  \ifAdvisorRevisionColor\color{advisorrevisionblue}\fi
+  \ifAdvisorRevisionColor\color{advisorrevisionblue}\else\color{black}\fi
 }{\endgroup}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,calc,fit,positioning}

@@ -93,8 +93,8 @@ def validate(input_root: Path | None = None, require_complete: bool = False) -> 
 
     display = json.loads((ROOT / "docs/display-ledger.json").read_text(encoding="utf-8"))
     dispositions = Counter(record["disposition"] for record in display["records"])
-    if len(display["records"]) != 35 or dispositions != Counter({"KEEP": 33, "OMIT": 2}):
-        raise SystemExit("display ledger must retain 35 records: 33 KEEP and 2 OMIT")
+    if len(display["records"]) != 36 or dispositions != Counter({"KEEP": 34, "OMIT": 2}):
+        raise SystemExit("display ledger must retain 36 records: 34 KEEP and 2 OMIT")
 
     if complete:
         active_text = "\n".join(

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "recorded_at": "2026-11-11",
+  "recorded_at": "2026-12-03",
   "scope": "All labeled figure, table, and longtable environments transitively included by research Chapters 2--5 and their technical appendices after the current-source refresh.",
   "decision_meanings": {
     "KEEP": "retain as a distinct thesis display",
@@ -14,7 +14,7 @@
       "chapter": "ch03-environ",
       "type": "figure",
       "source_file": "chapters/03-research-b.tex",
-      "baseline_line": 513,
+      "baseline_line": 637,
       "disposition": "KEEP",
       "claim_role": "current manuscript evidence retained in the reading chapter",
       "rationale": "Retained by the current manuscript-first source projection as an active main-text or claim-relevant supporting display.",
@@ -26,7 +26,7 @@
       "chapter": "ch03-environ",
       "type": "figure",
       "source_file": "chapters/03-research-b.tex",
-      "baseline_line": 81,
+      "baseline_line": 98,
       "disposition": "KEEP",
       "claim_role": "current manuscript evidence retained in the reading chapter",
       "rationale": "Retained by the current manuscript-first source projection as an active main-text or claim-relevant supporting display.",
@@ -38,7 +38,7 @@
       "chapter": "ch03-environ",
       "type": "figure",
       "source_file": "chapters/03-research-b.tex",
-      "baseline_line": 443,
+      "baseline_line": 549,
       "disposition": "KEEP",
       "claim_role": "current manuscript evidence retained in the reading chapter",
       "rationale": "Retained by the current manuscript-first source projection as an active main-text or claim-relevant supporting display.",
@@ -398,7 +398,7 @@
       "chapter": "ch03-environ",
       "type": "table",
       "source_file": "tables/ch03-environ/corrected3/main_aggregate.tex",
-      "baseline_line": 6,
+      "baseline_line": 8,
       "disposition": "KEEP",
       "claim_role": "current manuscript evidence retained in the reading chapter",
       "rationale": "Retained by the current manuscript-first source projection as an active main-text or claim-relevant supporting display.",
@@ -427,6 +427,18 @@
       "claim_role": "current manuscript evidence retained in the reading chapter",
       "rationale": "Retained by the current manuscript-first source projection as an active main-text or claim-relevant supporting display.",
       "status": "CURRENT_SOURCE_REFRESH",
+      "implementation_status": "IMPLEMENTED"
+    },
+    {
+      "id": "env:fig:gauge-based-forecasts",
+      "chapter": "ch03-environ",
+      "type": "figure",
+      "source_file": "chapters/03-research-b.tex",
+      "baseline_line": 520,
+      "disposition": "KEEP",
+      "claim_role": "common-scale comparison of the three gauge-based predictive specifications at the December 2022 high-flow origin",
+      "rationale": "Retained to separate likelihood and synthesis behavior under the same gauge history and transfer covariates before the source-inclusive analysis; all-origin scores in Appendix B qualify the selected case.",
+      "status": "POSTDEFENSE_RIVER_COMPARISON",
       "implementation_status": "IMPLEMENTED"
     }
   ]
