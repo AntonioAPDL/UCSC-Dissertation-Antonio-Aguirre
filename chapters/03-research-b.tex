@@ -477,17 +477,15 @@ sensitivity.
 \subsection{Gauge-based forecasts at the December 2022 origin}
 \label{env:subsec:gaugebasedforecasts}
 
-Figure~\ref{env:fig:gauge-based-forecasts} compares the three specifications
-that exclude the GloFAS/NWS discharge channels. This origin precedes several
-high-flow observations and provides a direct comparison of the likelihood
-constructions under the same gauge history and transfer inputs. The Gaussian
-forecast remains near the preceding low-flow range. The AL and exAL syntheses
-vary more over the forecast window and are similar to one another, but their
-intervals also fall below the later high-flow observations.
-The corresponding 28-day CRPS values are 2.49968, 1.73376, and 1.70548 for
-N-U-T1, AL-U-T1, and exAL-U-T1, respectively. The remaining origins in
-Table~\ref{tab:crps_all_origins} show that the magnitude of these differences
-varies across forecast windows.
+Figure~\ref{env:fig:gauge-based-forecasts} compares the AL-U-T1 and exAL-U-T1
+specifications, which exclude the GloFAS/NWS discharge channels. This origin
+precedes several high-flow observations and provides a direct comparison of
+the two quantile syntheses under the same gauge history and transfer inputs.
+Their predictive means and intervals are similar: both vary over the forecast
+window, but their intervals fall below the later high-flow observations. The
+corresponding 28-day CRPS values are 1.73376 and 1.70548, respectively. The
+remaining origins in Table~\ref{tab:crps_all_origins} show that the magnitude
+of this difference varies across forecast windows.
 
 \begin{figure}[!htbp]
 \ifAdvisorRevisionColor\color{advisorrevisionblue}\else\color{black}\fi
@@ -497,26 +495,24 @@ varies across forecast windows.
 \captionsetup{font={color=black},labelfont={bf,color=black}}
 \fi
 \centering
-\figalt{Three vertically arranged time-series panels compare Gaussian,
-asymmetric Laplace, and extended asymmetric Laplace gauge-based forecasts for
-December 26, 2022 through January 22, 2023. All panels show the same green
-gauge history, red held-out observations, maroon predictive mean, and pink
-central 95 percent predictive interval. The Gaussian forecast remains near
-low flow, while the two quantile syntheses respond more strongly but remain
+\figalt{Two vertically arranged time-series panels compare asymmetric Laplace
+and extended asymmetric Laplace gauge-based quantile syntheses for December
+26, 2022 through January 22, 2023. Both panels show the same green gauge
+history, red held-out observations, maroon predictive mean, and pink central
+95 percent predictive interval. The two syntheses are similar and remain
 below the largest held-out flows.}
 \includegraphics[width=0.97\textwidth]{figures/ch03-environ/gauge_based_forecasts_2022_12_25.png}
 \caption[Gauge-based forecasts at the December 2022 origin]{Gauge-based
 predictive distributions at the December 25, 2022 origin on the
-$\log(1+x)$ scale, with $x$ in m$^3$/s. Panels show N-U-T1, AL-U-T1, and
-exAL-U-T1 using common dates, observations, axes, and interval definitions.
+$\log(1+x)$ scale, with $x$ in m$^3$/s. Panels show AL-U-T1 and exAL-U-T1
+using common dates, observations, axes, and interval definitions.
 The green line gives gauge history, the red dashed line gives held-out USGS
 observations, the maroon line is the predictive mean, and the pink band is the
 pointwise central 95\% predictive interval. The vertical dotted line marks the
 origin; horizontal dashed lines give the same approximate flow references as
 Figure~\ref{env:fig:synth1}. The U specifications exclude retrospective and
 issued GloFAS/NWS discharge channels but retain the forecast-period transfer
-covariates. N gives one Gaussian predictive distribution; the AL and exAL
-panels synthesize seven quantile-specific predictive fits.}
+covariates. Each panel synthesizes seven quantile-specific predictive fits.}
 \label{env:fig:gauge-based-forecasts}
 \end{figure}
 \end{advisorrevision}

@@ -49,7 +49,7 @@
       "source_path": "chapters/03-research-b.tex",
       "graphic": "figures/ch03-environ/gauge_based_forecasts_2022_12_25.png",
       "figure_label": "env:fig:gauge-based-forecasts",
-      "alt_text": "Three vertically arranged time-series panels compare Gaussian, asymmetric Laplace, and extended asymmetric Laplace gauge-based forecasts for December 26, 2022 through January 22, 2023. All panels show the same green gauge history, red held-out observations, maroon predictive mean, and pink central 95 percent predictive interval. The Gaussian forecast remains near low flow, while the two quantile syntheses respond more strongly but remain below the largest held-out flows.",
+      "alt_text": "Two vertically arranged time-series panels compare asymmetric Laplace and extended asymmetric Laplace gauge-based quantile syntheses for December 26, 2022 through January 22, 2023. Both panels show the same green gauge history, red held-out observations, maroon predictive mean, and pink central 95 percent predictive interval. The two syntheses are similar and remain below the largest held-out flows.",
       "description_source": "figalt",
       "status": "REVIEWED"
     },

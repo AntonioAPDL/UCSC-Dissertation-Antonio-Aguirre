@@ -650,3 +650,11 @@ advisor-review switch and the established statistical writing and authorial
 voice controls. The 71-test gate, deterministic-render comparison, numerical
 table comparison, blue and black 193-page builds, log and font checks,
 identical extracted text, and inspection of nine affected pages passed.
+
+2026-12-03: At the author's direction, the selected-origin river figure was
+reduced from three panels to the two quantile-synthesis panels. The Gaussian
+N-U-T1 result remains in the aggregate and all-origin tables but is no longer
+plotted or discussed in the figure-specific paragraph. The AL and exAL panels
+retain common dates, observations, axes, and interval definitions. The figure
+was reproduced twice from five hash-locked inputs; no fit, score, data source,
+or research repository changed.

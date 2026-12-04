@@ -38,7 +38,6 @@ if (length(source_status) != 0L) {
 }
 
 inputs <- c(
-  n = "artifacts/no_refit_revision/inputs/predictions/20221225__N-U-T1.rds",
   al = "artifacts/no_refit_revision/inputs/predictions/20221225__AL-U-T1.rds",
   exal = "artifacts/no_refit_revision/inputs/predictions/20221225__exAL-U-T1.rds",
   verification = "artifacts/no_refit_revision/inputs/usgs_verification.csv",
@@ -46,7 +45,6 @@ inputs <- c(
   registry = "artifacts/no_refit_revision/inputs/representations.csv"
 )
 expected_hashes <- c(
-  n = "e008e24d11b9fa07af5808a3b6b81d1d452adc6e50ea2daba32a8a0dd77804b9",
   al = "b7de58f982ad73ec8efeeb006b311d33d17db8b940ce72f32c32821246d12798",
   exal = "2c60deb8b6e02addb9a7fcad35cc7d119369041968b96039a73693116849d4ce",
   verification = "acab96303293f2e6b396fcb49270b549df07b8290134de8bec55ff687612465c",
@@ -64,14 +62,13 @@ if (!identical(unname(actual_hashes), unname(expected_hashes))) {
 origin <- as.Date("2022-12-25")
 forecast_dates <- origin + seq_len(28L)
 models <- data.frame(
-  key = c("n", "al", "exal"),
-  id = c("N-U-T1", "AL-U-T1", "exAL-U-T1"),
+  key = c("al", "exal"),
+  id = c("AL-U-T1", "exAL-U-T1"),
   title = c(
-    "(a) Gaussian (N-U-T1)",
-    "(b) Asymmetric Laplace synthesis (AL-U-T1)",
-    "(c) Extended asymmetric Laplace synthesis (exAL-U-T1)"
+    "(a) Asymmetric Laplace synthesis (AL-U-T1)",
+    "(b) Extended asymmetric Laplace synthesis (exAL-U-T1)"
   ),
-  n = c(64L, 2000L, 2000L),
+  n = c(2000L, 2000L),
   stringsAsFactors = FALSE
 )
 
@@ -82,11 +79,11 @@ selected <- registry[
 ]
 selected <- selected[match(models$id, selected$model_id), , drop = FALSE]
 if (
-  nrow(selected) != 3L || anyNA(selected$model_id) ||
+  nrow(selected) != 2L || anyNA(selected$model_id) ||
   !identical(selected$model_id, models$id) ||
-  !identical(as.integer(selected$available_leads), rep(28L, 3L)) ||
+  !identical(as.integer(selected$available_leads), rep(28L, 2L)) ||
   !identical(as.integer(selected$n_values_nominal), models$n) ||
-  !identical(selected$source_scale, rep("log1p_cms", 3L))
+  !identical(selected$source_scale, rep("log1p_cms", 2L))
 ) {
   stop("The fixed representation registry does not match the requested comparison")
 }
@@ -243,7 +240,7 @@ panels <- lapply(seq_along(summaries), function(index) make_panel(summaries[[ind
 combined <- patchwork::wrap_plots(panels, ncol = 1L)
 
 grDevices::png(
-  filename = output_path, width = 6.23, height = 6.45,
+  filename = output_path, width = 6.23, height = 4.55,
   units = "in", res = 300, type = "cairo", bg = "white"
 )
 print(combined)
@@ -256,7 +253,7 @@ if (!file.exists(output_path) || file.info(output_path)$size < 10000L) {
 cat(sprintf(
   paste0(
     "Rendered %s from Corrected-3 %s\n",
-    "Inputs: N=64 values/lead; AL=2000; exAL=2000; 28 forecast leads\n"
+    "Inputs: AL=2000 values/lead; exAL=2000; 28 forecast leads\n"
   ),
   output_path, expected_commit
 ))

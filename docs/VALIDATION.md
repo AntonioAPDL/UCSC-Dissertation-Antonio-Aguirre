@@ -2,14 +2,14 @@
 
 ## 2026-12-03 post-defense river comparison revision
 
-The second river unit adds one deterministic three-panel gauge-based forecast
+The second river unit adds one deterministic two-panel gauge-based forecast
 display, reorganizes the unchanged aggregate results by forecast information,
 and supplies the corresponding main-text and Appendix B interpretation. The
 renderer requires the clean Corrected-3 commit
-`c0bfccaa7cec698c016626ee30187f18a56d495c`, verifies six input hashes and the
+`c0bfccaa7cec698c016626ee30187f18a56d495c`, verifies five input hashes and the
 saved representation dimensions, and performs no fitting or resampling. Two
 renders and the tracked PNG have the same SHA-256,
-`ade0d96d3a4919bf0ff4dd9672ab7d5d3dd50aae5371086450c73a35a37dae17`.
+`171f4ddb11e6c3c891161d71b8318c81a88140371c72b1e14d4c2f492a0b1e3f`.
 An independent row-keyed comparison confirms that all nine Bayesian rows in
 Table 2.1 retain their source values.
 
@@ -18,10 +18,10 @@ author-comment, final voice/style, Chapter 5, manuscript-import, appendix,
 display, accessibility, citation, label, dependency, path, secret, and
 structure controls. The blue review artifact is
 `build/postdefense-river-comparison-blue/main.pdf`: 193 US-Letter pages,
-4,285,898 bytes, SHA-256
-`a847e9fe0ed64965239bdfe9671304f851598ee05b5ed62ea63bd48ecac45459`.
-The black artifact has 193 pages, 4,285,572 bytes, SHA-256
-`99f3a4fc4371d7f6c273530e001f8ce527c25b82a1f1e3e0f151f6cf8366b13d`,
+4,204,284 bytes, SHA-256
+`33bba0850aa405ec3a07e8378fb6fd12b279384c110e7e0949b582b31bdd2104`.
+The black artifact has 193 pages, 4,203,984 bytes, SHA-256
+`d78364fb8c9a4d0fb70eb8abc8a46d16c08b45944cbb435de02696ef7078cef7`,
 and byte-identical extracted layout text. Both logs have ten underfull and
 zero overfull boxes, with no blocking citation, reference, label, rerun,
 missing-file, or fatal diagnostic. All 32 fonts are embedded and none is

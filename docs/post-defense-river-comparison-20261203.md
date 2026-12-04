@@ -4,7 +4,7 @@
 
 This unit implements the second river-analysis revision requested after the
 defense.  It clarifies the information represented by U-T1, M-T0, and M-T1;
-adds a common-scale comparison of the three gauge-based specifications at the
+adds a common-scale comparison of the two gauge-based quantile syntheses at the
 December 25, 2022 forecast origin; and places that comparison before the
 source-inclusive exAL-M-T1 analysis.  The revised sequence is intended to
 separate likelihood and quantile-synthesis behavior from the later change in
@@ -15,7 +15,7 @@ table without making the gauge-based comparison easier to read.  New model
 fits were also unnecessary: the authoritative article repository contains the
 saved prediction matrices, gauge history, verification record, and
 representation registry needed for the requested comparison.  The retained
-three-panel display therefore uses N-U-T1, AL-U-T1, and exAL-U-T1 under common
+two-panel display therefore uses AL-U-T1 and exAL-U-T1 under common
 dates, axes, observations, and interval definitions.  The existing
 exAL-M-T1 figure then shows the complete source-inclusive specification for
 the same origin.
@@ -32,19 +32,18 @@ values before reading any input:
 
 | Input | SHA-256 |
 | --- | --- |
-| `artifacts/no_refit_revision/inputs/predictions/20221225__N-U-T1.rds` | `e008e24d11b9fa07af5808a3b6b81d1d452adc6e50ea2daba32a8a0dd77804b9` |
 | `artifacts/no_refit_revision/inputs/predictions/20221225__AL-U-T1.rds` | `b7de58f982ad73ec8efeeb006b311d33d17db8b940ce72f32c32821246d12798` |
 | `artifacts/no_refit_revision/inputs/predictions/20221225__exAL-U-T1.rds` | `2c60deb8b6e02addb9a7fcad35cc7d119369041968b96039a73693116849d4ce` |
 | `artifacts/no_refit_revision/inputs/usgs_verification.csv` | `acab96303293f2e6b396fcb49270b549df07b8290134de8bec55ff687612465c` |
 | `artifacts/predictive_synthesis_figures/inputs/20221225/retros_post_adapter.csv` | `544108dc35b258df2bda49ebfbba4d979cffc1c3941ddcf8f8a0b49300f12d0e` |
 | `artifacts/no_refit_revision/inputs/representations.csv` | `948d46e27c40ca00ab19e5bfdabbb15cab75d6987d336455675c7aef56a73e31` |
 
-The renderer checks 28 forecast dates, the `log1p_cms` scale, 64 Gaussian
-predictive values per lead, and 2,000 values per lead for each AL and exAL
-synthesis.  It reports predictive means and type-8 pointwise central 95%
+The renderer checks 28 forecast dates, the `log1p_cms` scale, and 2,000 values
+per lead for each AL and exAL synthesis. It reports predictive means and
+type-8 pointwise central 95%
 intervals.  Two independent renders and the tracked output were byte
 identical, with SHA-256
-`ade0d96d3a4919bf0ff4dd9672ab7d5d3dd50aae5371086450c73a35a37dae17`.
+`171f4ddb11e6c3c891161d71b8318c81a88140371c72b1e14d4c2f492a0b1e3f`.
 
 Reproduction from a clean checkout at the fixed commit is:
 
@@ -61,10 +60,11 @@ Rscript scripts/render_river_gauge_based_comparison.R \
   discharge channels while retaining the transfer covariates; M includes the
   discharge-product channels; T1 retains the forecast-period transfer
   contribution and T0 omits it after the origin.
-- Figure 2.2 compares the three gauge-based forecasts.  Their December 2022
-  28-day CRPS values are 2.49968, 1.73376, and 1.70548 for N-U-T1, AL-U-T1,
-  and exAL-U-T1.  Figure 2.3 then presents exAL-M-T1, whose CRPS is 0.53806
-  at the same origin.
+- Figure 2.2 compares the AL-U-T1 and exAL-U-T1 gauge-based quantile
+  syntheses. Their December 2022 28-day CRPS values are 1.73376 and 1.70548.
+  Figure 2.3 then presents exAL-M-T1, whose CRPS is 0.53806 at the same
+  origin. The Gaussian specification remains in Tables 2.1 and B.1 but is not
+  included in the selected-origin figure.
 - The text states that the U-to-M-T1 comparison changes the complete
   information set.  It does not attribute the score difference to an
   individual source channel.
@@ -89,12 +89,12 @@ commentary.
   Appendix B record was reconciled.
 - Blue review PDF:
   `build/postdefense-river-comparison-blue/main.pdf`, 193 US-Letter pages,
-  4,285,898 bytes, SHA-256
-  `a847e9fe0ed64965239bdfe9671304f851598ee05b5ed62ea63bd48ecac45459`.
+  4,204,284 bytes, SHA-256
+  `33bba0850aa405ec3a07e8378fb6fd12b279384c110e7e0949b582b31bdd2104`.
 - Black comparison PDF:
   `build/postdefense-river-comparison-black/main.pdf`, 193 US-Letter pages,
-  4,285,572 bytes, SHA-256
-  `99f3a4fc4371d7f6c273530e001f8ce527c25b82a1f1e3e0f151f6cf8366b13d`.
+  4,203,984 bytes, SHA-256
+  `d78364fb8c9a4d0fb70eb8abc8a46d16c08b45944cbb435de02696ef7078cef7`.
 - Extracted layout text is byte-identical between the two PDFs.  Each log has
   ten underfull notices, no overfull box, and no unresolved citation,
   reference, label, rerun, missing-file, emergency-stop, or fatal diagnostic.

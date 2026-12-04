@@ -502,13 +502,13 @@
     {
       "id": "ART-ENV-007",
       "classification": "empirical_result",
-      "claim": "At the December 25, 2022 origin, 28-day log-scale CRPS is 2.49968 for N-U-T1, 1.73376 for AL-U-T1, 1.70548 for exAL-U-T1, and 0.53806 for the source-inclusive exAL-M-T1 specification.",
+      "claim": "At the December 25, 2022 origin, 28-day log-scale CRPS is 1.73376 for AL-U-T1, 1.70548 for exAL-U-T1, and 0.53806 for the source-inclusive exAL-M-T1 specification.",
       "source_id": "SRC-ENVIRON",
       "commit": "c0bfccaa7cec698c016626ee30187f18a56d495c",
       "source_path": "tables/compact_publication/si_origin_crps.tex",
       "locator": "December 2022 column, 28-day horizon",
       "evidence_level": "E2",
-      "verification_status": "fixed source table checked; the gauge-based display was deterministically rendered twice from six hash-locked saved prediction and observation inputs",
+      "verification_status": "fixed source table checked; the gauge-based display was deterministically rendered twice from five hash-locked saved prediction and observation inputs",
       "qualification": "This is a selected high-flow origin. The exAL-M-T1 comparison changes the complete information set and does not isolate the effect of any one source channel.",
       "dissertation_disposition": "Figure 2.2 and the paired gauge-based/source-inclusive discussion; all-origin context retained in Table B.1",
       "editorial_evidence": "docs/post-defense-river-comparison-20261203.md"

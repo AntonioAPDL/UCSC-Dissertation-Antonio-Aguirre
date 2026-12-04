@@ -118,15 +118,11 @@
     "derived_displays": [
       {
         "destination": "figures/ch03-environ/gauge_based_forecasts_2022_12_25.png",
-        "destination_sha256": "ade0d96d3a4919bf0ff4dd9672ab7d5d3dd50aae5371086450c73a35a37dae17",
+        "destination_sha256": "171f4ddb11e6c3c891161d71b8318c81a88140371c72b1e14d4c2f492a0b1e3f",
         "renderer": "scripts/render_river_gauge_based_comparison.R",
-        "renderer_sha256": "31fd8bb12af46b7a37aa02661243832e411d4e0be82e823d9580eb371540f85d",
+        "renderer_sha256": "8d57401d890a8fb8b2ad2e5ebb04dd1b7d021639e5190291af51f4013fcf2a1a",
         "handling": "deterministic thesis display derived from fixed saved prediction matrices and observations; no model fit, resampling, or research-source modification",
         "sources": [
-          {
-            "source_path": "artifacts/no_refit_revision/inputs/predictions/20221225__N-U-T1.rds",
-            "source_sha256": "e008e24d11b9fa07af5808a3b6b81d1d452adc6e50ea2daba32a8a0dd77804b9"
-          },
           {
             "source_path": "artifacts/no_refit_revision/inputs/predictions/20221225__AL-U-T1.rds",
             "source_sha256": "b7de58f982ad73ec8efeeb006b311d33d17db8b940ce72f32c32821246d12798"

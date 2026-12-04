@@ -103,7 +103,7 @@
     {
       "path": "chapters/03-research-b.tex",
       "baseline_sha256": "740e1b2710134fddfeed39bc5b52e4d663f5ef3ef146f49612cc5ac7f39f8fe2",
-      "current_sha256": "c0d0e42e547ab6d81f952d266096bcea5f125f1b928304acd0a145e18774246d",
+      "current_sha256": "c853304f361268b30e792300943a9ef1751b381b6cf29d9675aa2b0cf4ed04f6",
       "state": "EDITED",
       "revision_ids": [
         "REV-GLOBAL-BIB-20260916",
@@ -122,7 +122,8 @@
         "REV-FINAL-AUTHOR-STYLE-20261110",
         "REV-FINAL-VOICE-EXDQLM-MTI-20261110",
         "REV-POSTDEFENSE-RIVER-OBJECTIVE-20261203",
-        "REV-POSTDEFENSE-RIVER-COMPARISON-20261203"
+        "REV-POSTDEFENSE-RIVER-COMPARISON-20261203",
+        "REV-POSTDEFENSE-RIVER-COMPARISON-FOCUS-20261203"
       ]
     },
     {
@@ -258,10 +259,9 @@
     {
       "path": "figures/ch03-environ/gauge_based_forecasts_2022_12_25.png",
       "baseline_sha256": null,
-      "current_sha256": "ade0d96d3a4919bf0ff4dd9672ab7d5d3dd50aae5371086450c73a35a37dae17",
+      "current_sha256": "171f4ddb11e6c3c891161d71b8318c81a88140371c72b1e14d4c2f492a0b1e3f",
       "state": "DERIVED_NEW",
       "derived_from": [
-        "artifacts/no_refit_revision/inputs/predictions/20221225__N-U-T1.rds",
         "artifacts/no_refit_revision/inputs/predictions/20221225__AL-U-T1.rds",
         "artifacts/no_refit_revision/inputs/predictions/20221225__exAL-U-T1.rds",
         "artifacts/no_refit_revision/inputs/usgs_verification.csv",
@@ -269,19 +269,21 @@
         "artifacts/no_refit_revision/inputs/representations.csv"
       ],
       "revision_ids": [
-        "REV-POSTDEFENSE-RIVER-COMPARISON-20261203"
+        "REV-POSTDEFENSE-RIVER-COMPARISON-20261203",
+        "REV-POSTDEFENSE-RIVER-COMPARISON-FOCUS-20261203"
       ]
     },
     {
       "path": "scripts/render_river_gauge_based_comparison.R",
       "baseline_sha256": null,
-      "current_sha256": "31fd8bb12af46b7a37aa02661243832e411d4e0be82e823d9580eb371540f85d",
+      "current_sha256": "8d57401d890a8fb8b2ad2e5ebb04dd1b7d021639e5190291af51f4013fcf2a1a",
       "state": "DERIVED_NEW",
       "derived_from": [
         "AntonioAPDL/Evironmetrics----Corrected-3@c0bfccaa7cec698c016626ee30187f18a56d495c"
       ],
       "revision_ids": [
-        "REV-POSTDEFENSE-RIVER-COMPARISON-20261203"
+        "REV-POSTDEFENSE-RIVER-COMPARISON-20261203",
+        "REV-POSTDEFENSE-RIVER-COMPARISON-FOCUS-20261203"
       ]
     },
     {
@@ -1321,6 +1323,18 @@
       "summary": "Organizes the nine river specifications by forecast information, adds a common-scale gauge-based comparison at the December 2022 high-flow origin, and then contrasts that evidence with the complete source-inclusive exAL specification. The aggregate table is regrouped without changing any numerical entry, and the appendix supplies all-origin context for the selected illustration.",
       "evidence": "docs/post-defense-river-comparison-20261203.md; AntonioAPDL/Evironmetrics----Corrected-3 at c0bfccaa7cec698c016626ee30187f18a56d495c; six hash-locked saved prediction and observation inputs recorded by the deterministic renderer.",
       "validation": "Fixed-source hashes, deterministic duplicate rendering, table-value preservation, source/style tests, blue and black builds, extracted-text comparison, and rendered inspection of the affected main-text and appendix pages required before commit."
+    },
+    {
+      "id": "REV-POSTDEFENSE-RIVER-COMPARISON-FOCUS-20261203",
+      "date": "2026-12-03",
+      "paths": [
+        "chapters/03-research-b.tex",
+        "figures/ch03-environ/gauge_based_forecasts_2022_12_25.png",
+        "scripts/render_river_gauge_based_comparison.R"
+      ],
+      "summary": "Removes the Gaussian N-U-T1 panel from the selected-origin display and focuses the figure-specific discussion on the AL-U-T1 and exAL-U-T1 quantile syntheses. Gaussian results remain in the complete aggregate and all-origin tables.",
+      "evidence": "Author direction on 2026-12-03; docs/post-defense-river-comparison-20261203.md; fixed Corrected-3 AL and exAL prediction matrices and observation inputs.",
+      "validation": "Five fixed-source hashes, deterministic duplicate rendering, source/style tests, blue and black builds, extracted-text comparison, and affected-page inspection required before commit."
     }
   ]
 }

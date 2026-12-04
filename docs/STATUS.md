@@ -5,13 +5,13 @@
 The second river-analysis unit is implemented on
 `post-defense/river-objective-20261203`. Chapter 2 now groups the nine
 Bayesian specifications by forecast information, presents a common-scale
-comparison of the three gauge-based forecasts at the December 2022 high-flow
-origin, and then turns to the source-inclusive exAL-M-T1 analysis. The
-aggregate table is reorganized into U-T1, M-T0, and M-T1 groups without a
-numerical change. Appendix B retains the all-origin table and explicitly
+comparison of the AL and exAL gauge-based quantile syntheses at the December
+2022 high-flow origin, and then turns to the source-inclusive exAL-M-T1
+analysis. The aggregate table is reorganized into U-T1, M-T0, and M-T1 groups
+without a numerical change. Appendix B retains the all-origin table and explicitly
 qualifies the selected high-flow case.
 
-The new figure is a deterministic thesis display from six hash-locked saved
+The new figure is a deterministic thesis display from five hash-locked saved
 outputs in the clean Corrected-3 authority at
 `c0bfccaa7cec698c016626ee30187f18a56d495c`; no model was refitted and no
 research repository was modified. The figure reproduced byte-for-byte, and
