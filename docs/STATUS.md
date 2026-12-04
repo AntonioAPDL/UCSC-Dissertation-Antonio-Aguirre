@@ -1,5 +1,30 @@
 # Project status
 
+## 2026-12-03 post-defense fitted river interpretation
+
+The fitted-model river unit is implemented and locally validated on
+`post-defense/river-objective-20261203`. Chapter 2 now interprets the selected
+exAL-M-T1 shape and working-likelihood scale summaries and directs the reader
+to a selective Appendix B.2. The appendix adds two readable parameter tables
+and one combined dry/wet fitted-quantile figure. The interpretation is limited
+to the December 25, 2022 variational fit and explicitly distinguishes working
+likelihood scale from predictive standard deviation and total fitted quantiles
+from a latent-state decomposition.
+
+All evidence is fixed to the clean Corrected-3 commit
+`c0bfccaa7cec698c016626ee30187f18a56d495c`. The import verifier checks every
+rounded entry in both 21-row source CSVs and the byte identity of both figure
+panels. No model, state decomposition, simulation, resampling, forecast, or
+research repository changed. The long-cycle and historical discrepancy
+graphics remain excluded.
+
+The 72-test fast gate passes. Final blue and black builds contain 198 pages,
+have byte-identical extracted layout text, and have no overfull box or blocking
+TeX diagnostic. Nine affected pages were inspected. Exact hashes and checks
+are recorded in `docs/post-defense-river-fitted-interpretation-20261203.md`.
+The review-color switch remains on. No push, merge, GitHub publication,
+Overleaf synchronization, or advisor circulation is included in this unit.
+
 ## 2026-12-03 post-defense river comparison revision
 
 The second river-analysis unit is implemented on

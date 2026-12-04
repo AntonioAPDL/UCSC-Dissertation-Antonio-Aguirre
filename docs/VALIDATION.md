@@ -1,5 +1,37 @@
 # Validation record
 
+## 2026-12-03 post-defense fitted river interpretation
+
+The third river unit adds selected-fit exAL shape and scale summaries and a
+single combined dry/wet fitted-quantile display. The source authority is the
+clean Corrected-3 commit
+`c0bfccaa7cec698c016626ee30187f18a56d495c`. The import helper verified the
+fixed hashes, exactly 21 rows in each parameter CSV, every displayed median
+and interval endpoint after four-decimal rounding, and byte-identical figure
+panels. No scientific fit or research-source write was performed.
+
+The complete fast gate passes all 72 tests together with the research,
+editorial, advisor, author-comment, final voice/style, Chapter 5,
+manuscript-import, provenance, accessibility, citation, label, dependency,
+and structure controls. The blue review artifact is
+`build/postdefense-river-fitted-final-blue/main.pdf`: 198 US-Letter pages,
+8,297,272 bytes, SHA-256
+`5e37ecaac4cd36205dc6b8be1eca776e9089080484921c5433da92e6ba32d28f`.
+The black artifact has 198 pages, 8,296,893 bytes, SHA-256
+`998bd57170b33e2029fb812c1d4b013921ad4e1e4079b6046017195151693df0`,
+and byte-identical extracted layout text. Both logs have ten underfull and zero
+overfull boxes, with no blocking citation, reference, duplicate-label, rerun,
+emergency-stop, or fatal diagnostic. All 32 fonts are embedded and none is
+Type 3; the PDF remains untagged under the recorded TeX Live 2018 boundary.
+
+Physical pages 42--46, 148, and 152--154 of the final blue proof were rendered
+and inspected. The earlier calibration displays precede the uninterrupted new
+subsection; both normal-size parameter tables and the combined trajectory
+figure are complete and legible. The exact evidence, exclusions, and hashes
+are in `docs/post-defense-river-fitted-interpretation-20261203.md`. This
+validation does not claim an independent Overleaf build, advisor approval, or
+remote publication.
+
 ## 2026-12-03 post-defense river comparison revision
 
 The second river unit adds one deterministic two-panel gauge-based forecast

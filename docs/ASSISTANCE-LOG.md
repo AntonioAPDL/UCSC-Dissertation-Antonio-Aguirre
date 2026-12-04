@@ -1,5 +1,17 @@
 # Assistance log
 
+2026-12-03: At the author's request, AI assistance completed the fitted-model
+interpretation unit of the post-defense river revision. It verified two
+selected-fit parameter CSVs and two fitted-quantile graphics against the fixed
+Corrected-3 commit, prepared readable thesis tables, integrated one selective
+appendix figure, and added a qualified Chapter 2 interpretation. It also
+corrected float placement so the new subsection reads without interruption.
+No river model, state decomposition, simulation, resampling, forecast, data
+object, or research repository changed. The complete fast gate passed; blue
+and black builds had identical extracted text; and all affected pages were
+rendered and inspected. Git publication and independent Overleaf compilation
+were not performed.
+
 2026-12-03: At the author's request, AI assistance implemented the first
 post-defense river-chapter correction.  It compared the current chapter with
 the fixed Corrected-3 article, revised the inferential-target and contribution
