@@ -125,8 +125,8 @@
         "source_path": "tables/compact_publication/si_discharge_score.tex",
         "destination": "tables/ch03-environ/corrected3/si_discharge_score.tex",
         "source_sha256": "cefddc0abfb2a78f058ced16ae3a28c155c158616494e12c710dbcd833d9af80",
-        "destination_sha256": "21b101ee9562877fb77834723a11607c7e444c74f4a3365b2a4a2bf33dcac66e",
-        "handling": "layout-normalized dissertation projection; values, labels, caption, and notes unchanged"
+        "destination_sha256": "075f58784ac6db11064000ef1fea49c5223bf32ca2181627fe4ab28517faec42",
+        "handling": "layout-normalized dissertation projection; N-M-T1 row omitted at the author's request; all retained values, labels, caption, and notes unchanged"
       },
       {
         "source_path": "artifacts/representative_selected_model_2022_12_25/gamma_summary.csv",
@@ -146,7 +146,7 @@
     "derived_displays": [
       {
         "destination": "figures/ch03-environ/gauge_based_forecasts_2022_12_25.png",
-        "destination_sha256": "171f4ddb11e6c3c891161d71b8318c81a88140371c72b1e14d4c2f492a0b1e3f",
+        "destination_sha256": "ae17dee9e711f164a94b255224c5456094c38d5ba15bf437e66941ca7fdbf376",
         "renderer": "scripts/render_river_gauge_based_comparison.R",
         "renderer_sha256": "8d57401d890a8fb8b2ad2e5ebb04dd1b7d021639e5190291af51f4013fcf2a1a",
         "handling": "deterministic thesis display derived from fixed saved prediction matrices and observations; no model fit, resampling, or research-source modification",

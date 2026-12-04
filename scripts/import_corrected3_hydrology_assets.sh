@@ -26,7 +26,7 @@ entries=(
   "tables/compact_publication/main_quantile_loss.tex|tables/ch03-environ/corrected3/main_quantile_loss.tex|7c1a3c228a745a4c1770eac7f3aa70b7333395b6ef750b2c4deacfbdd667a5b7|7c1a3c228a745a4c1770eac7f3aa70b7333395b6ef750b2c4deacfbdd667a5b7"
   "tables/compact_publication/si_origin_crps.tex|tables/ch03-environ/corrected3/si_origin_crps.tex|7788901838b02db4605c4bd9fc3fae8f98b4e53882df09a0de6f115e81483bb4|7788901838b02db4605c4bd9fc3fae8f98b4e53882df09a0de6f115e81483bb4"
   "tables/compact_publication/si_component_comparison.tex|tables/ch03-environ/corrected3/si_component_comparison.tex|e30b9dd76cfe68320f8128a4d9bd746747a8c4addd43b1db4e86f9494351e266|e30b9dd76cfe68320f8128a4d9bd746747a8c4addd43b1db4e86f9494351e266"
-  "tables/compact_publication/si_discharge_score.tex|tables/ch03-environ/corrected3/si_discharge_score.tex|cefddc0abfb2a78f058ced16ae3a28c155c158616494e12c710dbcd833d9af80|21b101ee9562877fb77834723a11607c7e444c74f4a3365b2a4a2bf33dcac66e"
+  "tables/compact_publication/si_discharge_score.tex|tables/ch03-environ/corrected3/si_discharge_score.tex|cefddc0abfb2a78f058ced16ae3a28c155c158616494e12c710dbcd833d9af80|075f58784ac6db11064000ef1fea49c5223bf32ca2181627fe4ab28517faec42"
 )
 
 temporary_dir=$(mktemp -d)
@@ -45,6 +45,7 @@ for entry in "${entries[@]}"; do
   install -m 0644 "$temporary_file" "$project_root/$destination"
   case "$destination" in
     tables/ch03-environ/corrected3/si_discharge_score.tex)
+      perl -ni -e 'print unless /^N-M-T1\s*&/' "$project_root/$destination"
       perl -0pi -e 's/\\begin\{tabular\}\{lrrrr\}/\\resizebox{\\textwidth}{!}{%\n\\begin{tabular}{lrrrr}/; s/\\end\{tabular\}\n\\begin\{tablenotes\}/\\end{tabular}%\n}\n\\begin{tablenotes}/' "$project_root/$destination"
       ;;
   esac

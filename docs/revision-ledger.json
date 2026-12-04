@@ -232,7 +232,7 @@
     {
       "path": "appendices/c-hydrology-technical.tex",
       "baseline_sha256": null,
-      "current_sha256": "528183e705c723bd47623d4bee130943a9fd1f7692f51e3aac092fe05cdc26a0",
+      "current_sha256": "e507b448f21240f25676b9d20dcb457f93f85422220f5683472971f2af848a81",
       "state": "DERIVED_NEW",
       "derived_from": [
         "chapters/03-research-b.tex"
@@ -246,7 +246,8 @@
         "REV-FINAL-AUTHOR-STYLE-20261110",
         "REV-FINAL-VOICE-EXDQLM-MTI-20261110",
         "REV-POSTDEFENSE-RIVER-COMPARISON-20261203",
-        "REV-POSTDEFENSE-RIVER-FITTED-INTERPRETATION-20261203"
+        "REV-POSTDEFENSE-RIVER-FITTED-INTERPRETATION-20261203",
+        "REV-POSTDEFENSE-RIVER-DISPLAY-CONSISTENCY-20261203"
       ]
     },
     {
@@ -285,7 +286,7 @@
     {
       "path": "figures/ch03-environ/gauge_based_forecasts_2022_12_25.png",
       "baseline_sha256": null,
-      "current_sha256": "171f4ddb11e6c3c891161d71b8318c81a88140371c72b1e14d4c2f492a0b1e3f",
+      "current_sha256": "ae17dee9e711f164a94b255224c5456094c38d5ba15bf437e66941ca7fdbf376",
       "state": "DERIVED_NEW",
       "derived_from": [
         "artifacts/no_refit_revision/inputs/predictions/20221225__AL-U-T1.rds",
@@ -296,20 +297,22 @@
       ],
       "revision_ids": [
         "REV-POSTDEFENSE-RIVER-COMPARISON-20261203",
-        "REV-POSTDEFENSE-RIVER-COMPARISON-FOCUS-20261203"
+        "REV-POSTDEFENSE-RIVER-COMPARISON-FOCUS-20261203",
+        "REV-POSTDEFENSE-RIVER-DISPLAY-CONSISTENCY-20261203"
       ]
     },
     {
       "path": "scripts/render_river_gauge_based_comparison.R",
       "baseline_sha256": null,
-      "current_sha256": "8d57401d890a8fb8b2ad2e5ebb04dd1b7d021639e5190291af51f4013fcf2a1a",
+      "current_sha256": "b9d9c369a8514d5f8466ada28ba8143e24b449582a8bca50cada17d8009febb9",
       "state": "DERIVED_NEW",
       "derived_from": [
         "AntonioAPDL/Evironmetrics----Corrected-3@c0bfccaa7cec698c016626ee30187f18a56d495c"
       ],
       "revision_ids": [
         "REV-POSTDEFENSE-RIVER-COMPARISON-20261203",
-        "REV-POSTDEFENSE-RIVER-COMPARISON-FOCUS-20261203"
+        "REV-POSTDEFENSE-RIVER-COMPARISON-FOCUS-20261203",
+        "REV-POSTDEFENSE-RIVER-DISPLAY-CONSISTENCY-20261203"
       ]
     },
     {
@@ -1377,6 +1380,20 @@
       "summary": "Adds selected-fit interpretation of source-specific exAL shape and working-likelihood scale, two readable Appendix B tables, and one combined dry/wet fitted-quantile display. The revision distinguishes approximate parameter summaries from predictive uncertainty and total fitted trajectories from individual latent state components.",
       "evidence": "AntonioAPDL/Evironmetrics----Corrected-3 at c0bfccaa7cec698c016626ee30187f18a56d495c; hash-locked gamma and sigma CSV summaries; byte-identical dry and wet manuscript figures.",
       "validation": "Exact CSV-to-table comparison, fixed-source hash checks, source/style/provenance tests, blue and black builds, extracted-text comparison, and affected-page inspection required before commit."
+    },
+    {
+      "id": "REV-POSTDEFENSE-RIVER-DISPLAY-CONSISTENCY-20261203",
+      "date": "2026-12-03",
+      "paths": [
+        "appendices/c-hydrology-technical.tex",
+        "figures/ch03-environ/gauge_based_forecasts_2022_12_25.png",
+        "scripts/import_corrected3_hydrology_assets.sh",
+        "scripts/render_river_gauge_based_comparison.R",
+        "tables/ch03-environ/corrected3/si_discharge_score.tex"
+      ],
+      "summary": "Aligns the gauge-based forecast display with the source-inclusive figure by using a uniform white canvas, common title and axis styling, and labeled flow references. Omits the N-M-T1 row from the dissertation projection of the discharge-scale table at the author's request; all retained table values are unchanged.",
+      "evidence": "Author direction on 2026-12-03; hash-locked Corrected-3 inputs at c0bfccaa7cec698c016626ee30187f18a56d495c; deterministic duplicate rendering; fixed source table projection.",
+      "validation": "Deterministic render identity, import-projection hash check, focused regression tests, clean blue build, and rendered inspection of Figures 2.2--2.3 and Table B.3 required before commit."
     }
   ]
 }

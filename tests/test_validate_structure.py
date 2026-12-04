@@ -78,6 +78,24 @@ class StructureValidationTests(unittest.TestCase):
         self.assertEqual(21, sigma.count(r"\shortstack"))
         self.assertNotIn("historical_component_80month", appendix)
 
+    def test_river_forecast_figures_share_a_white_canvas_and_table_is_curated(self):
+        renderer = (
+            ROOT / "scripts/render_river_gauge_based_comparison.R"
+        ).read_text(encoding="utf-8")
+        table = (
+            ROOT / "tables/ch03-environ/corrected3/si_discharge_score.tex"
+        ).read_text(encoding="utf-8")
+        appendix = (
+            ROOT / "appendices/c-hydrology-technical.tex"
+        ).read_text(encoding="utf-8")
+
+        self.assertNotIn("#F7F1E6", renderer)
+        self.assertIn('panel.background = ggplot2::element_rect(fill = "white"', renderer)
+        self.assertIn('"Lower flow reference", "Upper flow reference"', renderer)
+        self.assertNotIn("N-M-T1 &", table)
+        self.assertIn("N-M-T0 &", table)
+        self.assertNotIn("extreme-tail sensitivity of N-M-T1", appendix)
+
     def test_active_graph_contains_scientific_appendices_not_demo(self):
         files, _ = MODULE.active_tex_files()
         relative = {str(path.relative_to(ROOT)) for path in files}

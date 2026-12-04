@@ -135,6 +135,12 @@ summaries <- lapply(seq_len(nrow(models)), function(index) {
 history_plot <- data.frame(date = history$Date, value = history$USGS)
 verification_plot <- data.frame(date = verification$date, value = verification$Y)
 reference_levels <- c(log1p(181.7772), log1p(428.7728))
+reference_labels <- data.frame(
+  date = rep(max(forecast_dates), 2L),
+  value = reference_levels,
+  label = c("Lower flow reference", "Upper flow reference"),
+  stringsAsFactors = FALSE
+)
 
 colors <- c(
   "USGS history" = "#238B45",
@@ -150,10 +156,6 @@ line_types <- c(
 make_panel <- function(summary, index) {
   show_x <- index == nrow(models)
   ggplot2::ggplot() +
-    ggplot2::annotate(
-      "rect", xmin = origin, xmax = max(forecast_dates),
-      ymin = -Inf, ymax = Inf, fill = "#F7F1E6", alpha = 0.58
-    ) +
     ggplot2::geom_hline(
       yintercept = reference_levels, color = "#607080",
       linewidth = 0.30, linetype = "dashed"
@@ -196,6 +198,12 @@ make_panel <- function(summary, index) {
       xintercept = origin, color = "#5F6B78",
       linewidth = 0.40, linetype = "dotted"
     ) +
+    ggplot2::geom_text(
+      data = reference_labels,
+      ggplot2::aes(x = date, y = value, label = label),
+      inherit.aes = FALSE, hjust = 1.02, vjust = -0.3,
+      size = 2.6, color = "#4A5568", fontface = "italic"
+    ) +
     ggplot2::scale_color_manual(values = colors, breaks = names(colors)) +
     ggplot2::scale_linetype_manual(values = line_types, breaks = names(line_types)) +
     ggplot2::scale_fill_manual(
@@ -221,13 +229,15 @@ make_panel <- function(summary, index) {
     ) +
     ggplot2::theme_minimal(base_family = "DejaVu Sans", base_size = 9) +
     ggplot2::theme(
+      plot.background = ggplot2::element_rect(fill = "white", color = NA),
+      panel.background = ggplot2::element_rect(fill = "white", color = NA),
       panel.grid.major = ggplot2::element_line(color = "#DCE3EA", linewidth = 0.30),
       panel.grid.minor = ggplot2::element_blank(),
-      axis.title = ggplot2::element_text(size = 8.5),
+      axis.title = ggplot2::element_text(size = 8.5, face = "bold", color = "#243B53"),
       axis.text = ggplot2::element_text(size = 7.6, color = "#25364D"),
       axis.text.x = if (show_x) ggplot2::element_text() else ggplot2::element_blank(),
       axis.ticks.x = if (show_x) ggplot2::element_line() else ggplot2::element_blank(),
-      plot.title = ggplot2::element_text(size = 9.2, face = "bold", hjust = 0),
+      plot.title = ggplot2::element_text(size = 9.2, face = "bold", color = "#18202A", hjust = 0),
       legend.position = "none",
       legend.title = ggplot2::element_blank(),
       legend.text = ggplot2::element_text(size = 7.6),
