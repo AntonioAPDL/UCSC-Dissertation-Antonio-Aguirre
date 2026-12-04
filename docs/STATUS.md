@@ -7,14 +7,17 @@ The first river-analysis correction is implemented on
 quantiles of future USGS gauge discharge, explains how paired retrospective
 records inform source-specific discrepancies, and states how issued ensemble
 members enter the common future state through those evolved discrepancies.
-Predictive synthesis and Laplace--Delta computation follow the primary
-hydrologic target.  No model, equation, result, figure, table, appendix, or
-research source changed.
+The revision also identifies importance-weight degeneracy in the inherited
+ISVB update as the principal obstacle addressed by the joint Laplace--Delta
+scale--skewness approximation.  Quantile-specific inference and forecasting
+remain the primary analysis; synthesis is now described as an additional
+post-fit procedure for combining the completed fits.  No model, equation,
+result, figure, table, appendix, or research source changed.
 
 A single switchable environment renders the post-defense revisions in blue for
 advisor review and in black for the eventual filing copy.  The 71-test fast
-gate passes.  Blue and black builds both contain 190 pages and have identical
-extracted layout text.  Physical pages 24 and 29 of the blue build were
+gate passes.  Blue and black builds both contain 191 pages and have identical
+extracted layout text.  Physical pages 25, 31, and 32 of the blue build were
 inspected without a layout defect.  The exact scope and evidence are recorded
 in `docs/post-defense-river-objective-20261203.md`.
 

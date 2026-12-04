@@ -34,8 +34,28 @@ The revised chapter now states the inferential sequence directly:
    discrepancy evolved to the forecast lead;
 4. the future gauge channel depends on the common state and transfer term, not
    on a source-discrepancy term; and
-5. predictive synthesis and Laplace--Delta variational computation follow the
-   primary hydrologic correction contribution.
+5. Laplace--Delta variational computation supports repeated quantile-specific
+   fits, while predictive synthesis is an additional procedure applied after
+   those fits.
+
+The computational wording was checked against Barata, Prado, and Sans\'o's
+exDQLM article, Barata's dissertation, the current `exdqlm` article, and the
+legacy `exdqlmISVB()` implementation.  The earlier ISVB procedure uses
+weighted particles for the nonconjugate scale--skewness block and fixes scale
+using an AL fit to facilitate convergence.  Its particle weights can
+concentrate, sharply reducing effective sample size.  The chapter calls this
+phenomenon *importance-weight degeneracy*, rather than *particle collapse*,
+because the former is the standard importance-sampling term and the latter
+could be mistaken for a particle-filter result.  Laplace--Delta removes the
+stochastic importance-sampling step and approximates scale and skewness
+jointly on transformed coordinates.
+
+The revised contribution hierarchy is now explicit.  Quantile-specific
+inference and forecasting for gauge discharge are the primary analysis.  The
+separate fitted predictive distributions subsequently motivate a post-fit
+synthesis procedure that combines their information into a nondecreasing
+marginal predictive quantile function.  Synthesis is not presented as the
+primary inferential target.
 
 The discrepancy is described as a dynamic statistical component, without a
 causal interpretation or a fixed-bias interpretation.  The prose distinguishes
@@ -55,17 +75,18 @@ literal color commands are used.
 - The fast gate passes all 71 tests and the research, editorial, advisor,
   voice/style, import, provenance, citation, label, dependency, and structure
   checks.
-- The blue review build is 190 US-Letter pages, with SHA-256
-  `c415e0e14ad959c7be0458df2408efc8163cf00cfc1ebaa8f4e0d2ab8bafaf25`.
-- The black comparison build is 190 US-Letter pages, with SHA-256
-  `30f888bcfb3226a4f9585cf710223335d1821ad7408327af40302ac83d18de35`.
+- The blue review build is 191 US-Letter pages, with SHA-256
+  `dd6ee548d6a5269a568d75e77334fca6d2d996c4d37d32c98f23e60a089c2e9c`.
+- The black comparison build is 191 US-Letter pages, with SHA-256
+  `992955b7efeff3c7025de999751c5dbcebe1cc3771fce18b20092fd8b89d5fa6`.
 - Extracted layout text from the blue and black builds is byte-identical.
 - Both builds have zero overfull boxes and no unresolved citation, reference,
   duplicate-label, rerun, missing-file, or fatal diagnostic.  Ten pre-existing
   underfull-box notices remain.
-- Physical pages 24 and 29 of the blue build were rendered and inspected.  The
-  revised text is visibly blue, legible, within the established margins, and
-  correctly placed after the literature discussion and state-space equations.
+- Physical pages 25, 31, and 32 of the blue build were rendered and inspected.
+  The contribution statement, computational explanation, and post-fit
+  synthesis transition are visibly blue, legible, within the established
+  margins, and adjacent to the relevant unchanged material.
 
 This validation establishes the first local editorial unit.  It does not
 represent advisor acceptance, an Overleaf build, a new scientific analysis, or

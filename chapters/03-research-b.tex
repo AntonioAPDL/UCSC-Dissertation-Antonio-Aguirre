@@ -42,21 +42,25 @@ measurements at the gauge. Forecast-period precipitation, soil-water, and
 climate inputs enter through a separate dynamic transfer component.
 
 Within dynamic quantile linear models (DQLMs;
-\citealp{env-gourieroux2008dqlm,env-goncalves,exd-me}), our contributions are
-threefold. First, we formulate a shared latent quantile process that
+\citealp{env-gourieroux2008dqlm,env-goncalves,exd-me}), the chapter makes
+three related contributions. First, we formulate a shared latent quantile
+process that
 distinguishes the gauge target from retrospective products and issued
 ensembles. Source-specific dynamic discrepancies are estimated from the paired
 historical records and propagated into the forecast period, allowing products
 with different horizons to inform posterior predictive quantiles of future
-gauge discharge. Second, predictive synthesis combines the full predictive
-distributions from separately fitted quantile models, including their tails,
-into a nondecreasing marginal quantile function. Third, a Laplace--Delta
-variational approximation provides joint nonconjugate updates of the scale and
-skewness parameters in the extended DQLM. The first two contributions address
-the hydrologic combination problem; the third supplies the computation needed
-for repeated fits to a multi-decade daily record. These contributions extend,
-rather than replace, the DQLM and extended asymmetric Laplace foundations
-cited above.
+gauge discharge. Second, we develop a Laplace--Delta variational approximation
+for joint nonconjugate updates of the scale and skewness parameters in the
+extended DQLM. The earlier importance-sampling update can concentrate nearly
+all weight on a small number of sampled particles. Avoiding this
+importance-weight degeneracy while treating scale and skewness jointly was the
+principal computational challenge in fitting the variational model; the
+Laplace--Delta update makes repeated fits to the multi-decade daily record
+practical. Third, the resulting quantile-specific fits motivate an additional
+post-fit synthesis procedure. It combines their predictive distributions,
+including the outer fitted tails, into a nondecreasing marginal quantile
+function. The primary analysis remains quantile-specific inference and
+forecasting; synthesis assembles information from the completed fits.
 \end{advisorrevision}
 
 The application concerns daily San Lorenzo River flow at Big Trees,
@@ -290,10 +294,18 @@ expectations \citep{exd-wang2013nonconjugatevb}.
 Appendix~\ref{app:hydrology-technical}, especially
 Section~\ref{env:app:vblad}, states the factorization and update boundary.
 
-This computation extends the importance-sampling treatment in \citet{exd-me},
-which fixes the scale using an AL fit, by approximating scale and skewness
-jointly. For the full record, a 34-dimensional state, and seven quantile
-models, full-data Markov chain Monte Carlo (MCMC) would repeatedly sample
+\begin{advisorrevision}
+The ISVB procedure of \citet{exd-me} uses weighted particles to approximate the
+nonconjugate scale--skewness block and fixes the scale using an AL fit to aid
+convergence. If the importance weights concentrate on only a few particles,
+the effective sample size declines sharply. This
+importance-weight degeneracy was the principal obstacle to a stable joint
+variational treatment of scale and skewness in the present analysis.
+Laplace--Delta replaces the stochastic importance-sampling step with a
+deterministic approximation on transformed coordinates and estimates both
+parameters jointly. For the full record, a 34-dimensional state, and seven
+quantile models, full-data Markov chain Monte Carlo (MCMC) would repeatedly
+sample
 latent trajectories, observation-specific augmentation variables, and
 nonconjugate parameters. The hydrologic study therefore uses parallel VB;
 \texttt{exdqlm} gives a representative
@@ -302,11 +314,17 @@ server configuration. A matched full-model MCMC analysis remains future work;
 it is needed to assess how the variational approximation affects posterior
 uncertainty and whether it contributes to the observed predictive
 undercoverage.
+\end{advisorrevision}
 
 \subsection{Predictive synthesis across quantiles}
 \label{env:subsec:quantilesynthesis}
 
-The source-specific model is fitted separately at probabilities
+\begin{advisorrevision}
+The primary analysis estimates and forecasts gauge-discharge quantiles through
+separate model fits. Predictive synthesis is applied afterward to combine the
+information in those fitted models; it is not a separate inferential target.
+\end{advisorrevision}
+The source-specific model is fitted at probabilities
 $0<\tau_1<\cdots<\tau_L<1$, setting $p_0=\tau_\ell$ in fit $\ell$. These
 fits need not produce ordered predictive quantiles. Let
 $Y_{\ell,t}^{(r)}$, $r=1,\ldots,R$, denote predictive draws from fit $\ell$,

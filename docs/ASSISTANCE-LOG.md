@@ -623,3 +623,16 @@ exAL, AL, reflected-lognormal, reflected-Gamma, and Beta distributions. After
 the author's selection, Option C replaced the former population illustration;
 the Chapter 5 theory, empirical results, and application results were not
 changed.
+
+2026-12-03: At the author's direction, AI assistance refined the first
+post-defense river revision. It checked the original exDQLM article and
+dissertation, the current `exdqlm` manuscript, and the legacy ISVB
+implementation before revising the contribution statement. The chapter now
+uses the statistical term importance-weight degeneracy for concentration of
+ISVB particle weights, explains that the Laplace--Delta update treats scale and
+skewness jointly without the stochastic importance-sampling step, and presents
+predictive synthesis as an additional post-fit procedure rather than the main
+inferential target. The model, equations, results, figures, tables, data, and
+research repositories were unchanged. The 71-test gate, blue and black
+191-page builds, text comparison, log checks, and rendered inspection of three
+affected pages passed.

@@ -8,22 +8,29 @@ states the future gauge predictive target before predictive synthesis and
 computation.  The explanation following the state-space equations distinguishes
 the gauge channel from source channels and describes how evolved discrepancies
 connect issued ensemble members to the common future state.
+The computation subsection now describes the inherited ISVB particle
+approximation, scale fixing, and importance-weight degeneracy before stating
+how the joint Laplace--Delta approximation avoids the stochastic weighting
+step.  The synthesis subsection identifies synthesis as a post-fit combination
+of quantile-specific models rather than the primary inferential target.
 
 The fast gate passed all 71 tests together with the research-audit,
 editorial-audit, advisor-response, author-comment, final voice/style,
 Chapter 5, manuscript-import, provenance, citation, label, dependency, and
 structure controls.  The blue review artifact is
-`build/postdefense-river-objective-blue/main.pdf`: 190 US-Letter pages,
-3,989,093 bytes, SHA-256
-`c415e0e14ad959c7be0458df2408efc8163cf00cfc1ebaa8f4e0d2ab8bafaf25`.
-The black comparison artifact has the same page count and byte-identical
-extracted layout text.  Both logs have ten underfull and zero overfull boxes,
-with no blocking citation, reference, label, rerun, missing-file, or fatal
-diagnostic.
+`build/postdefense-river-objective2-blue/main.pdf`: 191 US-Letter pages,
+3,989,792 bytes, SHA-256
+`dd6ee548d6a5269a568d75e77334fca6d2d996c4d37d32c98f23e60a089c2e9c`.
+The black comparison artifact has the same page count, SHA-256
+`992955b7efeff3c7025de999751c5dbcebe1cc3771fce18b20092fd8b89d5fa6`,
+and byte-identical extracted layout text.  Both logs have ten underfull and
+zero overfull boxes, with no blocking citation, reference, label, rerun,
+missing-file, or fatal diagnostic.
 
-Physical pages 24 and 29 were rendered from the blue review artifact.  The
-revised paragraphs are visibly blue and legible; their page breaks, equation
-adjacency, margins, and transition to unchanged black text are sound.  No
+Physical pages 25, 31, and 32 were rendered from the blue review artifact.  The
+revised contribution, computation, and synthesis paragraphs are visibly blue
+and legible; their page breaks, equation adjacency, margins, and transition to
+unchanged black text are sound.  No
 research computation or external source was changed.  This is a local review
 unit, not an independent Overleaf build, advisor approval, or filing artifact.
 
