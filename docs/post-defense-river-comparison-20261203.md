@@ -107,3 +107,15 @@ commentary.
 This unit changes exposition and one derived thesis display.  It does not
 change the statistical model, fitted objects, forecasts, scores, data, or
 article repository.
+
+## Later presentation alignment
+
+On December 3, 2026, the thesis rendering of Figure 2.2 was aligned with the
+white background, title/axis treatment, and labeled flow references used by
+Figure 2.3. The underlying inputs, dates, predictive summaries, observed
+values, panels, and scientific interpretation did not change. The current
+tracked Figure 2.2 has SHA-256
+`ae17dee9e711f164a94b255224c5456094c38d5ba15bf437e66941ca7fdbf376`.
+The original hash above remains the reproduction record for the display as it
+was first introduced. The later styling change and its proof are recorded in
+`docs/river-display-consistency-20261203.md`.

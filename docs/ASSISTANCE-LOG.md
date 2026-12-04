@@ -1,5 +1,14 @@
 # Assistance log
 
+2026-12-03: At the author's request, AI assistance aligned the presentation of
+the two December 2022 river-forecast figures and omitted N-M-T1 from Table B.3.
+It changed only display styling, the selected appendix row, connected prose,
+and reproducibility controls. The fixed forecasts, intervals, scores, source
+inputs, and research repository were not changed. The deterministic figure
+render reproduced byte-for-byte, the complete fast gate passed, and the three
+affected PDF pages were inspected. Git publication and independent Overleaf
+compilation were not performed.
+
 2026-12-03: At the author's request, AI assistance completed the fitted-model
 interpretation unit of the post-defense river revision. It verified two
 selected-fit parameter CSVs and two fitted-quantile graphics against the fixed

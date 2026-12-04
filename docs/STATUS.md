@@ -1,5 +1,21 @@
 # Project status
 
+## 2026-12-03 river-display consistency and Table B.3 curation
+
+Figures 2.2 and 2.3 now use the same white background, core typography,
+statistical palette, and labeled flow-reference treatment. Their different
+panel structures remain because Figure 2.2 compares the two gauge-based fits,
+whereas Figure 2.3 presents the source-inclusive synthesis. At the author's
+request, N-M-T1 has also been omitted from Table B.3 without blue review
+marking, and the connected appendix sentence has been updated.
+
+The underlying forecasts, scores, intervals, and source inputs are unchanged.
+Two renders of Figure 2.2 and the tracked output are byte-identical. The
+73-test fast gate passes, and the 198-page blue proof has no overfull box or
+blocking TeX diagnostic. Pages 37, 39, and 151 were inspected. Exact hashes
+and checks are recorded in `docs/river-display-consistency-20261203.md`. No
+push, merge, GitHub publication, or Overleaf synchronization is included.
+
 ## 2026-12-03 post-defense fitted river interpretation
 
 The fitted-model river unit is implemented and locally validated on

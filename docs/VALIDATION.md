@@ -1,5 +1,30 @@
 # Validation record
 
+## 2026-12-03 river-display consistency and Table B.3 curation
+
+The Figure 2.2 renderer now uses the white canvas, title/axis treatment, and
+labeled flow references used by Figure 2.3 while preserving the distinct
+two-panel gauge-based comparison. Two independent renders and the tracked
+asset have SHA-256
+`ae17dee9e711f164a94b255224c5456094c38d5ba15bf437e66941ca7fdbf376`.
+The source inputs remain fixed to the clean Corrected-3 commit
+`c0bfccaa7cec698c016626ee30187f18a56d495c`.
+
+Table B.3 omits N-M-T1 at the author's request and has SHA-256
+`075f58784ac6db11064000ef1fea49c5223bf32ca2181627fe4ab28517faec42`.
+The importer reproduces this bounded thesis transformation after checking the
+fixed source table. The connected appendix sentence and structural regression
+test were updated.
+
+The complete fast gate passes all 73 tests. The blue review artifact is
+`build/postdefense-river-display-consistency-blue/main.pdf`: 198 US-Letter
+pages, 8,311,979 bytes, SHA-256
+`ef118ce5b4f14c9effa61c0620bfaa9863f35540613fa463b0d46699e0bdeb05`.
+The log has ten underfull and zero overfull notices and no blocking TeX
+diagnostic. All 32 fonts are embedded and none is Type 3; the PDF remains
+untagged. Physical pages 37, 39, and 151 were inspected. Complete scope and
+evidence are in `docs/river-display-consistency-20261203.md`.
+
 ## 2026-12-03 post-defense fitted river interpretation
 
 The third river unit adds selected-fit exAL shape and scale summaries and a
