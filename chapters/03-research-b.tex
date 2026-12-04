@@ -30,21 +30,34 @@ the available products have different spatial support, update frequencies,
 and forecast horizons, and because retrospective products and issued
 ensembles play distinct statistical roles.
 
+\begin{advisorrevision}
+At a forecast origin, the primary target is the predictive distribution of
+future daily discharge at the USGS gauge, with particular attention to its
+quantiles. Paired gauge observations and retrospective hydrologic products
+inform a dynamic discrepancy for each external source. During the forecast
+period, issued ensemble members enter source channels whose discrepancy states
+are evolved to the corresponding leads. The external products therefore inform
+the predictive distribution for gauge discharge without being treated as
+measurements at the gauge. Forecast-period precipitation, soil-water, and
+climate inputs enter through a separate dynamic transfer component.
+
 Within dynamic quantile linear models (DQLMs;
-\citealp{env-gourieroux2008dqlm,env-goncalves,exd-me}), we make three
-contributions. First, a shared latent quantile process relates gauge
-measurements to retrospective products and issued ensembles through
-source-specific dynamic discrepancies. This separates a common river-flow
-signal from persistent product-specific departures while allowing source
-availability to vary by lead. Second, predictive synthesis combines the full
-predictive distributions from separately fitted quantile models, including
-their tails, into a nondecreasing marginal quantile function. Third, a
-Laplace--Delta variational approximation provides joint nonconjugate updates
-of the scale and skewness parameters in the extended DQLM. The first two
-contributions address the hydrologic combination problem; the third supplies
-the computation needed for repeated fits to a multi-decade daily record.
-These contributions extend, rather than replace, the DQLM and extended
-asymmetric Laplace foundations cited above.
+\citealp{env-gourieroux2008dqlm,env-goncalves,exd-me}), our contributions are
+threefold. First, we formulate a shared latent quantile process that
+distinguishes the gauge target from retrospective products and issued
+ensembles. Source-specific dynamic discrepancies are estimated from the paired
+historical records and propagated into the forecast period, allowing products
+with different horizons to inform posterior predictive quantiles of future
+gauge discharge. Second, predictive synthesis combines the full predictive
+distributions from separately fitted quantile models, including their tails,
+into a nondecreasing marginal quantile function. Third, a Laplace--Delta
+variational approximation provides joint nonconjugate updates of the scale and
+skewness parameters in the extended DQLM. The first two contributions address
+the hydrologic combination problem; the third supplies the computation needed
+for repeated fits to a multi-decade daily record. These contributions extend,
+rather than replace, the DQLM and extended asymmetric Laplace foundations
+cited above.
+\end{advisorrevision}
 
 The application concerns daily San Lorenzo River flow at Big Trees,
 California. It combines U.S. Geological Survey (USGS) observations with
@@ -200,9 +213,19 @@ y_T^{j,i}(k)
 \end{align}
 \endgroup
 
-The first three observation equations link the gauge, retrospective products,
-and issued ensemble members to one shared river-flow quantile. A
-source-specific discrepancy shifts each external product relative to the gauge.
+\begin{advisorrevision}
+The first three observation equations distinguish the gauge target from the
+retrospective and forecast products. Before the origin, paired values
+$y_t^o$ and $z_t^j$ inform the shared state $\boldsymbol\theta_t$ and the
+source discrepancy $\boldsymbol\delta_t^j$. At lead $k$, an issued member
+$y_T^{j,i}(k)$ enters source $j$ through the evolved discrepancy
+$\boldsymbol\delta_{T+k}^j$, whereas the conditional gauge quantile depends on
+$\boldsymbol\theta_{T+k}$ and $\zeta_{T+k}$ without a source-discrepancy term.
+The issued member therefore informs the common future river-flow state after
+accounting for the corresponding source's historical departure from the
+gauge. The discrepancy is a dynamic statistical component of the joint model,
+not a causal effect or a fixed additive bias.
+
 The remaining equations evolve the common river-flow state, the product
 discrepancies, and the transfer contribution. The transition $\mathbf G_t$ and
 covariances $\mathbf W_t^\theta,\mathbf W_t^{\delta^j}$ are $p\times p$,
@@ -211,6 +234,7 @@ parameter $\lambda$ controls carryover in the transfer state, while
 $\mathbf x_t'\boldsymbol\psi_{t-1}$ supplies the current covariate adjustment;
 $\mathbf x_{T+k}$ is the deterministic lead-$k$ covariate vector described in
 Section~\ref{env:sec:data}.
+\end{advisorrevision}
 
 Historical channels comprise the gauge and retrospective products; future
 channels comprise available forecast members. Shared states induce dependence

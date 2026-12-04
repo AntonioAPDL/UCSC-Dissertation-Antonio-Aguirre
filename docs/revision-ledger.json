@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "recorded_at": "2026-11-12",
+  "recorded_at": "2026-12-03",
   "baseline": {
     "id": "manuscript-first-20260915",
     "integration_commit": "79dbb9cc8348d9cc0ece2f23d5ade33570275055",
@@ -103,7 +103,7 @@
     {
       "path": "chapters/03-research-b.tex",
       "baseline_sha256": "740e1b2710134fddfeed39bc5b52e4d663f5ef3ef146f49612cc5ac7f39f8fe2",
-      "current_sha256": "b0049742ce7ecb46f6e35d18528cb39650dd79e31a2ba510e5a9575d0ca59c24",
+      "current_sha256": "9f80937770a6e24852f3daf53852526b0555eb318c1e0dbedea2cf5aff648647",
       "state": "EDITED",
       "revision_ids": [
         "REV-GLOBAL-BIB-20260916",
@@ -120,7 +120,8 @@
         "REV-POST-BRUNO-FINAL-POLISH-20261109",
         "REV-AUTHOR-COMMENTS-20261110",
         "REV-FINAL-AUTHOR-STYLE-20261110",
-        "REV-FINAL-VOICE-EXDQLM-MTI-20261110"
+        "REV-FINAL-VOICE-EXDQLM-MTI-20261110",
+        "REV-POSTDEFENSE-RIVER-OBJECTIVE-20261203"
       ]
     },
     {
@@ -1253,6 +1254,17 @@
       "summary": "Clarifies original RQR and MPI/MTI contributions, population propositions, empirical width gains, calibration language, and concise main/appendix presentation without scientific refitting.",
       "evidence": "docs/ch05-postmigration-polish-20261112.json",
       "validation": "Scoped mutation tests, frozen-source gates, clean build and rendered inspection recorded in the polish receipt."
+    },
+    {
+      "id": "REV-POSTDEFENSE-RIVER-OBJECTIVE-20261203",
+      "date": "2026-12-03",
+      "paths": [
+        "chapters/03-research-b.tex",
+        "preamble.tex"
+      ],
+      "summary": "Recasts the river chapter opening around predictive quantiles of future gauge discharge, explains how retrospective product discrepancies connect issued ensemble members to the common future state, and places predictive synthesis and Laplace--Delta computation after the primary hydrologic target. A switchable review environment renders the post-defense revisions in blue without changing the final black-text content.",
+      "evidence": "docs/post-defense-river-objective-20261203.md; post-defense committee instructions summarized on 2026-12-02; AntonioAPDL/Evironmetrics----Corrected-3 at c0bfccaa7cec698c016626ee30187f18a56d495c; ignored river-analysis implementation plan.",
+      "validation": "Revision-ledger and fixed-source controls, voice/style tests, clean dissertation build, blue/black text comparison, and rendered inspection of the affected chapter pages required before commit."
     }
   ]
 }

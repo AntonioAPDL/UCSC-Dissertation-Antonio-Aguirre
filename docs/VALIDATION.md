@@ -1,5 +1,32 @@
 # Validation record
 
+## 2026-12-03 post-defense river objective revision
+
+The first river revision changes only `chapters/03-research-b.tex` and the
+switchable review-color definition in `preamble.tex`.  The revised opening
+states the future gauge predictive target before predictive synthesis and
+computation.  The explanation following the state-space equations distinguishes
+the gauge channel from source channels and describes how evolved discrepancies
+connect issued ensemble members to the common future state.
+
+The fast gate passed all 71 tests together with the research-audit,
+editorial-audit, advisor-response, author-comment, final voice/style,
+Chapter 5, manuscript-import, provenance, citation, label, dependency, and
+structure controls.  The blue review artifact is
+`build/postdefense-river-objective-blue/main.pdf`: 190 US-Letter pages,
+3,989,093 bytes, SHA-256
+`c415e0e14ad959c7be0458df2408efc8163cf00cfc1ebaa8f4e0d2ab8bafaf25`.
+The black comparison artifact has the same page count and byte-identical
+extracted layout text.  Both logs have ten underfull and zero overfull boxes,
+with no blocking citation, reference, label, rerun, missing-file, or fatal
+diagnostic.
+
+Physical pages 24 and 29 were rendered from the blue review artifact.  The
+revised paragraphs are visibly blue and legible; their page breaks, equation
+adjacency, margins, and transition to unchanged black text are sound.  No
+research computation or external source was changed.  This is a local review
+unit, not an independent Overleaf build, advisor approval, or filing artifact.
+
 ## 2026-11-12 sentence-removal promotion and Drive readback
 
 The integration `e7f1f1f649729d53c6fa6a64466077c2d2540302` has the

@@ -1,5 +1,29 @@
 # Project status
 
+## 2026-12-03 first post-defense river objective revision
+
+The first river-analysis correction is implemented on
+`post-defense/river-objective-20261203`.  Chapter 2 now leads with predictive
+quantiles of future USGS gauge discharge, explains how paired retrospective
+records inform source-specific discrepancies, and states how issued ensemble
+members enter the common future state through those evolved discrepancies.
+Predictive synthesis and Laplace--Delta computation follow the primary
+hydrologic target.  No model, equation, result, figure, table, appendix, or
+research source changed.
+
+A single switchable environment renders the post-defense revisions in blue for
+advisor review and in black for the eventual filing copy.  The 71-test fast
+gate passes.  Blue and black builds both contain 190 pages and have identical
+extracted layout text.  Physical pages 24 and 29 of the blue build were
+inspected without a layout defect.  The exact scope and evidence are recorded
+in `docs/post-defense-river-objective-20261203.md`.
+
+The GitHub and local baseline remain equal at `b57c1d899c5a`.  The author
+indicated that the Overleaf synchronization step was complete; no new source
+difference was published, and an independent Overleaf build is not claimed.
+The next river unit is the committee-priority comparison taxonomy and
+gauge-based forecast figure, after review of this opening correction.
+
 ## 2026-11-12 sentence removal published and PDF delivered
 
 The sentence-removal implementation `824486d2d726c2ae06aa05457817538d23fdb345`

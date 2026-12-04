@@ -1,5 +1,16 @@
 # Assistance log
 
+2026-12-03: At the author's request, AI assistance implemented the first
+post-defense river-chapter correction.  It compared the current chapter with
+the fixed Corrected-3 article, revised the inferential-target and contribution
+paragraphs, and added a direct interpretation of the gauge, retrospective, and
+forecast-product channels.  It also added a single switchable blue-review
+environment.  No equation, model, numerical result, figure, table, appendix,
+bibliography record, data object, model fit, or research repository changed.
+The complete fast gate passed; blue and black builds had identical extracted
+text; and the two affected pages were rendered and inspected.  Git publication
+and independent Overleaf compilation were not performed.
+
 2026-11-12: At the author's explicit request, AI assistance removed one
 identified redundant sentence from Chapter 5, refreshed current derivative
 records while retaining previous release/publication receipts, and ran the
