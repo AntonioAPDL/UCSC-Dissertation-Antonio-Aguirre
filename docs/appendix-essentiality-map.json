@@ -397,11 +397,13 @@
       "appendices/c-hydrology-technical.tex::heading::section::additional-forecast-evidence::occurrence::1",
       "appendices/c-hydrology-technical.tex::heading::section::extended-likelihood-variational-approximation::occurrence::1",
       "appendices/c-hydrology-technical.tex::heading::section::predictive-synthesis-and-score-conventions::occurrence::1",
+      "appendices/c-hydrology-technical.tex::heading::section::source-specific-exal-parameter-summaries::occurrence::1",
       "appendices/c-hydrology-technical.tex::heading::section::state-construction::occurrence::1",
       "appendices/c-hydrology-technical.tex::heading::subsection::conditional-gaussian-augmentation::occurrence::1",
       "appendices/c-hydrology-technical.tex::heading::subsection::forecast-window-covariance-prior::occurrence::1",
       "appendices/c-hydrology-technical.tex::heading::subsection::joint-scale-skewness-update::occurrence::1",
       "appendices/c-hydrology-technical.tex::heading::subsection::seasonal-rotations-and-stacked-states::occurrence::1",
+      "appendices/c-hydrology-technical.tex::label::env:fig:fitted-quantile-trajectories",
       "appendices/d-qdesn-technical.tex::heading::section::glofas-reference-discrepancy-correction::occurrence::1",
       "appendices/d-qdesn-technical.tex::heading::section::posterior-computation::occurrence::1",
       "appendices/d-qdesn-technical.tex::heading::section::posterior-formulation::occurrence::1",
@@ -533,7 +535,7 @@
       "action": "RETAIN_CHAPTER_BRIDGE",
       "target_label": "app:hydrology-technical",
       "status": "IMPLEMENTED",
-      "implementation_commit": "3d8f8413849d395987d5a7d01c661c1da2079aae",
+      "implementation_commit": "30ac05c35c11c6e88bce1d9f02e19851ccc66026",
       "final_location": "app:hydrology-technical"
     },
     {
@@ -545,7 +547,7 @@
       "action": "RETARGET",
       "target_label": "app:hydrology-mcmc",
       "status": "IMPLEMENTED",
-      "implementation_commit": "3d8f8413849d395987d5a7d01c661c1da2079aae",
+      "implementation_commit": "30ac05c35c11c6e88bce1d9f02e19851ccc66026",
       "final_location": "app:hydrology-mcmc"
     },
     {
@@ -557,7 +559,7 @@
       "action": "RETARGET",
       "target_label": "app:hydrology-vb",
       "status": "IMPLEMENTED",
-      "implementation_commit": "3d8f8413849d395987d5a7d01c661c1da2079aae",
+      "implementation_commit": "30ac05c35c11c6e88bce1d9f02e19851ccc66026",
       "final_location": "app:hydrology-vb"
     },
     {
@@ -569,7 +571,7 @@
       "action": "REPLACE_WITH_BODY_EVIDENCE",
       "target_label": "",
       "status": "IMPLEMENTED",
-      "implementation_commit": "3d8f8413849d395987d5a7d01c661c1da2079aae",
+      "implementation_commit": "30ac05c35c11c6e88bce1d9f02e19851ccc66026",
       "final_location": "body evidence at the former bridge location"
     },
     {
@@ -3827,15 +3829,16 @@
         "appendices/c-hydrology-technical.tex::heading::subsection::conditional-gaussian-augmentation::occurrence::1",
         "appendices/c-hydrology-technical.tex::heading::subsection::forecast-window-covariance-prior::occurrence::1",
         "appendices/c-hydrology-technical.tex::heading::subsection::joint-scale-skewness-update::occurrence::1",
-        "appendices/c-hydrology-technical.tex::heading::subsection::seasonal-rotations-and-stacked-states::occurrence::1"
+        "appendices/c-hydrology-technical.tex::heading::subsection::seasonal-rotations-and-stacked-states::occurrence::1",
+        "appendices/c-hydrology-technical.tex::heading::section::markov-chain-monte-carlo-algorithms::occurrence::1"
       ],
       "risk": "MODERATE",
       "reviewer": "Antonio de Leon and dissertation advisors",
       "status": "IMPLEMENTED",
       "implementation": {
-        "commit": "3d8f8413849d395987d5a7d01c661c1da2079aae",
-        "final_sha256": "0954ed4765764e3616d6dfaff02656278b1a4172e3b03b66f69698e0986d6364",
-        "validation": "Post-defense river comparison: fixed-source and deterministic-render checks; 71-test fast gate; 193-page blue/black builds with identical extracted text; affected-page inspection recorded in docs/post-defense-river-comparison-20261203.md"
+        "commit": "30ac05c35c11c6e88bce1d9f02e19851ccc66026",
+        "final_sha256": "528183e705c723bd47623d4bee130943a9fd1f7692f51e3aac092fe05cdc26a0",
+        "validation": "Post-defense fitted river interpretation: fixed Corrected-3 CSV and figure hashes; 72-test gate; import, research, editorial, author-comment, voice/style, structure, blue/black build, and rendered-page checks recorded in docs/post-defense-river-fitted-interpretation-20261203.md"
       }
     },
     {
@@ -3880,16 +3883,15 @@
         "no_loss_location": "app:hydrology-vb"
       },
       "coverage_keys": [
-        "appendices/c-hydrology-technical.tex::heading::section::source-specific-exal-parameter-summaries::occurrence::1",
         "appendices/c-hydrology-technical.tex::heading::section::extended-likelihood-variational-approximation::occurrence::1"
       ],
       "risk": "MODERATE",
       "reviewer": "Antonio de Leon and dissertation advisors",
       "status": "IMPLEMENTED",
       "implementation": {
-        "commit": "3d8f8413849d395987d5a7d01c661c1da2079aae",
-        "final_sha256": "0954ed4765764e3616d6dfaff02656278b1a4172e3b03b66f69698e0986d6364",
-        "validation": "Post-defense river comparison: fixed-source and deterministic-render checks; 71-test fast gate; 193-page blue/black builds with identical extracted text; affected-page inspection recorded in docs/post-defense-river-comparison-20261203.md"
+        "commit": "30ac05c35c11c6e88bce1d9f02e19851ccc66026",
+        "final_sha256": "528183e705c723bd47623d4bee130943a9fd1f7692f51e3aac092fe05cdc26a0",
+        "validation": "Post-defense fitted river interpretation: fixed Corrected-3 CSV and figure hashes; 72-test gate; import, research, editorial, author-comment, voice/style, structure, blue/black build, and rendered-page checks recorded in docs/post-defense-river-fitted-interpretation-20261203.md"
       }
     },
     {
@@ -3906,14 +3908,29 @@
         "source_span_sha256": "44f3eb280097e0eb77453e89d4aaf33e128cc830d4d833d6f99e78c52dc34c02"
       },
       "migration_ids": [],
-      "display_ids": [],
-      "claim_ids": [],
-      "labels": [],
+      "display_ids": [
+        "env:fig:fitted-quantile-trajectories",
+        "env:tab:selected-gamma-summary",
+        "env:tab:selected-sigma-summary"
+      ],
+      "claim_ids": [
+        "ART-ENV-008",
+        "ART-ENV-009",
+        "ART-ENV-010"
+      ],
+      "labels": [
+        "env:app:sourceparams",
+        "env:fig:fitted-quantile-trajectories",
+        "env:tab:selected-gamma-summary",
+        "env:tab:selected-sigma-summary"
+      ],
       "citations": [],
       "active_dependencies": [
         "appendices/c-hydrology-technical.tex"
       ],
-      "body_references": [],
+      "body_references": [
+        "chapters/03-research-b.tex:642"
+      ],
       "question": "What technical support from this unit is necessary for the corresponding chapter claim?",
       "disposition": "SUMMARIZE",
       "current_inclusion": "ACTIVE",
@@ -3921,7 +3938,7 @@
       "target": {
         "path": "appendices/c-hydrology-technical.tex",
         "heading": "Source-specific exAL parameter summaries",
-        "label": ""
+        "label": "env:app:sourceparams"
       },
       "required_body_bridge": "env:app:sourceparams",
       "replacement_or_no_loss": "Retain the claim-bearing result in the target section or corresponding body statement.",
@@ -3934,15 +3951,16 @@
         "no_loss_location": "env:app:sourceparams"
       },
       "coverage_keys": [
-        "appendices/c-hydrology-technical.tex::heading::section::markov-chain-monte-carlo-algorithms::occurrence::1"
+        "appendices/c-hydrology-technical.tex::heading::section::source-specific-exal-parameter-summaries::occurrence::1",
+        "appendices/c-hydrology-technical.tex::label::env:fig:fitted-quantile-trajectories"
       ],
       "risk": "MODERATE",
       "reviewer": "Antonio de Leon and dissertation advisors",
       "status": "IMPLEMENTED",
       "implementation": {
-        "commit": "3d8f8413849d395987d5a7d01c661c1da2079aae",
-        "final_sha256": "0954ed4765764e3616d6dfaff02656278b1a4172e3b03b66f69698e0986d6364",
-        "validation": "Post-defense river comparison: fixed-source and deterministic-render checks; 71-test fast gate; 193-page blue/black builds with identical extracted text; affected-page inspection recorded in docs/post-defense-river-comparison-20261203.md"
+        "commit": "30ac05c35c11c6e88bce1d9f02e19851ccc66026",
+        "final_sha256": "528183e705c723bd47623d4bee130943a9fd1f7692f51e3aac092fe05cdc26a0",
+        "validation": "Post-defense fitted river interpretation: fixed Corrected-3 CSV and figure hashes; 72-test gate; import, research, editorial, author-comment, voice/style, structure, blue/black build, and rendered-page checks recorded in docs/post-defense-river-fitted-interpretation-20261203.md"
       }
     },
     {
@@ -3993,9 +4011,9 @@
       "reviewer": "Antonio de Leon and dissertation advisors",
       "status": "IMPLEMENTED",
       "implementation": {
-        "commit": "3d8f8413849d395987d5a7d01c661c1da2079aae",
-        "final_sha256": "0954ed4765764e3616d6dfaff02656278b1a4172e3b03b66f69698e0986d6364",
-        "validation": "Post-defense river comparison: fixed-source and deterministic-render checks; 71-test fast gate; 193-page blue/black builds with identical extracted text; affected-page inspection recorded in docs/post-defense-river-comparison-20261203.md"
+        "commit": "30ac05c35c11c6e88bce1d9f02e19851ccc66026",
+        "final_sha256": "528183e705c723bd47623d4bee130943a9fd1f7692f51e3aac092fe05cdc26a0",
+        "validation": "Post-defense fitted river interpretation: fixed Corrected-3 CSV and figure hashes; 72-test gate; import, research, editorial, author-comment, voice/style, structure, blue/black build, and rendered-page checks recorded in docs/post-defense-river-fitted-interpretation-20261203.md"
       }
     },
     {
@@ -4050,9 +4068,9 @@
       "reviewer": "Antonio de Leon and dissertation advisors",
       "status": "IMPLEMENTED",
       "implementation": {
-        "commit": "3d8f8413849d395987d5a7d01c661c1da2079aae",
-        "final_sha256": "0954ed4765764e3616d6dfaff02656278b1a4172e3b03b66f69698e0986d6364",
-        "validation": "Post-defense river comparison: fixed-source and deterministic-render checks; 71-test fast gate; 193-page blue/black builds with identical extracted text; affected-page inspection recorded in docs/post-defense-river-comparison-20261203.md"
+        "commit": "30ac05c35c11c6e88bce1d9f02e19851ccc66026",
+        "final_sha256": "528183e705c723bd47623d4bee130943a9fd1f7692f51e3aac092fe05cdc26a0",
+        "validation": "Post-defense fitted river interpretation: fixed Corrected-3 CSV and figure hashes; 72-test gate; import, research, editorial, author-comment, voice/style, structure, blue/black build, and rendered-page checks recorded in docs/post-defense-river-fitted-interpretation-20261203.md"
       }
     },
     {
@@ -4105,9 +4123,9 @@
       "reviewer": "Antonio de Leon and dissertation advisors",
       "status": "IMPLEMENTED",
       "implementation": {
-        "commit": "3d8f8413849d395987d5a7d01c661c1da2079aae",
-        "final_sha256": "0954ed4765764e3616d6dfaff02656278b1a4172e3b03b66f69698e0986d6364",
-        "validation": "Post-defense river comparison: fixed-source and deterministic-render checks; 71-test fast gate; 193-page blue/black builds with identical extracted text; affected-page inspection recorded in docs/post-defense-river-comparison-20261203.md"
+        "commit": "30ac05c35c11c6e88bce1d9f02e19851ccc66026",
+        "final_sha256": "528183e705c723bd47623d4bee130943a9fd1f7692f51e3aac092fe05cdc26a0",
+        "validation": "Post-defense fitted river interpretation: fixed Corrected-3 CSV and figure hashes; 72-test gate; import, research, editorial, author-comment, voice/style, structure, blue/black build, and rendered-page checks recorded in docs/post-defense-river-fitted-interpretation-20261203.md"
       }
     },
     {
@@ -4160,9 +4178,9 @@
       "reviewer": "Antonio de Leon and dissertation advisors",
       "status": "IMPLEMENTED",
       "implementation": {
-        "commit": "3d8f8413849d395987d5a7d01c661c1da2079aae",
-        "final_sha256": "0954ed4765764e3616d6dfaff02656278b1a4172e3b03b66f69698e0986d6364",
-        "validation": "Post-defense river comparison: fixed-source and deterministic-render checks; 71-test fast gate; 193-page blue/black builds with identical extracted text; affected-page inspection recorded in docs/post-defense-river-comparison-20261203.md"
+        "commit": "30ac05c35c11c6e88bce1d9f02e19851ccc66026",
+        "final_sha256": "528183e705c723bd47623d4bee130943a9fd1f7692f51e3aac092fe05cdc26a0",
+        "validation": "Post-defense fitted river interpretation: fixed Corrected-3 CSV and figure hashes; 72-test gate; import, research, editorial, author-comment, voice/style, structure, blue/black build, and rendered-page checks recorded in docs/post-defense-river-fitted-interpretation-20261203.md"
       }
     },
     {
@@ -16478,9 +16496,9 @@
       "reviewer": "Antonio de Leon and dissertation advisors",
       "status": "IMPLEMENTED",
       "implementation": {
-        "commit": "3d8f8413849d395987d5a7d01c661c1da2079aae",
-        "final_sha256": "0954ed4765764e3616d6dfaff02656278b1a4172e3b03b66f69698e0986d6364",
-        "validation": "Post-defense river comparison: fixed-source and deterministic-render checks; 71-test fast gate; 193-page blue/black builds with identical extracted text; affected-page inspection recorded in docs/post-defense-river-comparison-20261203.md"
+        "commit": "30ac05c35c11c6e88bce1d9f02e19851ccc66026",
+        "final_sha256": "528183e705c723bd47623d4bee130943a9fd1f7692f51e3aac092fe05cdc26a0",
+        "validation": "Post-defense fitted river interpretation: fixed Corrected-3 CSV and figure hashes; 72-test gate; import, research, editorial, author-comment, voice/style, structure, blue/black build, and rendered-page checks recorded in docs/post-defense-river-fitted-interpretation-20261203.md"
       }
     },
     {
@@ -16537,9 +16555,9 @@
       "reviewer": "Antonio de Leon and dissertation advisors",
       "status": "IMPLEMENTED",
       "implementation": {
-        "commit": "3d8f8413849d395987d5a7d01c661c1da2079aae",
-        "final_sha256": "0954ed4765764e3616d6dfaff02656278b1a4172e3b03b66f69698e0986d6364",
-        "validation": "Post-defense river comparison: fixed-source and deterministic-render checks; 71-test fast gate; 193-page blue/black builds with identical extracted text; affected-page inspection recorded in docs/post-defense-river-comparison-20261203.md"
+        "commit": "30ac05c35c11c6e88bce1d9f02e19851ccc66026",
+        "final_sha256": "528183e705c723bd47623d4bee130943a9fd1f7692f51e3aac092fe05cdc26a0",
+        "validation": "Post-defense fitted river interpretation: fixed Corrected-3 CSV and figure hashes; 72-test gate; import, research, editorial, author-comment, voice/style, structure, blue/black build, and rendered-page checks recorded in docs/post-defense-river-fitted-interpretation-20261203.md"
       }
     },
     {
