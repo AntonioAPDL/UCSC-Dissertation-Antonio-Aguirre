@@ -1,5 +1,22 @@
 # Project status
 
+## 2026-12-05 approved post-defense review handoff
+
+The author approved proceeding with the combined river and DESN
+revisions without waiting for the K_fit=73 extension. The completed
+K_fit=7,19,37 AL/VB sensitivity comparison is the agreed scope for this
+review, and the additional fitted grid is deferred rather than a
+release requirement. No manuscript text, evidence, numerical values,
+or assets change relative to the validated review candidate `850127f`.
+The approved copy retains blue revision markup and the 208-page proof.
+The earlier decisions to omit the additional river analyses and new
+theoretical work remain in effect.
+
+The combined candidate is approved for fast-forward integration on
+GitHub main. The next step is the author's explicit Overleaf pull and
+compilation, followed by advisor review of Chapters 2 and 4. Overleaf
+synchronization and final filing approval are not yet confirmed.
+
 ## 2026-12-05 advisor comments reconciled with DESN revisions
 
 All five Chapter 2 comments from the advisor-reviewed main
