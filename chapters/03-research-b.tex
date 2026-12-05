@@ -5,7 +5,9 @@
 
 River-flow forecasts support flood preparedness, drought monitoring, reservoir
 operations, and water-supply planning. These decisions require predictive
-distributions that describe routine conditions and extremes. Hydrological
+distributions that describe routine conditions and extremes. {\color{red}
+You should say here that estimating and forecasting high and low quantiles is 
+important for flood and drought conditions} Hydrological
 uncertainty arises from imperfect observations, model structure, parameters,
 and initial states. Meteorological uncertainty enters through precipitation
 and other atmospheric forcing as weather inputs propagate through a catchment
@@ -237,7 +239,7 @@ $\mathbf W_t^\psi$ is $m\times m$, and $w_t^\zeta>0$ is scalar. The persistence
 parameter $\lambda$ controls carryover in the transfer state, while
 $\mathbf x_t'\boldsymbol\psi_{t-1}$ supplies the current covariate adjustment;
 $\mathbf x_{T+k}$ is the deterministic lead-$k$ covariate vector described in
-Section~\ref{env:sec:data}.
+Section~\ref{env:sec:data}. \color{red} Although there is a description of the covariates in section 2.2,it would be good to remind the reader how many covariates you are using and what they are, i.e., what are the precise components of $\mathbf{x}_t$. \color{black}
 \end{advisorrevision}
 
 Historical channels comprise the gauge and retrospective products; future
@@ -302,7 +304,7 @@ variational distribution of scale and skewness on unconstrained coordinates.
 With the full daily record and a 34-dimensional state, a representative
 \texttt{exdqlm} run took about two hours to fit the seven quantile models in
 parallel and produce forecasts. A matched Markov chain Monte Carlo (MCMC)
-analysis remains future work for assessing posterior approximation error.
+analysis remains future work for assessing posterior approximation error. \color{red} Is it necessary to say this about MCMC in the future? I would delete the last sentence. \color{black}
 \end{advisorrevision}
 
 \subsection{Predictive synthesis across quantiles}
@@ -442,6 +444,7 @@ each horizon, and the skill score is
 \frac{\overline{\operatorname{CRPS}}_{\mathrm{method}}}
 {\overline{\operatorname{CRPS}}_{\mathrm{climatology}}}.
 \]
+\color{red} It would be good to add something like: A skill score of 1 indicates a perfect forecast, a score of 0 indicates performance equal to the reference seasonal climatology, a positive score indicates better performance than seasonal climatology, and a negative score indicates worse performance than the reference forecast. \color{black}
 
 Quantile reliability compares observed frequencies below predictive
 $\tau$-quantiles with $\tau$. For central 95\% intervals, coverage, width,
@@ -519,7 +522,9 @@ observations and held-out verification values. The origin is $T$ and the first
 lead is $T+1$. The maroon line is the predictive mean, the pink band is the
 pointwise central 95\% predictive interval, and ten gray traces connect
 predictive sample values within each period. GloFAS and NWS/NWM products give
-source context. Horizontal guides mark approximately 182 and 429~m$^3$/s.}
+source context. Horizontal guides mark approximately 182 and 429~m$^3$/s.
+{\color{red}Retaking the idea of quantiles estimation, it would be important
+to highlight that the quantiles are actually shown in this plot}}
 \label{env:fig:synth1}
 \end{figure}
 
