@@ -3,19 +3,25 @@
 
 \section{Forecasting problem and contribution}
 
-River-flow forecasts support flood preparedness, drought monitoring, reservoir
-operations, and water-supply planning. These decisions require predictive
-distributions that describe routine conditions and extremes. {\color{red}
-You should say here that estimating and forecasting high and low quantiles is 
-important for flood and drought conditions} Hydrological
-uncertainty arises from imperfect observations, model structure, parameters,
-and initial states. Meteorological uncertainty enters through precipitation
-and other atmospheric forcing as weather inputs propagate through a catchment
-\citep{env-thiboult2016accounting,env-tarek2021daily}. Operational forecasts
-use conceptual and physically based hydrological models whose calibration and
-implementation shape this propagation \citep{env-demargne2013science}.
-Statistical correction must therefore relate model output to flow observed at
-a gauge while preserving the uncertainty relevant to prediction.
+\begin{advisorrevision}
+The San Lorenzo River is the largest source of water for the City of
+Santa Cruz, where prolonged droughts can restrict surface-water diversions
+and increase reliance on reservoir storage. During dry periods, estimation
+and forecasting of lower discharge quantiles help characterize low-flow
+conditions relevant to water-supply planning. During the wet season, high
+flows depend on the intensity of storms and antecedent catchment conditions,
+while uncertainty in meteorological forcing and the hydrological response
+makes upper discharge quantiles particularly relevant to flood preparedness
+\citep{env-thiboult2016accounting,env-tarek2021daily}. Hydrological products
+provide information about river discharge, but uncertainties in their
+inputs, initial conditions, and model structure can produce differences
+from local gauge measurements \citep{env-demargne2013science}.
+Our analysis therefore focuses on estimating and forecasting gauge
+discharge quantiles while modeling the corresponding quantile discrepancies
+of retrospective products, allowing us to examine when products tend to
+overestimate or underestimate particular discharge quantiles and whether
+these differences vary seasonally.
+\end{advisorrevision}
 
 Forecast combination and statistical post-processing provide established
 approaches to this problem \citep{env-siegert2019forecast,env-vannitsem,
@@ -237,9 +243,13 @@ discrepancies, and the transfer contribution. The transition $\mathbf G_t$ and
 covariances $\mathbf W_t^\theta,\mathbf W_t^{\delta^j}$ are $p\times p$,
 $\mathbf W_t^\psi$ is $m\times m$, and $w_t^\zeta>0$ is scalar. The persistence
 parameter $\lambda$ controls carryover in the transfer state, while
-$\mathbf x_t'\boldsymbol\psi_{t-1}$ supplies the current covariate adjustment;
-$\mathbf x_{T+k}$ is the deterministic lead-$k$ covariate vector described in
-Section~\ref{env:sec:data}. \color{red} Although there is a description of the covariates in section 2.2,it would be good to remind the reader how many covariates you are using and what they are, i.e., what are the precise components of $\mathbf{x}_t$. \color{black}
+$\mathbf x_t'\boldsymbol\psi_{t-1}$ supplies the current covariate adjustment.
+For the San Lorenzo application, the components of $\mathbf{x}_t$ are
+constructed from precipitation, soil moisture, and the first generalized
+dynamic principal component score of the climate indices. Their full
+specification is given in Section~\ref{env:subsec:specification}.
+The forecast-period vector $\mathbf x_{T+k}$ is constructed from the
+deterministic covariate path described in Section~\ref{env:sec:data}.
 \end{advisorrevision}
 
 Historical channels comprise the gauge and retrospective products; future
@@ -303,8 +313,7 @@ receive most of the weight. The Laplace--Delta update approximates the joint
 variational distribution of scale and skewness on unconstrained coordinates.
 With the full daily record and a 34-dimensional state, a representative
 \texttt{exdqlm} run took about two hours to fit the seven quantile models in
-parallel and produce forecasts. A matched Markov chain Monte Carlo (MCMC)
-analysis remains future work for assessing posterior approximation error. \color{red} Is it necessary to say this about MCMC in the future? I would delete the last sentence. \color{black}
+parallel and produce forecasts.
 \end{advisorrevision}
 
 \subsection{Predictive synthesis across quantiles}
@@ -444,7 +453,12 @@ each horizon, and the skill score is
 \frac{\overline{\operatorname{CRPS}}_{\mathrm{method}}}
 {\overline{\operatorname{CRPS}}_{\mathrm{climatology}}}.
 \]
-\color{red} It would be good to add something like: A skill score of 1 indicates a perfect forecast, a score of 0 indicates performance equal to the reference seasonal climatology, a positive score indicates better performance than seasonal climatology, and a negative score indicates worse performance than the reference forecast. \color{black}
+\begin{advisorrevision}
+A CRPSS of 1 corresponds to perfect forecasts (zero mean CRPS), and 0
+indicates the same mean CRPS as seasonal climatology. Positive and negative
+values indicate lower and higher mean CRPS than climatology, respectively.
+For example, a CRPSS of 0.5 corresponds to a 50\% reduction in mean CRPS.
+\end{advisorrevision}
 
 Quantile reliability compares observed frequencies below predictive
 $\tau$-quantiles with $\tau$. For central 95\% intervals, coverage, width,
@@ -508,8 +522,9 @@ covariates. Each panel synthesizes seven quantile-specific predictive fits.}
 \begin{advisorrevision}
 Figure~\ref{env:fig:synth1} shows the exAL-M-T1 synthesis for the same origin
 after adding the retrospective product channels, their estimated discrepancy
-states, and the issued ensembles. The predictive band includes observation
-variation and propagated model uncertainty.
+states, and the issued ensembles. The synthesis combines the seven
+quantile-specific predictive fits, and the resulting predictive band
+includes observation variation and propagated model uncertainty.
 \end{advisorrevision}
 
 \begin{figure}[!htbp]
@@ -519,12 +534,13 @@ variation and propagated model uncertainty.
 exAL-M-T1 prediction at December 25, 2022, on the $\log(1+x)$ scale, with
 $x$ in m$^3$/s. The 19 historical and 28 forecast dates show historical
 observations and held-out verification values. The origin is $T$ and the first
-lead is $T+1$. The maroon line is the predictive mean, the pink band is the
-pointwise central 95\% predictive interval, and ten gray traces connect
-predictive sample values within each period. GloFAS and NWS/NWM products give
-source context. Horizontal guides mark approximately 182 and 429~m$^3$/s.
-{\color{red}Retaking the idea of quantiles estimation, it would be important
-to highlight that the quantiles are actually shown in this plot}}
+lead is $T+1$. {\ifAdvisorRevisionColor\color{advisorrevisionblue}\fi
+The maroon line is the predictive mean, and the boundaries of the pink band
+are the 0.025 and 0.975 quantiles of the synthesized predictive distribution,
+forming the pointwise central 95\% predictive interval. The ten gray traces
+connect predictive sample values within each period.} GloFAS and NWS/NWM
+products give source context. Horizontal guides mark approximately 182 and
+429~m$^3$/s.}
 \label{env:fig:synth1}
 \end{figure}
 
@@ -675,14 +691,11 @@ However, EMOS performs better in May 2022, raw NWS leads at two winter
 eight-day origins, and AL-M-T1 has smaller pooled upper-quantile losses and
 better interval calibration.
 
-The analysis depends on aligned external products and conditions on one
-precipitation and soil-water path at each origin. The likelihood assumes
-conditionally independent member residuals and shares source scales across
-leads. Extending the five-origin evaluation to a dense hindcast would require
-the same repeated long-record fitting and forecast-product processing at many
-additional origins. A controlled
-VB--MCMC study under a matched, computationally manageable model would assess
-posterior approximation error separately from predictive performance.
-Further work could propagate transfer-input uncertainty, model dependent
-quantiles jointly, enrich the discrepancy structure, and extend the analysis
-to multiple gauges and additional origins.
+\begin{advisorrevision}
+Forecasts condition on aligned products and one precipitation and
+soil-water path per origin. The likelihood assumes conditionally independent
+member residuals and source scales shared across leads.
+Dense hindcasts require repeated long-record fits and product processing.
+Further work could address covariate uncertainty, joint quantile modeling,
+richer discrepancy structures, and additional gauges and origins.
+\end{advisorrevision}

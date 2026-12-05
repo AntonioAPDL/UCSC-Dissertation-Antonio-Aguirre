@@ -1,5 +1,14 @@
 # Assistance log
 
+2026-12-05: AI assistance reconciled the five advisor comments on
+the river chapter with the author's approved responses, verified the
+covariate reminder and CRPSS interpretation, and updated the predictive
+interval caption using the existing figure and results. The revised
+text was marked in blue, the conclusion was compacted for pagination,
+and the combined river and DESN review candidate was built and checked.
+No new model fits, figure assets, bibliography entries, or numerical
+results were introduced.
+
 2026-12-05: AI assistance revised the CQR explanation and fitted-versus-
 evaluated grid notation following the author's review. It verified
 the additional estimated quantile separation summaries against saved

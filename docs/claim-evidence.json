@@ -787,6 +787,45 @@
       "verification_status": "Frozen common-grid result summaries and source receipts checked; no new fits or forecasts.",
       "qualification": "The difference of means equals the mean paired difference over the same targets. These spans describe separation between reported quantiles, not their posterior interval widths or response coverage. On this single AL/VB trajectory, the modest extreme-quantile narrowing is more pronounced for forecasts and much smaller than the approximately 25% decrease in median fitted posterior interval width; it does not establish uniform compression toward the median or uncertainty underestimation.",
       "dissertation_disposition": "Appendix D table qdesn2026:tab:supp-grid-sensitivity and accompanying discussion, with concise Chapter 4 bridge."
+    },
+    {
+      "id": "CLM-ENV-012",
+      "classification": "definition_or_setup",
+      "claim": "The San Lorenzo transfer covariates are constructed from precipitation, soil moisture, and the first generalized dynamic principal component score of the climate indices. The full specification contains 12 components.",
+      "source_id": "SRC-ENVIRON",
+      "commit": "c0bfccaa7cec698c016626ee30187f18a56d495c",
+      "source_path": "wileyNJD-APA.tex",
+      "locator": "External products and covariates; Application Specification, line 222",
+      "evidence_level": "E2",
+      "verification_status": "Verified all 12 terms at the frozen Corrected-3 authority and the retained complete specification in Chapter 2.",
+      "qualification": "The transfer-equation paragraph gives only a concise physical reminder and cross-reference to the existing full specification. No covariates, scales, state dimension, or fits were changed.",
+      "dissertation_disposition": "Chapter 2 advisor-response clarification; existing analysis and results unchanged"
+    },
+    {
+      "id": "CLM-ENV-013",
+      "classification": "definition_or_setup",
+      "claim": "CRPSS is one minus the ratio of mean method CRPS to mean reference climatology CRPS. With a positive reference mean, 1 corresponds to zero method mean CRPS, 0 to equality, and positive and negative skill to smaller and larger mean CRPS, respectively. A skill of 0.5 corresponds to a 50 percent reduction in mean CRPS.",
+      "source_id": "SRC-ENVIRON",
+      "commit": "c0bfccaa7cec698c016626ee30187f18a56d495c",
+      "source_path": "wileyNJD-APA.tex",
+      "locator": "Forecast evaluation, CRPSS equation and interpretation, lines 271–276",
+      "evidence_level": "E2",
+      "verification_status": "Checked the unchanged source ratio definition and its algebraic consequences; the reference mean is positive in the active comparison.",
+      "qualification": "Skill is relative to seasonal climatology and the matched forecast cases; it is not a probability of a correct forecast or a claim of improvement at every origin.",
+      "dissertation_disposition": "Chapter 2 advisor-response clarification; existing analysis and results unchanged"
+    },
+    {
+      "id": "CLM-ENV-014",
+      "classification": "definition_or_setup",
+      "claim": "Figure 2.3 shows the pointwise central 95 percent predictive interval bounded by the 0.025 and 0.975 quantiles of the synthesized exAL-M-T1 predictive distribution, together with the predictive mean and sample traces.",
+      "source_id": "SRC-ENVIRON",
+      "commit": "c0bfccaa7cec698c016626ee30187f18a56d495c",
+      "source_path": "scripts/render_predictive_synthesis_figures.R",
+      "locator": "Render audit interval_probabilities = c(.025, .975); final December 2022 forecast panel; manuscript synthesis description",
+      "evidence_level": "E2",
+      "verification_status": "Verified exact renderer semantics and byte identity of the frozen figure with the active thesis PDF asset (SHA-256 48fc5c19a82454783826f1750676c4461ec6e648f1d11fd44774dd8a76dba9eb).",
+      "qualification": "The interval boundaries are synthesized predictive quantiles, not separately fitted 0.025 and 0.975 curves, parameter credible intervals, or a simultaneous trajectory band. No new figure or simulation was generated.",
+      "dissertation_disposition": "Chapter 2 advisor-response clarification; existing analysis and results unchanged"
     }
   ]
 }

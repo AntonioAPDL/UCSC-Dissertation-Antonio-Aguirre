@@ -73,7 +73,7 @@
       "source_path": "chapters/03-research-b.tex",
       "graphic": "figures/ch03-environ/predictive_synthesis_2022_12_25.pdf",
       "figure_label": "env:fig:synth1",
-      "alt_text": "Synthesized exAL-M-T1 prediction at December 25, 2022, on the (1+x) scale, with x in m^3/s. The 19 historical and 28 forecast dates show historical observations and held-out verification values. The origin is T and the first lead is T+1. The maroon line is the predictive mean, the pink band is the pointwise central 95 percent predictive interval, and ten gray traces connect predictive sample values within each period. GloFAS and NWS/NWM products give source context. Horizontal guides mark approximately 182 and 429 m^3/s.",
+      "alt_text": "Synthesized exAL-M-T1 prediction at December 25, 2022, on the log(1+x) scale, with x in cubic meters per second. The 19 historical and 28 forecast dates show historical observations and held-out verification values. The origin is T and the first lead is T+1. The maroon line is the predictive mean. The lower and upper boundaries of the pink band are the 0.025 and 0.975 quantiles of the synthesized predictive distribution, forming the pointwise central 95 percent predictive interval. Ten gray traces connect predictive sample values within each period. GloFAS and NWS/NWM products give source context. Horizontal guides mark approximately 182 and 429 cubic meters per second.",
       "description_source": "caption",
       "status": "AUTHOR_REVIEW_REQUIRED"
     },

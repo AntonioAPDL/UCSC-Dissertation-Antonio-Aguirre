@@ -929,6 +929,13 @@
       "result": "PASS",
       "evidence_level": "E2",
       "summary": "Preliminary nested-grid AL/VB sensitivity: verified frozen K_fit=7,19,37 results at K_eval=7, including reported-quantile accuracy, mean 0.95-minus-0.05 quantile spans and posterior uncertainty summaries, source artifact manifests, and prior-grid contract. Deterministic summary and independent archived-path checks only; no new fits, draws or forecast replay. K_fit=73 remains pending."
+    },
+    {
+      "id": "RUN-ENVIRON-20261205-ADVISOR-RESPONSE",
+      "source_id": "SRC-ENVIRON",
+      "result": "PASS",
+      "evidence_level": "E2",
+      "summary": "Compared all five annotations in the incoming advisor-comment commit 8ed393919e04a455530477382728ec9a38ba9ffb with the frozen Corrected-3 manuscript and forecast renderer. Verified the existing transfer covariate specification, CRPSS interpretation, and unchanged synthesized predictive-interval figure and endpoints. The seasonal motivation is contextual, not a claim of demonstrated seasonal source bias or operational use. No new models, predictions, figure generation, or literature entries."
     }
   ]
 }

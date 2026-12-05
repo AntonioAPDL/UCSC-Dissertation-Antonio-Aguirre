@@ -1,5 +1,49 @@
 # Validation record
 
+## 2026-12-05 integrated advisor responses and DESN checkpoint
+
+Merged the advisor-reviewed main (`8ed3939`) into the DESN revision
+branch without conflicts (merge `e06099e`), keeping the prior DESN
+checkpoint `2f7351e` as an ancestor. A five-comment reconciliation
+checked the exact advisor snapshot, the frozen Corrected-3
+covariate specification, the CRPSS formula, and the unchanged
+Figure 2.3 asset. The skill score interpretation follows
+1 minus the mean method CRPS divided by the mean seasonal-climatology
+CRPS; 0.5 corresponds to a 50% reduction for the positive reference
+score. The count is deliberately omitted from the new covariate
+reminder at the author's request, and is retained in Section 2.4.1.
+The local reconciliation record retains the comment-level decisions.
+No references or results were changed, and no new research fits
+were performed.
+
+Compared with the DESN checkpoint, the only changed active manuscript
+source is the river chapter. The Chapter 4 and Appendix D source,
+figures, tables, and bibliography are unchanged. The deterministic
+grid-sensitivity verifier reproduces all 27 table cells and both
+mean quantile spans, with the existing table hash unchanged.
+All 74 fast-gate tests passed (9 sources, 61 evidence records,
+47 displays, 110 cited keys, 209 active labels and 20 visual records).
+The source-blob recheck requiring an explicit audit root was not
+rerun by this tier.
+
+Both proofs have 208 US-Letter pages, byte-identical extracted text,
+11 underfull notices, zero overfull boxes, no missing characters or
+unresolved references/citations, and no blocking TeX diagnostics.
+Each contains 34 embedded fonts and no Type 3 fonts. The affected
+Chapter 2 pages and DESN comparison pages were inspected in the
+combined review proof; the final rendered page 33 confirms the
+conclusion fits without an isolated continuation page. The five
+advisor comments are absent from the compiled document and the new
+review markup is blue. The black proof was built with the color
+switch disabled in an isolated source copy. Both are untagged;
+accessibility conformance remains a separate filing check.
+
+- Blue proof: `build/postdefense-river-advisor-and-desn-blue/main.pdf`
+  (SHA-256 `5280c3c148a47d5f3d47d7d546f51700d0068e52f4b3a102bd7473537bcb689e`).
+- Black proof: `build/postdefense-river-advisor-and-desn-black-source/build-final-review/main.pdf`
+  (SHA-256 `74f455b83bccaadca9635baf64e02ecfaad507548f71312bcb735ce535fb8937`).
+- Reconciliation verifier: `audit-inputs/post-defense-revisions/update_river_advisor_records.py` (ignored local record).
+
 ## 2026-12-05 reader refinement: quantile separation and K notation
 
 Verified 29 source-manifest entries and 12 pinned artifacts. The

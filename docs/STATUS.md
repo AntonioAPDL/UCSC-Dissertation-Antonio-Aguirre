@@ -1,5 +1,34 @@
 # Project status
 
+## 2026-12-05 advisor comments reconciled with DESN revisions
+
+All five Chapter 2 comments from the advisor-reviewed main
+(`8ed3939`) have been addressed on `post-defense/qdesn-selection-20261204`,
+which includes that commit through merge `e06099e` and preserves the
+DESN checkpoint `2f7351e`. The revised opening explains the relevance
+of lower and upper discharge quantiles to drought and flood conditions
+and connects the motivation to the product discrepancies. The covariate
+reminder gives the three information sources without specifying the
+component count, as requested; the full specification remains in
+Section 2.4.1. The proposed future MCMC comparison is removed from
+Chapter 2, the CRPSS interpretation now follows its displayed definition,
+and Figure 2.3 identifies the 0.025 and 0.975 synthesized predictive
+quantiles. The conclusion was compacted to avoid an isolated last line.
+
+The five red editorial notes have been resolved and the agreed new text
+is blue. No new bibliography entries, figure assets, model fits, or
+numerical results were introduced. Both blue and black proofs have 208
+pages, with identical extracted text. The affected Chapter 2 passages
+are on printed pages 11--12, 17--19, 23--24, 26 and 33. The DESN
+comparison remains intact (Table D.4 on page 163, Table D.5 on page 164).
+All 74 fast-gate tests pass. The K_fit=73 extension remains the only
+pending scientific item in the approved DESN revision scope.
+
+The combined feature branch is ready for author review. Main and
+Overleaf synchronization are reserved for the author's approval;
+the advisor comments and the DESN revisions coexist in one reviewed
+candidate. See the latest entry in `docs/VALIDATION.md`.
+
 ## 2026-12-05 reader refinement of the quantile-grid comparison
 
 The author's review of the CQR and grid-sensitivity discussion is
