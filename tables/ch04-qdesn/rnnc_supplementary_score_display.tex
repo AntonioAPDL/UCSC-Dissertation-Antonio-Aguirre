@@ -1,0 +1,34 @@
+\begin{table}[!htbp]
+\begin{advisorrevision}
+\ifAdvisorRevisionColor
+\captionsetup{font={color=advisorrevisionblue},labelfont={bf,color=advisorrevisionblue}}
+\fi
+\centering
+\TableStyle
+\caption{Forecast performance in the supplementary regime-shift comparison.}
+\label{qdesn2026:tab:supp-rnnc-scores}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{DGP-integrated \(\aCRPS\)} & & \\
+\cmidrule(lr){2-3}
+Model & Forecast & \shortstack[r]{Posterior mean\\(95\% interval)} & \shortstack[r]{Realized\\\(\aCRPS\)} & \shortstack[r]{Quantile\\RMSE} \\
+\midrule
+Q--DESN (AL) & 0.4631 & 0.4662 (0.4654, 0.4671) & 0.4835 & 0.0713 \\
+MQ--DESN (AL) & 0.4629 & 0.4657 (0.4653, 0.4663) & 0.4845 & 0.0670 \\
+Q--DESN (exAL) & 0.4634 & 0.4661 (0.4654, 0.4669) & 0.4849 & 0.1282 \\
+MQ--DESN (exAL) & 0.4634 & 0.4660 (0.4653, 0.4668) & 0.4860 & 0.1301 \\
+RNNC & 0.4756 & 0.4767 (0.4765, 0.4770) & 0.4937 & 0.2124 \\
+\bottomrule
+\end{tabular*}
+
+\medskip
+\begin{minipage}{\linewidth}
+\raggedright
+The DGP-integrated and realized finite-grid forecast scores evaluate the
+reported quantiles. The posterior mean and equal-tail 95\% interval
+summarize DGP-integrated scores of the draw-specific forecasts.
+Quantile RMSE compares the reported forecasts with the generating quantiles.
+All models are evaluated at the same seven probabilities and 990 forecast targets.
+\end{minipage}
+\end{advisorrevision}
+\end{table}

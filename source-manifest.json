@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "recorded_at": "2026-11-11",
+  "recorded_at": "2026-12-05",
   "status": "SCIENTIFIC_INTEGRATION_COMPLETE_REUSE_REVIEW_PENDING",
   "lifecycle": {
     "research_audit": "COMPLETE",
@@ -441,6 +441,55 @@
           "ref": "prior audited dissertation refresh source",
           "commit": "483e6edbec72ec76e48f2259e943e674b76e5041",
           "role": "historical source for the superseded application claims"
+        },
+        {
+          "id": "SNAP-QDESN-RNNC-CALIBRATION-20261203",
+          "ref": "RNNC calibration",
+          "commit": "f3746be1ea2d84b77df13dd67c4969a7bce6c082",
+          "role": "Supplementary comparison only; four-stage validation and frozen selection of an RNNC configuration",
+          "document": "docs/implementation_notes/joint_qdesn_regime_rnnc_calibration_v2_plan_20261203.md"
+        },
+        {
+          "id": "SNAP-QDESN-REGIME-MCMC-20261202",
+          "ref": "regime-shift MCMC evaluation",
+          "commit": "a5f8d76c96e88a449a689531c2e8213bcc0ebd78",
+          "role": "Supplementary comparison only; common DESN specification and four direct quantile fits",
+          "document": "docs/implementation_notes/joint_qdesn_regime_final_mcmc_score_v1_plan_20261202.md"
+        },
+        {
+          "id": "SNAP-QDESN-RNNC-FORECAST-20261204",
+          "ref": "RNNC matched forecast comparison",
+          "commit": "50d9f2eae0304b28780102061e4db780e47f93c5",
+          "role": "Supplementary comparison only; final RNNC and direct quantile forecast point summaries",
+          "document": "docs/implementation_notes/joint_qdesn_regime_rnnc_winner_final_comparison_v1_20261204.md"
+        },
+        {
+          "id": "SNAP-QDESN-RNNC-UQ-20261205",
+          "ref": "RNNC posterior uncertainty evaluation",
+          "commit": "1307df9ee7d42d608770a9d09fa398aebef2c765",
+          "role": "Supplementary comparison only; frozen posterior simulation implementation and final analysis artifact provenance",
+          "document": "docs/implementation_notes/joint_qdesn_regime_rnnc_posterior_uq_v1_20261205.md"
+        },
+        {
+          "id": "SNAP-QDESN-RNNC-UQ-CLOSEOUT-20261205",
+          "ref": "RNNC posterior uncertainty closeout",
+          "commit": "5992c6b9d30aca51386d0067acf4d01a1c7e879e",
+          "role": "Supplementary comparison only; closeout adds final results and confirms completed workers without modifying the run implementation",
+          "document": "docs/implementation_notes/joint_qdesn_regime_rnnc_posterior_uq_v1_20261205.md"
+        },
+        {
+          "id": "SNAP-QDESN-GRID-K19-20261202",
+          "ref": "nested K=19 AL/VB grid",
+          "commit": "c4f29de43e2337692df7529e0bde15c383e30c3d",
+          "role": "Supplementary comparison only; frozen K=19 and K=7 matched source fits",
+          "document": "docs/implementation_notes/joint_qdesn_regime_dense19_vb_al_v1_plan_20261202.md"
+        },
+        {
+          "id": "SNAP-QDESN-GRID-K37-20261203",
+          "ref": "nested K=37 AL/VB grid and common-grid audit",
+          "commit": "e0e024120deed66563312423b0a39a201441219e",
+          "role": "Supplementary comparison only; frozen nested grid, matched seven-level score and uncertainty results",
+          "document": "docs/implementation_notes/joint_qdesn_regime_dense37_vb_al_v1_plan_20261203.md"
         }
       ],
       "relationship": "Superseded QDESN article lineage and computational provenance",
@@ -866,6 +915,20 @@
       "result": "PASS",
       "evidence_level": "E2",
       "summary": "Frozen source and result-asset provenance inspected; no new ECM fit or Gibbs campaign was performed for the dissertation migration."
+    },
+    {
+      "id": "RUN-QDESN-RNNC-20261205-RECONCILIATION",
+      "source_id": "SRC-QDESN-LEGACY",
+      "result": "PASS",
+      "evidence_level": "E2",
+      "summary": "Matched supplementary regime-shift comparison: verified frozen calibration and selected DESN contracts, final point summaries, posterior score and quantile-RMSE summaries, and output-manifest integrity. The original eight-mechanism simulation is unchanged; no new fits or forecast simulations for the dissertation revision."
+    },
+    {
+      "id": "RUN-QDESN-GRID-20261205-RECONCILIATION",
+      "source_id": "SRC-QDESN-LEGACY",
+      "result": "PASS",
+      "evidence_level": "E2",
+      "summary": "Preliminary nested-grid AL/VB sensitivity: verified frozen K_fit=7,19,37 results at K_eval=7, including reported-quantile accuracy, mean 0.95-minus-0.05 quantile spans and posterior uncertainty summaries, source artifact manifests, and prior-grid contract. Deterministic summary and independent archived-path checks only; no new fits, draws or forecast replay. K_fit=73 remains pending."
     }
   ]
 }

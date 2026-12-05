@@ -1,5 +1,410 @@
 # Validation record
 
+## 2026-12-05 reader refinement: quantile separation and K notation
+
+Verified 29 source-manifest entries and 12 pinned artifacts. The
+deterministic table verifier now reproduces all 27 numerical cells
+and both DGP mean quantile spans, with the 0.95-minus-0.05 means derived
+from the frozen common-grid summary. Independent checks matched
+forecast means at all seven levels over 990 targets; source claim
+ART-QDESN-GRID-004 records the additional evidence. Mean span and
+posterior interval width remain distinct; no additional simulations or
+model fits were performed.
+
+The full fast gate passed (74 tests; 9 sources, 58 evidence records,
+47 displays, 110 cited keys, 209 active labels, 20 visual records).
+This tier did not rerun the source-blob check requiring an explicit
+audit root. The reader refinement preserves the original main
+simulation and RNNC results. The final appendix subsection is two
+pages; the table is centered at 86% text width with space for a
+future fourth fitted-grid column. A float boundary prevents the
+primary multiquantile figure from splitting the new paragraph.
+
+After the author requested removal of the general scoring clarification,
+the proofs were rebuilt and the forecast-score page was rechecked.
+The K_fit/K_eval distinction remains in the supplementary analysis.
+The author subsequently refined the final paragraph to make the CQR
+connection and motivation for averaged loss explicit. The new proofs
+were rebuilt and printed page 166 inspected; the subsection still
+occupies two pages. Both blue and isolated black proofs have 209 US-Letter pages,
+byte-identical extracted text, 11 underfull notices, zero overfull
+boxes, no missing characters or unresolved references/citations,
+and no blocking TeX diagnostics. Both contain 34 embedded fonts
+and no Type 3 fonts. Printed pages 72, 75, 85--87 and 165--166
+(physical pages 85, 88, 98--100 and 178--179) were rendered and
+inspected, along with the black table page. The proofs are untagged;
+accessibility conformance remains a separate filing check.
+
+- Blue proof: `build/postdefense-mqdesn-grid-final-discussion-blue/main.pdf`
+  (SHA-256 `cc04735ffa8b45d318de7ed23f16e3d84938a78df29f3c83f628149ad4a97c7a`).
+- Black proof: `build/postdefense-mqdesn-grid-reader-refined-black-source/build-final-discussion/main.pdf`
+  (SHA-256 `d947485675856f8957473eaac61dbe314e893301f76c222db3f7b7bdbd608545`).
+- Table: `tables/ch04-qdesn/mqdesn_grid_sensitivity_display.tex`
+  (SHA-256 `8bd1df46197dd525fbaf286f81586a2ca4f56f873f1cbe85a296c797048dff57`).
+- Local verifier: `audit-inputs/post-defense-revisions/render-mqdesn-grid-sensitivity.py`.
+- K_fit=73 has not yet been incorporated.
+
+## 2026-12-05 preliminary MQ--DESN grid sensitivity and CQR
+
+Verified 29 source-manifest entries and nine pinned artifact hashes.
+The ignored deterministic table verifier reproduced all 21 numerical
+cells against the frozen K=7,19,37 AL/VB common-grid results, including
+the median of the level-specific median slope-SD and interval-width
+ratios. The CQR citation uses the existing verified bibliography entry
+and the committee-supplied paper. The independent scientific review
+confirmed the common-slope restriction, repeated-response score
+covariance, finite indexed prior, and interpretation of the fitted
+and forecast interval summaries. No model fit or forecast replay
+was performed. The original simulations and previous RNNC revision
+were preserved.
+
+The full fast gate passed (74 tests; 9 research sources, 57 evidence
+records, 47 registered displays, 110 cited keys, 209 active labels
+and 20 visual records). As usual, the source-blob recheck requiring an
+explicit audit root was not rerun by this tier. A focused comparison to
+the pre-edit chapter and appendix records only the two Chapter 4
+insertions, Appendix D.3.2, and the typography-only repair to bold
+Greek matrix symbols already used in Appendix D. The final table
+layout fits the existing dissertation text width and an eventual
+fourth numerical column.
+
+Both proofs have 208 US-Letter pages and byte-identical extracted
+text, 11 underfull notices, zero overfull boxes, and no unresolved
+citations, references or blocking TeX diagnostics. Each contains
+34 embedded fonts and no Type 3 fonts. Printed pages 72, 86, 155--157,
+164--165 and 195 (physical pages 85, 99, 168--170, 177--178 and 208)
+were rendered and inspected. The two-page subsection keeps the table
+with the experimental design and the covariance discussion together
+on the following page. The black proof was built in an isolated copy
+with the review-color switch changed; the table page was inspected.
+The proofs remain untagged and do not establish accessibility conformance.
+
+- Blue proof: `build/postdefense-mqdesn-grid-cqr-blue/main.pdf`
+  (SHA-256 `aa294feec47c6f8567525206eaf4433262b15db30f6229aaa8bb42db01248549`).
+- Black proof: `build/postdefense-mqdesn-grid-cqr-black-source/build/main.pdf`
+  (SHA-256 `62111c270379c33074d5ca011106a9701122d19153459715f5fde04cdfa61651`).
+- Table: `tables/ch04-qdesn/mqdesn_grid_sensitivity_display.tex`
+  (SHA-256 `ff12169f37d1045311c6fe336bd18f4c33386bf80f79fdd6dc2e917391bc9226`).
+- Local table verifier: `audit-inputs/post-defense-revisions/render-mqdesn-grid-sensitivity.py`.
+- Final K=73 evidence has not been incorporated; the source run was left
+  undisturbed.
+
+## 2026-12-05 RNNC supplementary comparison
+
+Verified the source commits, six source-summary hashes, 38 output-manifest
+entries and 336 RNNC configuration--series evaluations. All five score-table
+rows and all 28 model/period/probability RMSE summary rows were checked
+against the saved final research results. The figure is a vector PDF with
+embedded Nimbus Sans fonts, consistent axes and distinguishable model
+curves. The two new displays reproduce the existing summaries; no new
+scientific computations or original simulation changes were required.
+
+The full fast gate passed (74 tests; 9 research sources, 52 evidence
+records, 46 registered displays, 109 cited keys, 207 active labels and
+20 visual records). The source-blob recheck requiring an explicit audit
+root was not rerun by this fast tier. The local artifact checks are
+recorded in the source manifest and ignored post-defense revision records.
+The focused pre-edit comparison confirms three insertions in the manuscript
+and no replacement of prior Chapter 4 revisions.
+
+Both proofs have 205 US-Letter pages and byte-identical extracted text.
+Each has 11 underfull notices, no overfull boxes, no undefined citations
+or references, and no blocking TeX diagnostics. The blue proof contains
+34 embedded fonts and no Type 3 fonts. Printed pages 86, 95, 162--163 and
+187 (physical pages 98, 107, 174--175 and 199) were rendered and inspected.
+The subsection was shortened to two pages without reducing the body or
+display font sizes; its table and figure share the final page. The black
+proof was built from an isolated copy with only the review-color switch
+changed, and its combined display page was inspected. Both PDFs remain
+untagged; this check does not establish accessibility conformance.
+
+- Blue proof: `build/postdefense-qdesn-rnnc-comparison-blue/main.pdf`
+  (SHA-256 `a0a52f6a1bc2473e58bc49d20dfc867e81ac9b9e28c68d5bf51f67b27dd22cad`).
+- Black proof: `build/postdefense-qdesn-rnnc-black-source/build/main.pdf`
+  (SHA-256 `feb7d4221bf6c9b44a7fe0f44ec4345e6c61a23049477dcbc8d452cdae3436ed`).
+- Figure: `figures/ch04-qdesn/joint_qdesn_simulation/rnnc_supplementary_quantile_rmse.pdf`
+  (SHA-256 `e149e4f60eec9c3f5c41c78b4dbba9ff98a48148f829a023711d70962e686bb6`).
+- Local figure/table generation: `audit-inputs/post-defense-revisions/render-rnnc-supplementary-displays.R`.
+- Point 5 remains deferred pending review of the K=73 sensitivity evidence.
+
+## 2026-12-05 RNNC literature discussion
+
+Chapter 4 cites Klein, Smith and Nott (2023) with the verified DOI and
+bibliographic metadata. The discussion describes the copula formulation,
+ridge prior, predictive quantiles, marginal estimation, and the author's
+contrast with direct quantile regression and adjacent-coefficient
+shrinkage. The numerical results are unchanged.
+
+All 74 fast-gate tests passed. The 202-page blue proof has ten underfull
+notices, no overfull boxes or blocking diagnostics, and 32 embedded
+fonts with no Type 3 fonts. Printed pages 66--67 and the bibliography
+entry on printed page 184 were rendered and inspected.
+
+- Blue proof `build/postdefense-qdesn-rnnc-blue/main.pdf`
+  (SHA-256 `c55949fc2c7d9e554adec0cd9d3d69ec104c431c3188c1d5fc29dae2a64de68b`).
+
+## 2026-12-04 DESN sensitivity discussion
+
+Section 4.4.3 gives the five-value reference RHS scale grid, the
+additional study-specific comparisons, joint prior scales, and the
+repeated reservoir realizations. The wording follows the author's
+approved compact discussion and the completed calibration evidence.
+
+The 201-page blue proof passed all 74 fast-gate tests, with ten
+underfull notices, no overfull boxes or blocking diagnostics, and 32
+embedded fonts with no Type 3 fonts. Printed pages 78--79 were rendered
+and inspected.
+
+- Blue proof `build/postdefense-qdesn-sensitivity-blue/main.pdf`
+  (SHA-256 `8cb43b78741cba0824ff0ff837db4f6fa9ce4964132a30599ea9c03cdb455650`).
+
+## 2026-12-04 regional electricity-price reservoir table
+
+The 38 supplied specifications match the archived registry across all
+114 region--fold records. Each printed layer size, historical lag, leak
+rate and target radius was checked against the specification CSV. The
+table uses bidding-zone names and a common historical-lag column. The
+two-page table repeats its heading and keeps the zones of each country
+together. Section 4.4.3 references Table D.5 and the renumbered Table D.6.
+
+All 74 fast-gate tests passed. The 200-page US-Letter review proof has
+ten underfull notices, no overfull boxes or blocking diagnostics, and
+32 embedded fonts with no Type 3 fonts. Printed pages 76--77 and
+161--163 were rendered and inspected.
+
+- Blue proof `build/postdefense-qdesn-pricefm-spec-blue/main.pdf`
+  (SHA-256 `5a1f7ded6ce16017462d2b22c162174e3d2c3a483db2eddcedcfbe0711736ddc`).
+
+## 2026-12-04 single-quantile table wording
+
+The caption, table note and Section 4.4.3 reference use the author's
+requested neutral wording. Printed pages 76 and 157 were inspected.
+The 198-page review proof passed all 74 fast-gate tests, with ten
+underfull notices and no overfull boxes or blocking diagnostics.
+
+- Blue proof `build/postdefense-qdesn-single-spec-blue/main.pdf`
+  (SHA-256 `8b1dd9f4b1e602229d221805a18526663501b070c96aedb4841b6e01101b363d`).
+
+## 2026-12-04 simplified single-quantile specification table
+
+Table D.1 now presents the nine AL check-loss reservoir settings, with the
+likelihood identified in its caption. Each retained numeric row matches
+the preceding verified proof exactly. Section 4.4.3 identifies the scope
+of Table D.1 and continues to reference Tables D.2 and D.5.
+
+All 74 fast-gate tests passed. The 198-page blue proof has ten underfull
+notices and no overfull boxes or blocking diagnostics. Printed pages 76,
+157, and 158 were rendered and inspected, including the complete score
+definition immediately following Table D.2.
+
+- Blue proof `build/postdefense-qdesn-al-spec-blue/main.pdf`
+  (SHA-256 `88810b733a75270761a411d0763e662b1e00febf057c15394a0e69420006b556`).
+
+## 2026-12-04 separate DESN specification tables
+
+The three Appendix D tables report 18 single-quantile forecast check-loss
+settings, eight shared multiquantile designs, and two streamflow
+reservoirs. All numeric settings were checked against the selected source
+configurations. The 54 single-quantile chain contracts agree with their
+registered hashes, and the selected fits agree across both forecast
+windows. The three references resolve from printed page 76. Tables D.1,
+D.2, and D.5 were inspected on printed pages 158, 159, and 162.
+
+All 74 fast-gate tests passed. The blue proof contains 199 US-Letter pages
+and 32 embedded fonts. The build reported ten underfull notices, zero
+Type 3 fonts, and no overfull boxes or blocking diagnostics.
+
+- Blue proof `build/postdefense-qdesn-study-tables-blue/main.pdf`
+  (SHA-256 `20150cc9f2034c18b25670bbac2eb7eee1f6de93a2d3686f5faa07ca2d7f5346`).
+
+## 2026-12-04 selected DESN specifications
+
+Table D.1 gives retained settings for the Chapter 4 comparisons. Its
+eight multiquantile rows were checked against the selected configurations.
+The ranges for the single-quantile forecasts were checked against 78
+protected chain records. The two streamflow rows match the retained
+reservoir settings and issued-window prior scales. The electricity-price
+row gives the verified regional count and input windows.
+
+All 74 fast-gate tests passed. The review proof has 198 US-Letter pages,
+32 embedded fonts, ten underfull notices, and zero Type 3 fonts. The build
+reported no overfull boxes or blocking diagnostics. Printed page 76 and
+pages 157–160 were inspected. Table D.1 fits on printed page 158, and
+Appendix D.4 begins after both tables in Appendix D.3.
+
+- Blue proof `build/postdefense-qdesn-point2-blue/main.pdf`
+  (SHA-256 `8e01e3a1d56cf7e906e4ea4984f2fd7c3c6fadd891035aed750c4fab4f6d2c1f`).
+
+## 2026-12-04 DESN selection diagram
+
+Figure 4.1 names the three stages and uses dashed arrows to show the
+corresponding VB starting values for the Q--DESN and MQ--DESN MCMC fits.
+Printed page 78 was inspected in the 196-page blue proof. All 74 fast-gate
+tests passed, with no overfull boxes or blocking diagnostics.
+
+- Blue proof `build/postdefense-qdesn-selection-diagram-blue/main.pdf`
+  (SHA-256 `901d7bc1adfb886bea8b9575dbf365fb35148c8ac5519f4e982628c14aacf2f2`).
+- The updated MCMC label and caption were inspected on printed page 78 of
+  `build/postdefense-qdesn-mcmc-label-blue/main.pdf`. All 74 tests passed.
+- The final scope check labels the diagram as the three-level search and
+  notes that selection criteria and evaluation periods varied by study.
+  Printed pages 77–78 were inspected in the 196-page proof
+  `build/postdefense-qdesn-selection-reviewed-blue/main.pdf`
+  (SHA-256 `8eba343706f77d7e15a6d46d9b69a3cdf7b49cc9c473b30415d5d0732ea714ed`).
+  All 74 tests passed, with no overfull boxes or blocking diagnostics.
+
+## 2026-12-04 DESN selection clarity
+
+Section 4.4.3 introduces the median and tail comparison before defining its
+probabilities and fitting sequence. It states the two averaging steps in
+the validation criterion and explains which settings carry into the final
+fits. Figure 4.1 and its caption identify the same three levels. All 74
+fast-gate tests passed. Printed pages 76–78 were inspected in the 196-page
+blue proof, with no overfull boxes or blocking diagnostics.
+
+- Blue proof `build/postdefense-qdesn-selection-clarity-blue/main.pdf`
+  (SHA-256 `a66392d9b17084c9e1f494b1a10144b8bf26fe9e445daa58f69ded0a91006071`).
+- The follow-up wording specifies separate sensitivity analyses for prior
+  hyperparameters and reservoir seeds. Printed page 78 was inspected in
+  `build/postdefense-qdesn-sensitivity-wording-blue/main.pdf`. All 74
+  fast-gate tests passed.
+
+## 2026-12-04 DESN paragraph formatting
+
+Section 4.4.3 uses ordinary prose paragraphs. Printed pages 76–78 were
+inspected in the 197-page blue proof. All 74 fast-gate tests passed and the
+build reported zero overfull boxes or blocking diagnostics.
+
+- Blue proof `build/postdefense-qdesn-plain-paragraphs-blue/main.pdf`
+  (SHA-256 `e02d5db36a98c641a5fefd0a6edbaae1fc7f37515600c54f83ef780341991b0d`).
+
+## 2026-12-04 interlayer reduction check
+
+The short description of the reduced forecast fit was removed from
+Section 4.4.3. Its configuration and result provenance are retained in the
+ignored post-defense plan. All 132 protected forecast contract hashes
+matched their registry, including 78 Q-DESN chain records. The single
+reduced specification supplied both forecast evaluation windows.
+
+The blue review proof has 197 pages. Printed pages 76–77 were inspected.
+All 74 fast-gate tests passed, with zero overfull boxes or blocking
+reference or label diagnostics in the compiled proof.
+
+- Blue proof `build/postdefense-qdesn-reduction-review-blue/main.pdf`
+  (SHA-256 `d61dec01a59102f9781655a6fd9f87270b4950cfe7f09034464ccd8f43c1954b`).
+
+## 2026-12-04 reservoir specification and selection
+
+Section 4.4.3 and Figure 4.1 now describe the settings compared and held
+fixed, the Gaussian comparisons, selection by mean forecast check loss
+across three quantiles, and the later fits. The three-level selection rule
+and sigmoid comparison come from the author. The source records for the
+single-quantile Gaussian-error exAL fit at `p=0.05` give a 17-by-18
+projection of the first-layer state. The protected scores agree with the
+reported table. The ignored post-defense plan records the fit identifiers
+and source commits.
+
+All 74 fast-gate tests passed. Both proofs contain 196 US-Letter pages and
+have identical extracted layout text. Both are untagged, with 32 embedded
+fonts, ten underfull notices, and zero overfull boxes, undefined citations
+or references, duplicate labels, or fatal diagnostics. The rendered
+review covered printed pages 69 and 76–79.
+
+- Blue proof `build/postdefense-qdesn-specification-blue/main.pdf`
+  (SHA-256 `73b7799263fb17cc080ff8406ef601e0374e3f2d489410d68af4ec8a981469db`).
+- Black proof `build/postdefense-qdesn-specification-black/main.pdf`
+  (SHA-256 `6424351221019b12d37449971b12636fd270a5fa19565191ba354e548469db1d`).
+- Shared extracted layout text SHA-256
+  `b9b680ac52342e0a1fc8ca273b19249c82efda6353ec381902b13e5823610598`.
+
+## 2026-12-04 DESN validation paragraph
+
+The opening of Section 4.4.3 now describes fitting on earlier observations,
+forecasting from successive validation origins, and comparing the
+candidates against the same observations at each horizon. All 74 fast-gate
+tests passed. The blue and black proofs have identical extracted text and
+196 pages. Both have 32 embedded fonts, ten underfull notices, and no
+overflow or blocking diagnostics. Printed page 76 was inspected.
+
+- Blue proof `build/postdefense-qdesn-selection-opening-blue/main.pdf`
+  (SHA-256 `e7e79e794e7c9224044161c80cdbcb9877ffaf586017a469d63097da8e23e934`).
+
+## 2026-12-04 empirical rationale for DESN selection
+
+Section 4.4.3 now states the temporal comparison and explains why both
+outer AL quantiles were checked. The historical streamflow stage completion
+record documents the fitted upper-quantile excursions. Its locator and hash
+are in the ignored post-defense Q-DESN plan. The matched-design simulation
+comparison was checked against the
+[pinned article](https://github.com/AntonioAPDL/Bayesian-Quantile-Regression-withDeep-Echo-State-Network-Features---Thesis/blob/aa613b056b054edd9347eeb4739bd4bce0c92818/main.tex#L879-L916).
+The qualitative transfer observations and final simulation result are
+recorded in `CLM-QDESN-011` and `ART-QDESN-008`.
+
+All 74 fast-gate tests passed. Both proofs contain 196 US-Letter pages and
+have identical extracted layout text. Both PDFs are untagged and contain
+32 embedded fonts, with zero Type 3 fonts. Each build reported ten
+underfull notices and zero overfull boxes, undefined citations or
+references, multiply defined labels, or fatal diagnostics. Printed pages
+76–78 were inspected after rendering.
+
+- Blue proof `build/postdefense-qdesn-selection-academic-blue/main.pdf`
+  (SHA-256 `88be0f10976e29e8bfc4745aca1ba734cf674157cb57dc4a08e74bb4bfb54a9c`).
+- Black proof `build/postdefense-qdesn-selection-academic-black/main.pdf`
+  (SHA-256 `c0a20199833e6818a6dbe6c59d386813746a51f2d6909c548caed633ae1c6c0a`).
+- Shared extracted layout text SHA-256
+  `266e10a03a148db8ae6a56a73123449d4b0c8a782fa417e47a626e0e4bfe4fc0`.
+
+## 2026-12-04 Gaussian regression terminology and posterior
+
+The scaled-ridge derivation in the legacy Gaussian DESN supplement
+(`82a8e70b1306aa2f36cf67ac8da65e6052df2c91`), the archived streamflow
+and simulation fitting code, and the Normal DESN package implementation agree
+on the fixed-design normal–inverse-gamma posterior. A small deterministic
+algebra check matched the appendix's residual-sum-of-squares expression
+and posterior factors to the equivalent archived calculation. The chapter
+distinguishes the scaled ridge prior for Gaussian mean regression from
+the coefficient priors in the quantile models. The regularized-horseshoe fit
+is described as an iterative variational approximation.
+
+All 74 fast-gate tests passed. The blue and black proofs contain 196
+US-Letter pages and have identical extracted layout text. Both report 32
+embedded fonts, no Type 3 fonts, ten underfull notices, and no overfull,
+undefined-reference, duplicate-label, or fatal diagnostics. The PDFs are
+untagged. The rendered review covered printed pages 76–77, 88, and 156
+for the model explanation, diagram, forecast comparison, and posterior
+equations. The quantitative result tables were unchanged.
+
+- Blue proof `build/postdefense-qdesn-gaussian-blue-final/main.pdf`
+  (SHA-256 `9a278fa4202ab16bbab504bbbddf7f59703aa0403a3fc0520e9fc2a4f6e33039`).
+- Black proof `build/postdefense-qdesn-gaussian-black-final/main.pdf`
+  (SHA-256 `b9e6ee13f2322d0f30e68337e09446f0cfae945d063d097c1d3cac408759187a`).
+- Shared extracted layout text SHA-256
+  `624e8d5e29ad8130583d1d2e1290d62e630e90b3d3dd360ddc71542bb36c7eca`.
+
+## 2026-12-04 post-defense DESN selection revision
+
+Section 4.4.3 describes temporal validation, the staged Gaussian and AL
+screening comparisons, and the author-confirmed transfer observations. The
+three-level AL figure distinguishes median and tail assessment. Appendix D
+gives the separate initialization sequence. The existing numerical results
+and tables were retained. The qualitative development observation is
+recorded separately in `CLM-QDESN-011`.
+
+The fast gate passed all 74 tests. The blue and black proofs contain 194
+US-Letter pages with identical extracted layout text. Both contain 32
+embedded font records and no Type 3 fonts. TeX reported ten underfull
+notices per proof and zero overfull, undefined-reference, duplicate-label,
+or fatal diagnostics. The PDFs are untagged. Physical pages 88–90 and
+167–168 were rendered for review, including the diagram on printed page 77
+and the initialization equations on printed page 155.
+
+- Blue proof `build/postdefense-qdesn-selection-blue-final/main.pdf`
+  (SHA-256 `caf797fdf1d6f8512e6b0871ac4d06900372d8540890d236e2d07fefcf8ce93a`).
+- Black proof `build/postdefense-qdesn-selection-black-final/main.pdf`
+  (SHA-256 `26f968897579523f0ce22e188da4a2128fcf9308987fe8700f5a058d97f40e31`).
+- Shared extracted layout text SHA-256
+  `b4bd48fad1c0460dc5680f7ce2ef8f549a40f854a885300e18332b76cc0b9918`.
+
 ## 2026-12-04 river chapter presentation pass
 
 Chapter 2 and Appendix B incorporate the author's prose cuts and the

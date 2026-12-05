@@ -411,6 +411,8 @@
       "appendices/d-qdesn-technical.tex::heading::section::pricefm-comparison::occurrence::1",
       "appendices/d-qdesn-technical.tex::heading::section::simulation-design-and-sensitivity-evidence::occurrence::1",
       "appendices/d-qdesn-technical.tex::heading::subsection::conventions-and-fixed-reservoir-features::occurrence::1",
+      "appendices/d-qdesn-technical.tex::heading::subsection::illustrative-comparison-with-rnnc::occurrence::1",
+      "appendices/d-qdesn-technical.tex::heading::subsection::sensitivity-to-the-number-of-quantile-levels::occurrence::1",
       "appendices/d-qdesn-technical.tex::heading::subsection::single-quantile-target::occurrence::1",
       "appendices/d-qdesn-technical.tex::heading::subsection::stacked-multiquantile-target::occurrence::1",
       "appendices/d-qdesn-technical.tex::label::qdesn2026:eq:supp_exal_hierarchy",
@@ -424,8 +426,12 @@
       "appendices/d-qdesn-technical.tex::label::qdesn2026:eq:supp_structured_scale_shape_kernel",
       "appendices/d-qdesn-technical.tex::label::qdesn2026:eq:supp_structured_scale_shape_terms",
       "appendices/d-qdesn-technical.tex::label::qdesn2026:eq:supp_structured_shape_factor",
+      "appendices/d-qdesn-technical.tex::label::qdesn2026:tab:supp-glofas-desn-specifications",
+      "appendices/d-qdesn-technical.tex::label::qdesn2026:tab:supp-mq-desn-specifications",
+      "appendices/d-qdesn-technical.tex::label::qdesn2026:tab:supp-pricefm-desn-specifications",
       "appendices/d-qdesn-technical.tex::label::qdesn2026:tab:supp-pricefm-fold-design",
       "appendices/d-qdesn-technical.tex::label::qdesn2026:tab:supp-sensitivity-summary",
+      "appendices/d-qdesn-technical.tex::label::qdesn2026:tab:supp-single-desn-specifications",
       "appendices/e-mti-technical.tex::heading::section::calibration-and-sample-range-reference::occurrence::1",
       "appendices/e-mti-technical.tex::heading::section::fixed-target-computation-and-content-checking::occurrence::1",
       "appendices/e-mti-technical.tex::heading::section::population-and-empirical-results::occurrence::1",
@@ -585,7 +591,8 @@
       "target_label": "app:qdesn-technical",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-technical"
+      "final_location": "app:qdesn-technical",
+      "current_line": 132
     },
     {
       "id": "APPX-BRIDGE-013",
@@ -597,7 +604,8 @@
       "target_label": "app:qdesn-technical",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-technical"
+      "final_location": "app:qdesn-technical",
+      "current_line": 132
     },
     {
       "id": "APPX-BRIDGE-014",
@@ -609,7 +617,8 @@
       "target_label": "app:qdesn-posterior",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-posterior"
+      "final_location": "app:qdesn-posterior",
+      "current_line": 131
     },
     {
       "id": "APPX-BRIDGE-015",
@@ -621,7 +630,8 @@
       "target_label": "app:qdesn-posterior",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-posterior"
+      "final_location": "app:qdesn-posterior",
+      "current_line": 131
     },
     {
       "id": "APPX-BRIDGE-016",
@@ -633,7 +643,8 @@
       "target_label": "app:qdesn-posterior",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-posterior"
+      "final_location": "app:qdesn-posterior",
+      "current_line": 131
     },
     {
       "id": "APPX-BRIDGE-017",
@@ -645,7 +656,8 @@
       "target_label": "app:qdesn-posterior",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-posterior"
+      "final_location": "app:qdesn-posterior",
+      "current_line": 131
     },
     {
       "id": "APPX-BRIDGE-018",
@@ -657,7 +669,8 @@
       "target_label": "app:qdesn-posterior",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-posterior"
+      "final_location": "app:qdesn-posterior",
+      "current_line": 131
     },
     {
       "id": "APPX-BRIDGE-019",
@@ -669,7 +682,8 @@
       "target_label": "app:qdesn-computation",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-computation"
+      "final_location": "app:qdesn-computation",
+      "current_line": 355
     },
     {
       "id": "APPX-BRIDGE-020",
@@ -681,7 +695,8 @@
       "target_label": "app:qdesn-simulation-support",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-simulation-support"
+      "final_location": "app:qdesn-simulation-support",
+      "current_line": 132
     },
     {
       "id": "APPX-BRIDGE-021",
@@ -693,7 +708,8 @@
       "target_label": "app:qdesn-computation",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-computation"
+      "final_location": "app:qdesn-computation",
+      "current_line": 355
     },
     {
       "id": "APPX-BRIDGE-022",
@@ -705,7 +721,8 @@
       "target_label": "app:qdesn-computation",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-computation"
+      "final_location": "app:qdesn-computation",
+      "current_line": 355
     },
     {
       "id": "APPX-BRIDGE-023",
@@ -717,7 +734,8 @@
       "target_label": "app:qdesn-computation",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-computation"
+      "final_location": "app:qdesn-computation",
+      "current_line": 355
     },
     {
       "id": "APPX-BRIDGE-024",
@@ -729,7 +747,8 @@
       "target_label": "app:qdesn-simulation-support",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-simulation-support"
+      "final_location": "app:qdesn-simulation-support",
+      "current_line": 132
     },
     {
       "id": "APPX-BRIDGE-025",
@@ -741,7 +760,8 @@
       "target_label": "app:qdesn-simulation-support",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-simulation-support"
+      "final_location": "app:qdesn-simulation-support",
+      "current_line": 132
     },
     {
       "id": "APPX-BRIDGE-026",
@@ -753,7 +773,8 @@
       "target_label": "app:qdesn-simulation-support",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-simulation-support"
+      "final_location": "app:qdesn-simulation-support",
+      "current_line": 132
     },
     {
       "id": "APPX-BRIDGE-027",
@@ -765,7 +786,8 @@
       "target_label": "app:qdesn-computation",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-computation"
+      "final_location": "app:qdesn-computation",
+      "current_line": 355
     },
     {
       "id": "APPX-BRIDGE-028",
@@ -777,7 +799,8 @@
       "target_label": "app:qdesn-simulation-support",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-simulation-support"
+      "final_location": "app:qdesn-simulation-support",
+      "current_line": 132
     },
     {
       "id": "APPX-BRIDGE-029",
@@ -789,7 +812,8 @@
       "target_label": "app:qdesn-glofas-support",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-glofas-support"
+      "final_location": "app:qdesn-glofas-support",
+      "current_line": 856
     },
     {
       "id": "APPX-BRIDGE-030",
@@ -801,7 +825,8 @@
       "target_label": "app:qdesn-glofas-support",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-glofas-support"
+      "final_location": "app:qdesn-glofas-support",
+      "current_line": 856
     },
     {
       "id": "APPX-BRIDGE-031",
@@ -813,7 +838,8 @@
       "target_label": "app:qdesn-glofas-support",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-glofas-support"
+      "final_location": "app:qdesn-glofas-support",
+      "current_line": 856
     },
     {
       "id": "APPX-BRIDGE-032",
@@ -825,7 +851,8 @@
       "target_label": "app:qdesn-glofas-support",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-glofas-support"
+      "final_location": "app:qdesn-glofas-support",
+      "current_line": 856
     },
     {
       "id": "APPX-BRIDGE-033",
@@ -837,7 +864,8 @@
       "target_label": "app:qdesn-glofas-support",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-glofas-support"
+      "final_location": "app:qdesn-glofas-support",
+      "current_line": 856
     },
     {
       "id": "APPX-BRIDGE-034",
@@ -849,7 +877,8 @@
       "target_label": "app:qdesn-pricefm-support",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-pricefm-support"
+      "final_location": "app:qdesn-pricefm-support",
+      "current_line": 1018
     },
     {
       "id": "APPX-BRIDGE-035",
@@ -861,7 +890,8 @@
       "target_label": "app:qdesn-pricefm-support",
       "status": "IMPLEMENTED",
       "implementation_commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-      "final_location": "app:qdesn-pricefm-support"
+      "final_location": "app:qdesn-pricefm-support",
+      "current_line": 1018
     },
     {
       "id": "APPX-BRIDGE-036",
@@ -1018,6 +1048,32 @@
       "status": "IMPLEMENTED",
       "implementation_commit": "c2e4855",
       "final_location": "app:mti-extensions"
+    },
+    {
+      "id": "APPX-BRIDGE-049",
+      "source_path": "chapters/04-research-c.tex",
+      "baseline_line": null,
+      "baseline_label": null,
+      "current_line": 821,
+      "question_context": "Reader-facing connection to the supplementary comparison design and displays.",
+      "action": "RETAIN",
+      "target_label": "qdesn2026:app:rnnc-comparison",
+      "status": "IMPLEMENTED",
+      "implementation_commit": "Local revision based on b8c6c80800a1b8bebb47cea4f06fa32dd4ec5cbb",
+      "final_location": "qdesn2026:app:rnnc-comparison"
+    },
+    {
+      "id": "APPX-BRIDGE-050",
+      "source_path": "chapters/04-research-c.tex",
+      "baseline_line": null,
+      "baseline_label": null,
+      "current_line": 813,
+      "question_context": "Reader-facing reference to preliminary matched-grid sensitivity, separating reported quantile compression from posterior uncertainty.",
+      "action": "RETAIN",
+      "target_label": "qdesn2026:app:grid-sensitivity",
+      "status": "IMPLEMENTED",
+      "implementation_commit": "Local revision based on b8c6c80800a1b8bebb47cea4f06fa32dd4ec5cbb",
+      "final_location": "qdesn2026:app:grid-sensitivity"
     }
   ],
   "protected_conclusions": [
@@ -4237,7 +4293,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, author-comment revision, clean build, structural validation, and rendered-page review"
       }
     },
@@ -4290,7 +4346,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -4343,7 +4399,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -4397,7 +4453,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -4450,7 +4506,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -4503,7 +4559,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -4550,14 +4606,16 @@
       },
       "coverage_keys": [
         "appendices/d-qdesn-technical.tex::heading::subsubsection::coefficient-block::occurrence::1",
-        "appendices/d-qdesn-technical.tex::heading::section::simulation-design-and-sensitivity-evidence::occurrence::1"
+        "appendices/d-qdesn-technical.tex::heading::section::simulation-design-and-sensitivity-evidence::occurrence::1",
+        "appendices/d-qdesn-technical.tex::label::qdesn2026:tab:supp-single-desn-specifications",
+        "appendices/d-qdesn-technical.tex::label::qdesn2026:tab:supp-mq-desn-specifications"
       ],
       "risk": "HIGH",
       "reviewer": "Antonio de Leon and dissertation advisors",
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -4610,7 +4668,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -4665,7 +4723,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -4718,7 +4776,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -4771,7 +4829,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -4824,7 +4882,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -4877,7 +4935,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -4930,7 +4988,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -4983,7 +5041,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -5036,7 +5094,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -5089,7 +5147,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -5142,7 +5200,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -5195,7 +5253,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -5248,7 +5306,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -5301,7 +5359,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -5354,7 +5412,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -5407,7 +5465,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -5460,7 +5518,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -5513,7 +5571,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -5566,7 +5624,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -5619,7 +5677,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -5672,7 +5730,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -5725,7 +5783,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -5778,7 +5836,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -5831,7 +5889,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -5884,7 +5942,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -5937,7 +5995,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -5990,7 +6048,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -6043,7 +6101,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -6096,7 +6154,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -6150,7 +6208,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -6197,14 +6255,15 @@
       },
       "coverage_keys": [
         "appendices/d-qdesn-technical.tex::heading::subsection::distributional-conventions::occurrence::1",
-        "appendices/d-qdesn-technical.tex::heading::section::glofas-reference-discrepancy-correction::occurrence::1"
+        "appendices/d-qdesn-technical.tex::heading::section::glofas-reference-discrepancy-correction::occurrence::1",
+        "appendices/d-qdesn-technical.tex::label::qdesn2026:tab:supp-glofas-desn-specifications"
       ],
       "risk": "HIGH",
       "reviewer": "Antonio de Leon and dissertation advisors",
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -6257,7 +6316,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -6310,7 +6369,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -6363,7 +6422,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -6416,7 +6475,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -6469,7 +6528,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -6522,7 +6581,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -6575,7 +6634,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -6628,7 +6687,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -6681,7 +6740,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -6734,7 +6793,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -6787,7 +6846,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -6840,7 +6899,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -6893,7 +6952,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -6946,7 +7005,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -6999,7 +7058,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -7052,7 +7111,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -7105,7 +7164,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -7158,7 +7217,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -7211,7 +7270,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -7264,7 +7323,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -7317,7 +7376,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -7370,7 +7429,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -7423,7 +7482,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -7476,7 +7535,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -7529,7 +7588,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -7582,7 +7641,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -7635,7 +7694,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -7688,7 +7747,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -7743,7 +7802,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -7798,7 +7857,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -7853,7 +7912,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -7908,7 +7967,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -7963,7 +8022,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -8018,7 +8077,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -8073,7 +8132,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -8128,7 +8187,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -8183,7 +8242,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -8238,7 +8297,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -8293,7 +8352,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -8348,7 +8407,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -8403,7 +8462,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -8458,7 +8517,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -8513,7 +8572,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -8568,7 +8627,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -8623,7 +8682,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -8678,7 +8737,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -8733,7 +8792,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -8788,7 +8847,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -8843,7 +8902,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -8898,7 +8957,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -8953,7 +9012,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -9008,7 +9067,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -9063,7 +9122,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -9118,7 +9177,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -9173,7 +9232,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -9228,7 +9287,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -9283,7 +9342,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -9338,7 +9397,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -9393,7 +9452,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -9448,7 +9507,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -9503,7 +9562,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -9558,7 +9617,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -9613,7 +9672,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -9668,7 +9727,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -9723,7 +9782,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -9778,7 +9837,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -9833,7 +9892,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -9888,7 +9947,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -9943,7 +10002,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -9998,7 +10057,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -10053,7 +10112,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -10108,7 +10167,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -10163,7 +10222,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -10218,7 +10277,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -10273,7 +10332,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -10328,7 +10387,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -10383,7 +10442,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -10438,7 +10497,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -10493,7 +10552,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -10548,7 +10607,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -10603,7 +10662,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -10658,7 +10717,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -10713,7 +10772,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -10768,7 +10827,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -10823,7 +10882,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -10878,7 +10937,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -10933,7 +10992,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -10988,7 +11047,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -11043,7 +11102,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -11098,7 +11157,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -11153,7 +11212,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -11208,7 +11267,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -11263,7 +11322,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -11318,7 +11377,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -11373,7 +11432,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -11428,7 +11487,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -11483,7 +11542,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -11538,7 +11597,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -11593,7 +11652,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -11648,7 +11707,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -11703,7 +11762,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -11758,7 +11817,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -11813,7 +11872,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -11868,7 +11927,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -11923,7 +11982,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -11978,7 +12037,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -12033,7 +12092,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -12088,7 +12147,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -12143,7 +12202,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -12198,7 +12257,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -12253,7 +12312,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -12308,7 +12367,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -12363,7 +12422,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -12418,7 +12477,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -12473,7 +12532,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -12528,7 +12587,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -12583,7 +12642,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -12638,7 +12697,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -12693,7 +12752,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -12748,7 +12807,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -12803,7 +12862,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -12858,7 +12917,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -12913,7 +12972,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -12968,7 +13027,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -13023,7 +13082,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -13078,7 +13137,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -13133,7 +13192,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -13188,7 +13247,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -13243,7 +13302,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -13298,7 +13357,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -13353,7 +13412,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -13408,7 +13467,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -13463,7 +13522,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -13518,7 +13577,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -13573,7 +13632,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -13628,7 +13687,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -13683,7 +13742,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -13738,7 +13797,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -13793,7 +13852,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -13848,7 +13907,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -13903,7 +13962,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -13958,7 +14017,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -16615,7 +16674,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -16672,7 +16731,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -16729,7 +16788,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -16786,7 +16845,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -16843,7 +16902,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -16900,7 +16959,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -16957,7 +17016,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -17014,7 +17073,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -17071,7 +17130,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -17128,7 +17187,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -17187,7 +17246,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -17244,7 +17303,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -17301,7 +17360,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -17358,7 +17417,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -17415,7 +17474,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -17472,7 +17531,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -17529,7 +17588,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -17586,7 +17645,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -17643,7 +17702,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -17700,7 +17759,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -17760,7 +17819,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -17817,7 +17876,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -17874,7 +17933,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -17931,7 +17990,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -17988,7 +18047,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -18045,7 +18104,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -18064,11 +18123,13 @@
       },
       "migration_ids": [],
       "display_ids": [
-        "qdesn2026:tab:supp-pricefm-fold-design"
+        "qdesn2026:tab:supp-pricefm-fold-design",
+        "qdesn2026:tab:supp-pricefm-desn-specifications"
       ],
       "claim_ids": [],
       "labels": [
-        "qdesn2026:tab:supp-pricefm-fold-design"
+        "qdesn2026:tab:supp-pricefm-fold-design",
+        "qdesn2026:tab:supp-pricefm-desn-specifications"
       ],
       "citations": [],
       "active_dependencies": [
@@ -18078,7 +18139,7 @@
       "question": "Does this display provide evidence that changes or qualifies a dissertation claim?",
       "disposition": "RETAIN",
       "current_inclusion": "ACTIVE",
-      "rationale": "The claim is visible in the body or a retained display; the full display remains recoverable from the baseline.",
+      "rationale": "The fold boundaries and regional Q--DESN reservoir settings document the electricity-price comparison design.",
       "target": {
         "path": "appendices/d-qdesn-technical.tex",
         "heading": "Selective empirical support",
@@ -18095,14 +18156,15 @@
         "no_loss_location": "app:qdesn-pricefm-support"
       },
       "coverage_keys": [
-        "appendices/d-qdesn-technical.tex::label::qdesn2026:tab:supp-pricefm-fold-design"
+        "appendices/d-qdesn-technical.tex::label::qdesn2026:tab:supp-pricefm-fold-design",
+        "appendices/d-qdesn-technical.tex::label::qdesn2026:tab:supp-pricefm-desn-specifications"
       ],
       "risk": "MODERATE",
       "reviewer": "Antonio de Leon and dissertation advisors",
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -18159,7 +18221,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -18218,7 +18280,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -18275,7 +18337,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -18332,7 +18394,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -18389,7 +18451,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -18446,7 +18508,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -18503,7 +18565,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -18560,7 +18622,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -18617,7 +18679,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -18674,7 +18736,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -18731,7 +18793,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -18788,7 +18850,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -18845,7 +18907,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -18904,7 +18966,7 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
       }
     },
@@ -19957,8 +20019,145 @@
       "status": "IMPLEMENTED",
       "implementation": {
         "commit": "1af9387b8d5a2484b11fd3857e63c02abde807ac",
-        "final_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
         "validation": "Bruno Chapter 4 source audit, clean build, structural validation, and rendered-page review"
+      }
+    },
+    {
+      "id": "APPX-ESS-372",
+      "appendix": "D",
+      "chapter": "4",
+      "unit_type": "SECTION",
+      "source_path": "appendices/d-qdesn-technical.tex",
+      "anchor": "Illustrative comparison with RNNC",
+      "baseline": {
+        "new_in_postdefense_revision": true,
+        "preedit_commit": "b8c6c80800a1b8bebb47cea4f06fa32dd4ec5cbb"
+      },
+      "migration_ids": [],
+      "display_ids": [
+        "qdesn2026:tab:supp-rnnc-scores",
+        "qdesn2026:fig:supp-rnnc-quantile-rmse"
+      ],
+      "claim_ids": [
+        "CLM-QDESN-017",
+        "CLM-QDESN-018",
+        "ART-QDESN-RNNC-001",
+        "ART-QDESN-RNNC-002"
+      ],
+      "labels": [
+        "qdesn2026:app:rnnc-comparison",
+        "qdesn2026:tab:supp-rnnc-scores",
+        "qdesn2026:fig:supp-rnnc-quantile-rmse"
+      ],
+      "citations": [
+        "qdesn-KleinSmithNott2023RNNC",
+        "qdesn-KleinSmithNott2021RNNCPreprint"
+      ],
+      "active_dependencies": [
+        "appendices/d-qdesn-technical.tex",
+        "tables/ch04-qdesn/rnnc_supplementary_score_display.tex",
+        "tables/ch04-qdesn/rnnc_supplementary_rmse_figure_display.tex",
+        "figures/ch04-qdesn/joint_qdesn_simulation/rnnc_supplementary_quantile_rmse.pdf"
+      ],
+      "body_references": [
+        "qdesn2026:app:rnnc-comparison"
+      ],
+      "question": "What additional empirical evidence addresses the committee's requested comparison of the different inferential targets?",
+      "disposition": "RETAIN",
+      "current_inclusion": "ACTIVE",
+      "rationale": "One additional mechanistic example, a single forecast score table and a paired quantile recovery figure provide complementary evidence for the direct quantile and distributional approaches while leaving the principal simulation unchanged.",
+      "target": {
+        "path": "appendices/d-qdesn-technical.tex",
+        "heading": "Illustrative comparison with RNNC",
+        "label": "qdesn2026:app:rnnc-comparison"
+      },
+      "required_body_bridge": "qdesn2026:app:rnnc-comparison",
+      "replacement_or_no_loss": "The full calibration records, score summaries and extended atlas remain in the research source records; this section retains the design and material findings.",
+      "protected_conclusion_ids": [],
+      "recovery": {
+        "source_snapshot": "Post-defense supplementary source snapshots identified in source-manifest.json and local provenance records",
+        "source_path": "source-manifest.json",
+        "git_commit": "b8c6c80800a1b8bebb47cea4f06fa32dd4ec5cbb",
+        "no_loss_location": "qdesn2026:app:rnnc-comparison"
+      },
+      "coverage_keys": [
+        "appendices/d-qdesn-technical.tex::heading::subsection::illustrative-comparison-with-rnnc::occurrence::1"
+      ],
+      "risk": "MODERATE",
+      "reviewer": "Antonio de Leon and dissertation advisors",
+      "status": "IMPLEMENTED",
+      "implementation": {
+        "commit": "Local revision based on b8c6c80800a1b8bebb47cea4f06fa32dd4ec5cbb",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
+        "validation": "Frozen source receipts verified; standalone displays checked. Integrated proof and verification in docs/VALIDATION.md."
+      }
+    },
+    {
+      "id": "APPX-ESS-373",
+      "appendix": "D",
+      "chapter": "4",
+      "unit_type": "SECTION",
+      "source_path": "appendices/d-qdesn-technical.tex",
+      "anchor": "Sensitivity to the number of quantile levels",
+      "baseline": {
+        "new_in_postdefense_revision": true,
+        "preedit_commit": "b8c6c80800a1b8bebb47cea4f06fa32dd4ec5cbb"
+      },
+      "migration_ids": [],
+      "display_ids": [
+        "qdesn2026:tab:supp-grid-sensitivity"
+      ],
+      "claim_ids": [
+        "CLM-QDESN-019",
+        "CLM-QDESN-020",
+        "ART-QDESN-GRID-001",
+        "ART-QDESN-GRID-002",
+        "ART-QDESN-GRID-003",
+        "ART-QDESN-GRID-004"
+      ],
+      "labels": [
+        "qdesn2026:app:grid-sensitivity",
+        "qdesn2026:tab:supp-grid-sensitivity"
+      ],
+      "citations": [
+        "qdesn-ZouYuan2008CompositeQR"
+      ],
+      "active_dependencies": [
+        "appendices/d-qdesn-technical.tex",
+        "tables/ch04-qdesn/mqdesn_grid_sensitivity_display.tex"
+      ],
+      "body_references": [
+        "qdesn2026:app:grid-sensitivity"
+      ],
+      "question": "How does refining the jointly fitted quantile grid affect quantile recovery, separation between reported response quantiles, forecast scores and conditional variational uncertainty summaries at the same seven evaluation levels?",
+      "disposition": "RETAIN",
+      "current_inclusion": "ACTIVE",
+      "rationale": "A single matched common-grid table and explanation distinguish estimated quantile separation from posterior interval widths, and provide the requested sensitivity evidence without importing the extended atlas; the model paragraph explains the common-slope CQR restriction and predictor-dependent separation.",
+      "target": {
+        "path": "appendices/d-qdesn-technical.tex",
+        "heading": "Sensitivity to the number of quantile levels",
+        "label": "qdesn2026:app:grid-sensitivity"
+      },
+      "required_body_bridge": "qdesn2026:app:grid-sensitivity",
+      "replacement_or_no_loss": "Full archived grid scores, common-level mean quantiles and forecast paths, coefficient and interval summaries, and covariance diagnostics remain in the research source records. The K_fit=73 extension requires verified completion.",
+      "protected_conclusion_ids": [],
+      "recovery": {
+        "source_snapshot": "Post-defense nested-grid AL/VB snapshots identified in source-manifest.json and local provenance records",
+        "source_path": "source-manifest.json",
+        "git_commit": "b8c6c80800a1b8bebb47cea4f06fa32dd4ec5cbb",
+        "no_loss_location": "qdesn2026:app:grid-sensitivity"
+      },
+      "coverage_keys": [
+        "appendices/d-qdesn-technical.tex::heading::subsection::sensitivity-to-the-number-of-quantile-levels::occurrence::1"
+      ],
+      "risk": "MODERATE",
+      "reviewer": "Antonio de Leon and dissertation advisors",
+      "status": "IMPLEMENTED",
+      "implementation": {
+        "commit": "Local revision based on b8c6c80800a1b8bebb47cea4f06fa32dd4ec5cbb",
+        "final_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
+        "validation": "Frozen K_fit=7,19,37 evidence at K_eval=7 verified, including mean quantile separations and matched forecast paths; integrated proof and checks recorded in docs/VALIDATION.md. K_fit=73 pending."
       }
     }
   ]

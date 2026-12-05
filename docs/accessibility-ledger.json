@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "recorded_at": "2026-12-03",
+  "recorded_at": "2026-12-05",
   "scope": "Every active figure or included graphic in the compiler-recorded thesis graph.",
   "conformance_boundary": "This ledger provides source descriptions only. The muscat TeX Live 2018 PDF is untagged; WCAG 2.1 AA and PDF/UA conformance require a modern tagged build and external checker plus manual review.",
   "production_pdf_status": "UNTAGGED_BASELINE_NOT_ACCESSIBILITY_CONFORMANT",
@@ -87,6 +87,14 @@
     },
     {
       "source_path": "chapters/04-research-c.tex",
+      "graphic": "label:qdesn2026:fig:desn-specification-selection",
+      "figure_label": "qdesn2026:fig:desn-specification-selection",
+      "alt_text": "Gaussian ridge regression identifies promising ranges of reservoir settings. Gaussian regression with a regularized horseshoe prior narrows the set of specifications. Separate AL quantile regressions at the median and the lowest and highest probabilities in the full grid are fitted by variational Bayes. The mean forecast check loss across these three levels selects a reservoir shared by the separate and joint fits on the full grid. In the multiquantile simulation, dashed arrows link each MCMC fit to its corresponding variational fit for initialization.",
+      "description_source": "figalt",
+      "status": "REVIEWED"
+    },
+    {
+      "source_path": "chapters/04-research-c.tex",
       "graphic": "\\GlofasApplicationCurrentForecastWindowFigure",
       "figure_label": "qdesn2026:fig:glofas-application-forecast-period",
       "alt_text": "Two stacked panels use the same date range and vertical scale. The first shows historical USGS observations, retrospective GloFAS, 51 issued ensemble paths and held-out USGS observations. The second shows seven Q--DESN (AL) quantile curves over the same 30 historical and 28 forecast dates. A vertical line marks the forecast origin in both panels.",
@@ -147,6 +155,14 @@
       "figure_label": "qdesn2026:fig:joint-qdesn-pure-desn-v2-forecast-acrps",
       "alt_text": "Eight panels compare oracle finite-grid average CRPS under asymmetric-Laplace tails, Gaussian-mixture, Laplace, nonlinear-reservoir, Gaussian, persistent-heavy-tail, regime-shift, and Student-t location--scale mechanisms. Each panel has four rows: MQ--DESN and independently fitted Q--DESN under AL and exAL. Points are posterior means and horizontal segments are equal-tailed 95 percent intervals for the score, with smaller values preferred. Filled symbols denote MQ--DESN and open symbols Q--DESN; blue circles denote AL and brown triangles exAL. Right-side annotations give raw adjacent-level crossing percentages before the specified monotone scoring transformation.",
       "description_source": "caption",
+      "status": "REVIEWED"
+    },
+    {
+      "source_path": "tables/ch04-qdesn/rnnc_supplementary_rmse_figure_display.tex",
+      "graphic": "figures/ch04-qdesn/joint_qdesn_simulation/rnnc_supplementary_quantile_rmse.pdf",
+      "figure_label": "qdesn2026:fig:supp-rnnc-quantile-rmse",
+      "alt_text": "Two panels plot quantile RMSE against seven probabilities from 0.05 to 0.95 for MQ--DESN under AL and RNNC, using a common vertical scale from zero to 0.32. The panels concern fitted conditional and horizon-specific forecast quantiles, respectively. Points and lines show posterior mean RMSE and shaded regions show equal-tail 95 percent posterior intervals of RMSE. MQ--DESN has lower posterior mean RMSE at every probability in both panels.",
+      "description_source": "caption and checked numerical summaries",
       "status": "REVIEWED"
     }
   ]

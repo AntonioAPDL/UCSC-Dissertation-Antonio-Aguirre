@@ -1,5 +1,82 @@
 # Assistance log
 
+2026-12-05: AI assistance revised the CQR explanation and fitted-versus-
+evaluated grid notation following the author's review. It verified
+the additional estimated quantile separation summaries against saved
+results, prepared the compact table, and refined the distinction
+between quantile spacing and posterior interval width. The changes
+were locally compiled and visually inspected. No new modeling or
+scientific results were generated beyond summaries of existing fits.
+The general score-grid clarification was removed at the author's request,
+retaining the notation locally in the sensitivity experiment. The
+final discussion connects CQR estimating-function dependence to
+the proposed averaged generalized Bayes loss and calibration study.
+
+2026-12-05: AI assistance reviewed the committee-supplied Zou and
+Yuan (2008) article, checked the author's completed nested-grid
+experiment, reproduced its numerical table from frozen summaries, and
+edited the common-slope comparison and uncertainty discussion. The
+existing bibliography entry was retained. Local source checks, review
+markup, rendering and a Greek-symbol typography repair were completed.
+No research fitting, prediction or source result was changed.
+
+2026-12-05: AI assistance reconciled the author's completed RNNC
+supplementary comparison with the saved calibration and posterior
+summaries, prepared the agreed two-panel RMSE figure and five-model
+score table, integrated the interpretation and citations, and checked
+the document and evidence records. The source numerical results and
+research implementations were not modified.
+
+2026-12-05: AI assistance reviewed Klein, Smith and Nott (2023), inserted
+the author's agreed RNNC literature discussion and verified its citation
+metadata. The numerical comparisons were not modified.
+
+2026-12-04: AI assistance edited the Chapter 4 model-selection explanation
+from the author's account of completed empirical comparisons. It adapted the
+existing diagram to show the median and two AL tail checks, clarified the
+separate initialization sequence in Appendix D, and performed local document
+checks. A follow-up explained the exact Gaussian ridge posterior and its
+difference from the variational Gaussian horseshoe fit using the archived
+derivation and code. The author supplied the qualitative findings and
+clarified the fixed choices and the three-level rule for choosing a
+reservoir. AI assistance revised the prose and diagram to reflect those
+decisions and checked them against the chapter and study records. This
+revision uses the existing fits, forecasts, and numerical results.
+At the author's request, AI assistance removed the individual
+dimension-reduction example from the prose and verified its forecast
+provenance using the saved run records. The four bold labels in Section
+4.4.3 were removed to match the surrounding paragraphs. The subsequent
+clarity pass defined the probability levels where they enter the selection
+procedure and clarified how validation scores are averaged and which
+quantile fits use the selected reservoir. The author clarified that we
+varied the prior hyperparameters and the reservoir seeds in separate
+sensitivity analyses. Figure 4.1 was revised to show the quantile fits
+on the common DESN and the starting values for both MCMC fits. The final
+check clarified that selection criteria and evaluation periods varied
+by study.
+
+2026-12-04: AI assistance checked the saved reservoir configurations used
+for the Chapter 4 results, then prepared an Appendix D table of the
+retained settings and linked it from Section 4.4.3. The table summarizes
+published electricity-price window lengths and documents the different
+selection criteria used in the studies. At the author's request, the
+combined table was replaced with three study tables for the two
+simulations and streamflow, with exact settings for all 18 single-quantile
+forecast check-loss comparisons. Following the author's committee discussion,
+the single-quantile table was simplified to the nine AL specifications,
+with its caption and Chapter 4 reference updated accordingly. The author subsequently
+requested neutral wording in the caption, note and Chapter 4 reference.
+
+2026-12-04: AI assistance checked the author's electricity-price
+specification CSV against the archived 114-record registry, translated
+the region codes into bidding-zone names, combined equal historical
+lag columns, and formatted the 38-row Appendix D table.
+
+2026-12-04: AI assistance reviewed the completed DESN prior and weight
+sensitivity records and incorporated the author's agreed concise wording
+in Section 4.4.3. The reference grid is distinguished from study-specific
+choices. No sensitivity experiment was rerun.
+
 2026-12-04: AI assistance applied the author's Chapter 2 and Appendix B prose
 cuts, clarified the notation and time range of the variational state
 projection, revised four table notes, and replaced the panel headings in

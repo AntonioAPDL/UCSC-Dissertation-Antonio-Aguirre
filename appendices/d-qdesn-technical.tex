@@ -74,10 +74,10 @@ L_{\mathrm{aug}}
 \vect y_{\mathrm{st}};
 \vect\beta_{0,\mathrm{st}}+
 (\mat I_K\otimes\mat Z)\vect\beta_{\mathrm{st}}+\vect d,
-\mat\Omega\right),
+\boldsymbol{\Omega}\right),
 \label{qdesn2026:eq:supp_joint_stacked_likelihood}
 \end{equation}
-where \(\mat\Omega\) is diagonal with entries
+where \(\boldsymbol{\Omega}\) is diagonal with entries
 \(\sigma_kB_kv_{k,t}\). This evaluates the product of the
 quantile-specific augmentation factors and supplies the loss factor for the
 multiquantile generalized Bayes update.
@@ -106,7 +106,7 @@ coefficient block is weighted Gaussian regression. In MQ--DESN, the stacked
 slope precision is
 \begin{equation}
 \mat K_\beta
-=(\mat I_K\otimes\mat Z)^\top\mat\Omega^{-1}
+=(\mat I_K\otimes\mat Z)^\top\boldsymbol{\Omega}^{-1}
 (\mat I_K\otimes\mat Z)
 +\mat H^\top\mat D_\Delta^{-1}\mat H.
 \label{qdesn2026:eq:supp_joint_beta_conditional}
@@ -180,7 +180,7 @@ For adjacent differences, the second moments retain cross-level covariance:
 \[
 \E\{(\mat H\vect\beta)\circ(\mat H\vect\beta)\}
 =(\mat H\vect m)\circ(\mat H\vect m)
-+\diag(\mat H\mat\Sigma\mat H^\top).
++\diag(\mat H\boldsymbol{\Sigma}\mat H^\top).
 \]
 
 \begin{algorithmblock}{Nonstandard Q--DESN computation}
@@ -191,18 +191,158 @@ factor above; then recompute complete convergence diagnostics. For MQ--DESN,
 intercepts use Gaussian conditionals restricted to their ordered support.
 \end{algorithmblock}
 
-The exact Gaussian mean-regression baseline is used only to obtain stable
-starting values. If \(\vect m_N\) is its posterior coefficient mean and
-\(r_t^N=y_t-\vect x_t^\top\vect m_N\), the level-\(p\) readout starts at
+\begin{advisorrevision}
+\paragraph{Gaussian regressions for selection.}
+For a fixed DESN design \(\mat X\) and response vector \(\vect y\),
+the Gaussian likelihood and scaled ridge prior are
+\[
+\vect y\mid\vect\beta,\omega^2,\mat X
+\sim\Normal(\mat X\vect\beta,\omega^2\Id{T}),\qquad
+\vect\beta\mid\omega^2\sim\Normal(\vect m_0,\omega^2\mat P_0^{-1}),
+\qquad \omega^2\sim\IG(a_0,b_0).
+\]
+Here \(\omega^2\) is the Gaussian residual variance. The slope entries of
+\(\vect m_0\) are zero. In \(\mat P_0/\omega^2\), the slopes have a
+common prior precision and the intercept has a separate prior precision.
+Define
+\[
+\begin{aligned}
+\mat P_T &= \mat X^\top\mat X + \mat P_0,\quad
+ \vect m_T = \mat P_T^{-1}(\mat X^\top\vect y + \mat P_0\vect m_0),\\
+a_T &= a_0+T/2,\quad
+b_T = b_0+\tfrac12\{\|\vect y-\mat X\vect m_T\|^2
+ +(\vect m_T-\vect m_0)^\top\mat P_0(\vect m_T-\vect m_0)\}.
+\end{aligned}
+\]
+Completing the square gives
+\(\omega^2\mid\vect y,\mat X\sim\IG(a_T,b_T)\) and
+\(\vect\beta\mid\omega^2,\vect y,\mat X\sim
+\Normal(\vect m_T,\omega^2\mat P_T^{-1})\).
+Independent draws follow by sampling these two distributions in sequence.
+The marginal posterior for \(\vect\beta\) is multivariate Student-\(t\) with
+\(2a_T\) degrees of freedom.
+
+The Gaussian regression with a regularized horseshoe prior uses the same
+likelihood. Its coefficient prior is Gaussian conditional on the shrinkage
+scales. The variational fit iterates updates of the coefficient and variance
+factors and the factors for the random shrinkage scales.
+
+\begin{samepage}
+When a Gaussian fit supplies starting values on a fixed design,
+write \(\vect m_N\) for its posterior coefficient mean and
+\(r_t^N=y_t-\vect x_t^\top\vect m_N\) for its residual. The level-\(p\)
+readout starts at
 \[
 \beta_0^{\mathrm{init}}(p)=m_{N,0}+\operatorname{quantile}_p(\vect r^N),
 \qquad
 \beta_j^{\mathrm{init}}(p)=m_{N,j},\quad j\ge1.
 \]
+\end{samepage}
+In the multiquantile simulation, the ridge fit initialized the Gaussian
+horseshoe fit, which supplied starting values for median AL. AL fits
+proceeded outward from the median and initialized exAL at the same levels.
+Each independent grid initialized its MQ--DESN fit under the same likelihood.
+\end{advisorrevision}
 
 \section{Simulation design and sensitivity evidence}
 \label{app:qdesn-simulation-support}
 
+\begin{advisorrevision}
+The two simulations use \(\tanh\) reservoir activations and identity
+readout maps \(k_d\). In
+Tables~\ref{qdesn2026:tab:supp-single-desn-specifications}
+and~\ref{qdesn2026:tab:supp-mq-desn-specifications}, \(m\) is the maximum
+response lag in observations. A single leak rate or target spectral
+radius applies to every layer in its row. When these values differ by
+layer, the table lists them in layer order.
+\end{advisorrevision}
+
+\begin{table}[!htbp]
+\begin{advisorrevision}
+\ifAdvisorRevisionColor
+\captionsetup{font={color=advisorrevisionblue},labelfont={bf,color=advisorrevisionblue}}
+\fi
+\centering
+\TableStyle
+\caption{Selected reservoir settings for single-quantile forecast check loss.}
+\label{qdesn2026:tab:supp-single-desn-specifications}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrr@{}}
+\toprule
+Level \(p\) &
+\shortstack[r]{Layer sizes\\\((n_1,\ldots,n_D)\)} &
+\shortstack[r]{Response lag\\\(m\)} &
+\shortstack[r]{Leak rate\\\(\alpha_d\)} &
+\shortstack[r]{Target radius\\\(\rho_d\)} \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Gaussian errors}} \\
+\(0.05\) & \(40\) & \(12\) & \(0.08\) & \(0.35\) \\
+\(0.25\) & \(6\) & \(1\) & \(0.0008\) & \(0.35\) \\
+\(0.50\) & \(4\) & \(3\) & \(0.0008\) & \(0.35\) \\
+\addlinespace
+\multicolumn{5}{@{}l}{\emph{Laplace errors}} \\
+\(0.05\) & \(6\) & \(1\) & \(0.0035\) & \(0.45\) \\
+\(0.25\) & \(6\) & \(1\) & \(0.0025\) & \(0.45\) \\
+\(0.50\) & \(8\) & \(1\) & \(0.0008\) & \(0.35\) \\
+\addlinespace
+\multicolumn{5}{@{}l}{\emph{Gaussian-mixture errors}} \\
+\(0.05\) & \(8\) & \(1\) & \(0.0005\) & \(0.35\) \\
+\(0.25\) & \(6\) & \(1\) & \(0.001\) & \(0.45\) \\
+\(0.50\) & \(4\) & \(15\) & \(0.001\) & \(0.45\) \\
+\bottomrule
+\end{tabular*}
+
+\medskip
+\begin{minipage}{\linewidth}
+\raggedright
+The settings shown are used for forecast check loss over both 300 and
+500 targets. Forecast MAE and fitting-sample RMSE can use settings selected
+for their respective criteria.
+\end{minipage}
+\end{advisorrevision}
+\end{table}
+
+\begin{table}[!htbp]
+\begin{advisorrevision}
+\ifAdvisorRevisionColor
+\captionsetup{font={color=advisorrevisionblue},labelfont={bf,color=advisorrevisionblue}}
+\fi
+\centering
+\TableStyle
+\caption{Reservoir settings for the multiquantile simulation.}
+\label{qdesn2026:tab:supp-mq-desn-specifications}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+Mechanism &
+\shortstack[r]{Layer sizes\\\((n_1,\ldots,n_D)\)} &
+\shortstack[r]{Response lag\\\(m\)} &
+\shortstack[r]{Leak rate\\\(\alpha_d\)} &
+\shortstack[r]{Target radius\\\(\rho_d\)} \\
+\midrule
+Asymmetric-Laplace tail & \(20\) & \(5\) & \(0.971\) & \(0.787\) \\
+Gaussian-mixture innovations & \((16,8)\) & \(10\) & \(0.80\) & \(0.98\) \\
+Laplace innovations & \((8,8,8)\) & \(1\) & \(0.20\) & \(0.90\) \\
+Nonlinear reservoir dynamics & \((10,10,10,10)\) & \(30\) & \(0.922\) & \(0.684\) \\
+Gaussian innovations & \((12,8,4)\) & \(5\) & \(0.80\) & \(0.75\) \\
+Persistent heavy tails & \(24\) & \(10\) & \(0.20\) & \(0.98\) \\
+Regime shift & \((16,8)\) & \(10\) & \(0.50\) & \(0.98\) \\
+Student-\(t\) location-scale & \((8,8,8)\) & \(1\) & \(0.80\) & \(0.75\) \\
+\bottomrule
+\end{tabularx}
+
+\medskip
+\begin{minipage}{\linewidth}
+\raggedright
+Within each mechanism, the separate and joint fits under AL and exAL
+use the same reservoir. For seven mechanisms,
+we compared forecasts from Gaussian regressions with RHS priors by
+finite-grid approximate CRPS on separate calibration series. We refined
+the Laplace design using quantile forecast scores on additional
+simulated series.
+\end{minipage}
+\end{advisorrevision}
+\end{table}
+
+\begin{samepage}
 For fitted levels \(p_1<\cdots<p_K\), the multiquantile study orders each
 reported grid by equal-weight isotonic projection. The finite-grid score is
 \[
@@ -213,6 +353,7 @@ reported grid by equal-weight isotonic projection. The finite-grid score is
 \]
 with adjacent half-widths at the endpoints. On the seven-level grid the
 weights sum to 0.90, and the reported comparisons use this common grid.
+\end{samepage}
 
 The single-quantile study uses 500 fitting observations and a primary
 300-target evaluation over ten origins. Its 500-target extension contains
@@ -258,6 +399,105 @@ and predictive-score improvement are separate findings. \\
 \end{tabular}
 \end{table}
 
+\clearpage
+\subsection{Illustrative comparison with RNNC}
+\label{qdesn2026:app:rnnc-comparison}
+
+\begin{advisorrevision}
+We compared the four quantile regressions with RNNC on a separate
+regime-shift series with 1,300 fitting observations, 33 common rolling
+origins, and 30 horizons per origin, using the seven probability levels
+and score weights from the multiquantile study.
+
+We fitted RNNC with an independent R implementation following
+\citet{qdesn-KleinSmithNott2023RNNC} and their preprint appendix
+\citep{qdesn-KleinSmithNott2021RNNCPreprint}. Selection by mean
+DGP-integrated \(\aCRPS\) on separate series varied reservoir sizes,
+response lags, leak rates, spectral radii, and weight settings.
+Of 64 specifications compared on two series, 12 were compared on five.
+Four were evaluated under nine combinations of marginal density bandwidth
+and prior hyperparameters on three series, and eight configurations
+were compared on five series. The single-layer RNNC uses 72 states and their
+squares as predictors, with a Weibull prior of shape 0.5 and scale 25
+for the coefficient prior variance. The four quantile regressions share
+a DESN of layer sizes \((19,35,18)\), also totaling 72 states.
+
+Table~\ref{qdesn2026:tab:supp-rnnc-scores} compares quantiles from pooled
+posterior predictive trajectories (with isotonic projection) for
+Q--DESN and MQ--DESN, and pooled trajectories at posterior mean
+parameters across 100 reservoirs for RNNC. Posterior summaries use
+126 draws (16 paths per draw) for each quantile regression and 100 draws
+of coefficients and prior variances across the RNNC reservoirs (two
+antithetic paths per reservoir). The intervals condition on the selected
+reservoirs and, for RNNC, the estimated marginal distribution.
+
+All four quantile regressions had slightly smaller DGP-integrated and
+realized \(\aCRPS\) than RNNC, with larger differences in quantile RMSE.
+Figure~\ref{qdesn2026:fig:supp-rnnc-quantile-rmse} compares RNNC with
+MQ--DESN under AL (the lowest DGP-integrated forecast score).
+MQ--DESN had lower posterior mean RMSE at every probability in both periods.
+\end{advisorrevision}
+
+\input{tables/ch04-qdesn/rnnc_supplementary_score_display.tex}
+\input{tables/ch04-qdesn/rnnc_supplementary_rmse_figure_display.tex}
+
+\clearpage
+\subsection{Sensitivity to the number of quantile levels}
+\label{qdesn2026:app:grid-sensitivity}
+
+\begin{advisorrevision}
+We jointly fitted \(K_{\mathrm{fit}}=7,19,37\) quantiles using MQ--DESN
+under AL and VB on one regime-shift series, with the same 72-state DESN,
+prior hyperparameters, 1,300 fitting observations and 990 forecast targets.
+The grids are nested; all comparisons use the original seven evaluation
+levels (\(K_{\mathrm{eval}}=7\)) and common scoring weights.
+Quantile intervals use 126 VB slope draws with intercepts held at their
+fitted values. Fitted grids use isotonic projection; forecast quantiles
+integrate over 16 recursive paths per draw.
+\end{advisorrevision}
+
+\input{tables/ch04-qdesn/mqdesn_grid_sensitivity_display.tex}
+
+\clearpage
+\begin{advisorrevision}
+As shown in Table~\ref{qdesn2026:tab:supp-grid-sensitivity}, increasing
+\(K_{\mathrm{fit}}\) had little effect on forecast \(\aCRPS\), but fitted
+and forecast quantile RMSE increased. From 7 to
+37 fitted levels, the mean separation between the estimated 0.05 and
+0.95 quantiles decreased by 1.3\% in fitting and 3.4\% in forecasting,
+with the forecast reduction mainly above the median. These changes
+were smaller than the approximately 25\% reduction in median fitted
+quantile posterior interval widths.
+
+Median marginal slope standard deviations increased at all seven
+evaluation levels. With the feature vector and intercept fixed, the
+variance of the fitted linear predictor is
+\[
+\operatorname{Var}_q(\tilde{\vect x}_t^\top\vect\beta_k)
+=\tilde{\vect x}_t^\top\boldsymbol{\Sigma}_{kk}\tilde{\vect x}_t,
+\]
+where \(\boldsymbol{\Sigma}_{kk}\) is the VB covariance of \(\vect\beta_k\).
+The covariance terms offset much of the contribution from the individual
+slope variances. At each evaluation level, the median ratio over fitting observations
+of the full to the diagonal-only predictor variance is below 0.06\%
+for \(K_{\mathrm{fit}}=19,37\), compared with 0.44--0.95\% for
+\(K_{\mathrm{fit}}=7\). Forecast interval widths changed little;
+forecast quantiles also integrate over recursively generated histories.
+
+CQR has \(r\) common slopes and MQ--DESN has \(rK_{\mathrm{fit}}\);
+both have \(K_{\mathrm{fit}}\) intercepts.
+\citet{qdesn-ZouYuan2008CompositeQR} account for the correlation between
+check-loss estimating functions for the same response in the asymptotic
+covariance of the common slope estimator. Increasing \(K_{\mathrm{fit}}\)
+adds loss contributions, not observations, and changes the MQ--DESN prior
+through new difference blocks. Narrower fitted intervals despite larger
+RMSE suggest possible excessive posterior concentration in this AL/VB
+experiment. Further work could assess calibration under the averaged
+loss \(\ell_G/K_{\mathrm{fit}}\) and difference priors that account
+for probability spacing.
+\end{advisorrevision}
+
+\clearpage
 \section{PriceFM comparison}
 \label{app:qdesn-pricefm-support}
 
@@ -291,6 +531,93 @@ forecasts by \citet{qdesn-YuEtAl2026PriceFM}. Mean AQL is 5.0\% lower for the
 selected DESN procedure than for the reproduced PriceFM forecasts, with a
 lower selected-DESN mean in each fold summary.
 
+\clearpage
+\begin{advisorrevision}
+\ifAdvisorRevisionColor
+\captionsetup{font={color=advisorrevisionblue},labelfont={bf,color=advisorrevisionblue}}
+\fi
+\TableStyle
+\setlength{\LTleft}{\fill}
+\setlength{\LTright}{\fill}
+\setlength{\LTcapwidth}{\linewidth}
+\begin{longtable}{@{}p{.29\linewidth}
+  >{\raggedleft\arraybackslash}p{.175\linewidth}
+  >{\raggedleft\arraybackslash}p{.165\linewidth}
+  >{\raggedleft\arraybackslash}p{.13\linewidth}
+  >{\raggedleft\arraybackslash}p{.16\linewidth}@{}}
+\caption{Reservoir settings for regional electricity-price Q--DESN fits.}
+\label{qdesn2026:tab:supp-pricefm-desn-specifications}\\
+\toprule
+Bidding zone &
+\shortstack[r]{Layer sizes\\\((n_1,\ldots,n_D)\)} &
+\shortstack[r]{Maximum lag\\\(m=m_z\)} &
+\shortstack[r]{Leak rate\\\(\alpha_d\)} &
+\shortstack[r]{Target radius\\\(\rho_d\)} \\
+\midrule
+\endfirsthead
+\caption[]{Regional electricity-price Q--DESN settings (continued).}\\
+\toprule
+Bidding zone &
+\shortstack[r]{Layer sizes\\\((n_1,\ldots,n_D)\)} &
+\shortstack[r]{Maximum lag\\\(m=m_z\)} &
+\shortstack[r]{Leak rate\\\(\alpha_d\)} &
+\shortstack[r]{Target radius\\\(\rho_d\)} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\bottomrule
+\endlastfoot
+Austria & \((48,48)\) & \(48\) & \(0.35\) & \(0.82\) \\
+Belgium & \((48,48)\) & \(168\) & \(0.40\) & \(0.95\) \\
+Bulgaria & \((40,40,40)\) & \(240\) & \(0.25\) & \(0.82\) \\
+Croatia & \((96,64,48)\) & \(168\) & \(0.25\) & \(0.90\) \\
+Czechia & \((64,64)\) & \(48\) & \(0.25\) & \(0.95\) \\
+Denmark (West) & \((40,40,40)\) & \(168\) & \(0.25\) & \(0.82\) \\*
+Denmark (East) & \((96,48)\) & \(168\) & \(0.35\) & \(0.90\) \\
+Estonia & \((64,64,64)\) & \(168\) & \(0.35\) & \(0.90\) \\
+Finland & \((96,96)\) & \(240\) & \(0.50\) & \(0.82\) \\
+France & \((80,80)\) & \(168\) & \(0.35\) & \(0.82\) \\
+Germany--Luxembourg & \((48,48)\) & \(48\) & \(0.55\) & \(0.82\) \\
+Greece & \((64,64,64)\) & \(168\) & \(0.25\) & \(0.90\) \\
+Hungary & \((80,80,80)\) & \(168\) & \(0.35\) & \(0.95\) \\
+Italy (Calabria) & \((80,80,80)\) & \(168\) & \(0.25\) & \(0.95\) \\*
+Italy (Centre-North) & \(64\) & \(96\) & \(0.50\) & \(0.82\) \\*
+Italy (Centre-South) & \((80,80)\) & \(240\) & \(0.35\) & \(0.90\) \\*
+Italy (North) & \((64,64,64)\) & \(240\) & \(0.55\) & \(0.82\) \\*
+Italy (Sardinia) & \((40,40,40)\) & \(240\) & \(0.55\) & \(0.82\) \\*
+Italy (Sicily) & \((96,48)\) & \(240\) & \(0.55\) & \(0.90\) \\*
+Italy (South) & \((80,80)\) & \(168\) & \(0.55\) & \(0.82\) \\
+Latvia & \((40,40,40)\) & \(96\) & \(0.35\) & \(0.90\) \\
+Lithuania & \(48\) & \(96\) & \(0.25\) & \(0.90\) \\
+Netherlands & \(64\) & \(168\) & \(0.55\) & \(0.82\) \\
+Norway (East) & \(48\) & \(240\) & \(0.50\) & \(0.82\) \\*
+Norway (South) & \((120,64)\) & \(96\) & \(0.45\) & \(0.82\) \\*
+Norway (Central) & \((64,64,64)\) & \(240\) & \(0.40\) & \(0.82\) \\*
+Norway (North) & \((96,48)\) & \(48\) & \(0.45\) & \(0.82\) \\*
+Norway (West) & \((64,64)\) & \(96\) & \(0.55\) & \(0.82\) \\
+\pagebreak
+Poland & \((80,80)\) & \(168\) & \(0.35\) & \(0.90\) \\
+Portugal & \(48\) & \(96\) & \(0.50\) & \(0.82\) \\
+Romania & \((96,48)\) & \(168\) & \(0.25\) & \(0.82\) \\
+Slovakia & \(64\) & \(96\) & \(0.25\) & \(0.90\) \\
+Slovenia & \((96,64,48)\) & \(48\) & \(0.45\) & \(0.90\) \\
+Spain & \((96,48)\) & \(48\) & \(0.50\) & \(0.82\) \\
+Sweden (Lule\aa) & \((120,64)\) & \(168\) & \(0.50\) & \(0.82\) \\*
+Sweden (Sundsvall) & \((120,64)\) & \(240\) & \(0.50\) & \(0.95\) \\*
+Sweden (Stockholm) & \((64,64)\) & \(48\) & \(0.55\) & \(0.82\) \\*
+Sweden (Malm\"o) & \((64,64)\) & \(168\) & \(0.45\) & \(0.95\) \\
+\end{longtable}
+\noindent\begin{minipage}{\linewidth}
+\raggedright\singlespacing
+The Q--DESN comparison used one reservoir specification per
+bidding zone across all three folds. Historical price, load, solar and
+wind inputs use lags \(1,\ldots,m\) in 15-minute steps. Day-ahead
+covariates use a separate 96-step forecast window. The leak rate and
+target spectral radius apply to every layer.
+\end{minipage}
+\end{advisorrevision}
+
 \section{GloFAS reference--discrepancy correction}
 \label{app:qdesn-glofas-support}
 
@@ -308,6 +635,53 @@ This is a quantile-indexed location adjustment, not a general identity for
 quantiles of differences. Historical development and confirmation periods
 select the two reservoirs; the December 2022--January 2023 forecast period is
 excluded from reservoir, prior, stopping, and family selection.
+
+\begin{table}[!htbp]
+\begin{advisorrevision}
+\ifAdvisorRevisionColor
+\captionsetup{font={color=advisorrevisionblue},labelfont={bf,color=advisorrevisionblue}}
+\fi
+\centering
+\TableStyle
+\caption{Reservoir settings for streamflow forecast correction.}
+\label{qdesn2026:tab:supp-glofas-desn-specifications}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Component &
+\shortstack[r]{Layer size\\\(n_1\)} &
+\shortstack[r]{Response lag\\\(m\)} &
+\shortstack[r]{Weather lag\\\(m_z\)} &
+\shortstack[r]{Leak rate\\\(\alpha_1\)} &
+\shortstack[r]{Target radius\\\(\rho_1\)} \\
+\midrule
+Reference &
+\GlofasApplicationCurrentReferenceReservoirSize{} &
+\GlofasApplicationCurrentReferenceReservoirMemory{} &
+\GlofasApplicationCurrentReferenceReservoirCovariateMemory{} &
+\GlofasApplicationCurrentReferenceReservoirAlpha{} &
+\GlofasApplicationCurrentReferenceReservoirRho{} \\
+Discrepancy &
+\GlofasApplicationCurrentDiscrepancyReservoirSize{} &
+\GlofasApplicationCurrentDiscrepancyReservoirMemory{} &
+\GlofasApplicationCurrentDiscrepancyReservoirCovariateMemory{} &
+\GlofasApplicationCurrentDiscrepancyReservoirAlpha{} &
+\GlofasApplicationCurrentDiscrepancyReservoirRho{} \\
+\bottomrule
+\end{tabular*}
+
+\medskip
+\begin{minipage}{\linewidth}
+\raggedright
+Each reservoir has one layer. The maximum lags \(m\) and \(m_z\) are in
+days. The reference uses lags of transformed gauge discharge. The
+second reservoir uses lags of the discrepancy on that scale. Weather inputs include
+lags \(0,\ldots,m_z\). Both reservoirs use a washout of
+\GlofasApplicationCurrentReferenceReservoirWashout{} daily observations.
+Selection used historical 28-day Gaussian predictive CRPS with separate
+confirmation periods and stability checks.
+\end{minipage}
+\end{advisorrevision}
+\end{table}
 
 Within the forecast window, every future reference feature depends only on
 earlier elements of the latent 28-day reference path. The product of the

@@ -1,0 +1,36 @@
+% Coordinates are in millimetres. The diagram fits the thesis text width.
+\begin{tikzpicture}[
+  x=1mm,y=1mm,
+  selection heading/.style={qi/heading,align=center,
+    font=\normalfont\rmfamily\bfseries\fontsize{10.5}{12}\selectfont},
+  selection box/.style={minimum height=14.5mm,text width=39.5mm,
+    font=\normalfont\rmfamily\fontsize{10.5}{12}\selectfont}
+]
+  \node[selection heading] at (22,0) {Preliminary search};
+  \node[selection heading] at (73,0) {Reservoir setting selection};
+  \node[selection heading] at (121,0) {Fitting on a common DESN};
+
+  \node[qi/gaussian,selection box] (ridge) at (22,-12)
+    {\textbf{Gaussian ridge}\\Identify promising ranges\\of reservoir settings};
+  \node[qi/gaussian,selection box] (rhs) at (22,-31)
+    {\textbf{Gaussian RHS (VB)}\\Retain a smaller set\\of reservoir settings};
+  \draw[qi/arrow] (ridge.south) -- (rhs.north);
+
+  \node[qi/al,selection box] (al) at (73,-12)
+    {\textbf{Separate AL fits (VB)}\\Lower, median, upper\\\(p_1,\;0.50,\;p_K\)};
+  \node[qi/al,selection box] (loss) at (73,-31)
+    {\textbf{Forecast check loss}\\Choose the lowest mean\\across the three levels};
+  \draw[qi/arrow] (rhs.east) -- (47.5,-31) -- (47.5,-12) -- (al.west);
+  \draw[qi/arrow] (al.south) -- (loss.north);
+
+  \node[qi/base,selection box,text width=38.5mm] (grid) at (121,-12)
+    {\textbf{Q--DESN (VB)}\\Separate AL and exAL\\Full probability grid};
+  \node[qi/base,selection box,text width=38.5mm] (joint) at (121,-31)
+    {\textbf{MQ--DESN (VB)}\\Joint AL and exAL fits\\on the same grid};
+  \node[qi/base,selection box,text width=38.5mm] (mcmc) at (121,-50)
+    {\textbf{MCMC fits}\\Starting values from\\corresponding VB fits};
+  \draw[qi/arrow] (loss.east) -- (97,-31) -- (97,-12) -- (grid.west);
+  \draw[qi/arrow] (grid.south) -- (joint.north);
+  \draw[qi/arrow,densely dashed] (joint.south) -- (mcmc.north);
+  \draw[qi/arrow,densely dashed] (grid.east) -- (145,-12) |- (mcmc.east);
+\end{tikzpicture}

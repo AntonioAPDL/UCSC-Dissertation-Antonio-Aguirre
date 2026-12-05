@@ -76,14 +76,35 @@ Quantile reservoir methods also have precedent.
 regression and combine separate fits in a bootstrap ensemble.
 \citet{qdesn-BonasWikleCastruccio2024CalibratedDeepESN} first fit DESN point
 forecasts, then estimate lead-dependent residual quantiles with penalized
-quantile sheets and calibrate the resulting intervals. Q--DESN directly
-estimates response quantiles through Bayesian regression on fixed DESN
-features, using AL or exAL working likelihoods, ridge or RHS coefficient
-priors, and MCMC or VB computation. MQ--DESN extends this construction to a
-joint multiquantile generalized Bayes posterior with RHS shrinkage on adjacent
-coefficient differences. Both approaches estimate response quantiles directly,
-without bootstrap aggregation, a residual-quantile second stage, or post-fit
-calibration.
+quantile sheets and calibrate the resulting intervals.
+
+\begin{advisorrevision}
+\citet{qdesn-KleinSmithNott2023RNNC} develop a recurrent neural network
+copula (RNNC) for intraday electricity-price forecasting by combining an
+implicit Gaussian copula induced by an ESN with a nonparametric estimate
+of the marginal response distribution. Conditional on a reservoir
+realization, RNNC uses a single set of regression coefficients with a
+Bayesian ridge prior. This provides a parsimonious representation of the
+predictive distribution, supporting marginal calibration and ordered
+quantile forecasts at arbitrary probability levels. Their forecasting
+procedure combines multiple reservoir realizations and uses posterior
+mean parameter estimates.
+
+RNNC requires separate estimation of the marginal distribution and
+assumes Gaussian dependence on the transformed scale. Posterior
+uncertainty in the implied conditional quantiles can be assessed across
+posterior draws, while propagating uncertainty in the estimated marginal
+distribution requires additional procedures.
+
+We estimate conditional
+quantiles directly through Bayesian regression under AL and exAL working
+likelihoods. MQ--DESN uses a common DESN with quantile-specific regression
+coefficients and regularized horseshoe priors, allowing predictor effects
+to vary across probability levels while sharing information through
+shrinkage of adjacent coefficient differences. Our regressions estimate
+response quantiles without bootstrap aggregation, a residual-quantile
+second stage, or post-fit calibration.
+\end{advisorrevision}
 
 Quantile crossing has been addressed through monotone rearrangement and
 isotonic regression after estimation
@@ -201,9 +222,11 @@ readouts contain reservoir features and an intercept but no direct input
 regressors. Appending the intercept gives \(\vect x_t\).
 
 Reservoir and input weights are random draws made before regression fitting
-and then treated as fixed. Depth, widths, sparsity, input scaling, spectral
-radii, leak rates, reduction maps, transformations, and washout are tuning or
-design quantities selected using the stated fitting/development information.
+and then treated as fixed.
+\begin{advisorrevision}
+Section~\ref{qdesn2026:sec:selection} describes which reservoir settings we
+compared and which we held fixed.
+\end{advisorrevision}
 The regression coefficients and likelihood parameters are inferred
 conditional on those choices. The washout discards early states to reduce
 dependence on their initial values.
@@ -219,7 +242,8 @@ the forecasting rule in Section~\ref{qdesn2026:sec:forecast}.
 
 \subsection{Coefficient regularization}
 
-The intercept has a separately specified Gaussian prior on the response scale
+\begin{advisorrevision}In the quantile regressions,\end{advisorrevision}
+the intercept has a separately specified Gaussian prior on the response scale
 and is excluded from slope shrinkage. Intercept calibration and any ordering
 restrictions for multiquantile fits are stated with each study. For the \(r\)
 non-intercept
@@ -303,8 +327,22 @@ is distinct from shrinkage of the slope differences.
 When \(K=1\), the hierarchy
 recovers the single-level Q--DESN slope prior under RHS regularization.
 
-Adjacent-difference shrinkage favors similar neighboring slopes. The adjacent
-location gap
+\begin{advisorrevision}
+In composite quantile regression (CQR), \citet{qdesn-ZouYuan2008CompositeQR}
+combine check losses at several probability levels to estimate a common
+slope vector and quantile-specific intercepts. Setting
+\(\vect\Delta_k=\vect 0\) for \(k=2,\ldots,K\) in MQ--DESN yields this
+common-slope structure on the DESN features. Under AL with a common fixed
+scale, \(\ell_G\) reduces to the CQR criterion, up to scaling and an
+additive constant. With common slopes, the separation between conditional
+quantiles is independent of the predictor values. By shrinking rather than
+eliminating adjacent slope differences, our prior allows this separation
+to vary with the DESN features.
+\end{advisorrevision}
+
+\begin{advisorrevision}
+With level-specific slopes, the adjacent location gap
+\end{advisorrevision}
 \[
 \text{Adjacent location gap:}\quad
 \mu_{k,t}-\mu_{k-1,t}
@@ -487,40 +525,133 @@ recursive-forecast sensitivity.
 \subsection{DESN specification and selection}
 \label{qdesn2026:sec:selection}
 
-Candidate DESN specifications vary properties such as depth, layer size,
-leak rate, input scaling, and reservoir realization. They are compared using
-the observations and criterion specified for each study. Gaussian regressions
-on DESN features (Gaussian-DESN) estimate the
-conditional mean and provide an inexpensive first comparison through ridge
-regularization; where used, Gaussian RHS--VB and quantile
-regressions refine the comparison among promising specifications. For a
-reference regression \(M\), candidate specifications \(R_1,\ldots,R_J\),
-and a selection criterion \(S_{\mathrm{sel}}(R_j;M)\), selection takes
-the form
-\begin{equation}
-\text{Selected reservoir:}\quad \widehat R_M
-\in\argmin_{R_j:\,j=1,\ldots,J}
-S_{\mathrm{sel}}(R_j;M).
-\label{qdesn2026:eq:reservoir-selection-main}
-\end{equation}
-The selected DESN specification is held fixed for the reported posterior
-summaries. In the
-multiquantile simulation, the Gaussian-DESN comparison and subsequent refinement select
-one specification for each mechanism. Its reservoir realization and feature
-construction are shared by independent Q--DESN under AL and exAL and
-MQ--DESN under AL and exAL. These four regressions
-use the same selected temporal representation while differing in likelihood
-and sharing across quantile levels. The single-quantile study uses a separate,
-criterion-specific selection procedure.
+\begingroup
+\clubpenalty=10000
+\widowpenalty=10000
+\brokenpenalty=10000
+\begin{advisorrevision}
+We selected the DESN reservoir settings in stages before fitting the
+reported quantile regressions. These settings determine how the observed
+history is represented in the regression predictors. Across studies, we
+considered the number and sizes of the reservoir layers, lag lengths,
+input weight scales, spectral radii, and leak rates. We used the ESN
+recommendations of \citet{qdesn-Lukosevicius2012PracticalGuideESN} to guide
+the choice of settings and to begin with a search over broad ranges.
+Table~\ref{qdesn2026:tab:supp-single-desn-specifications} gives the reservoir
+settings for the single-quantile comparison, and
+Table~\ref{qdesn2026:tab:supp-mq-desn-specifications} gives the common
+settings for the multiquantile simulation.
+Tables~\ref{qdesn2026:tab:supp-pricefm-desn-specifications}
+and~\ref{qdesn2026:tab:supp-glofas-desn-specifications} give the settings for
+electricity-price Q--DESN fits and streamflow correction, respectively.
 
-Checks of the reservoir states assess finite values and saturation near the
-limits of bounded activation functions. Checks of the resulting
-predictors assess near-constant or highly dependent columns, effective rank,
-conditioning, and variation across reservoir realizations. These checks
-assess reservoir behavior under the observed inputs and the regression design, complementing the
-study of leaky dynamics and the echo state property: the decay of initial-state
-effects under a common input history
-\citep{qdesn-JaegerLukoseviciusPopoviciSiewert2007LeakyESN,qdesn-YildizJaegerKiebel2012ESP}.
+\begin{samepage}
+The logistic sigmoid and hyperbolic tangent gave similar results in
+preliminary comparisons, so we used \(f=\tanh\) in every reservoir layer.
+We used identity readout maps \(k_d\) in
+Eq.~\eqref{qdesn2026:eq:desn-hierarchy}, so the retained states enter the
+regression linearly. The full-state specifications use
+\(\mat Q_{d-1}=\mat I\) to pass every state coordinate to the next layer.
+We centered and scaled the predictors using the fitting data and applied
+the same transformations to subsequent forecasts.
+\par
+\end{samepage}
+
+We first used Gaussian regression with a ridge prior to identify ranges of
+reservoir settings with low forecast loss. The closed-form posterior made
+it practical to compare many specifications
+(Appendix~\ref{app:qdesn-computation}). We then compared specifications
+within those ranges using the same Gaussian likelihood and a regularized
+horseshoe prior, which allows shrinkage to vary across slopes
+(Eq.~\eqref{qdesn2026:eq:rhs-var}). We fitted these regressions by
+variational Bayes (VB) and used their forecast scores to decide which
+reservoir settings to carry forward to the quantile regressions.
+
+In the three-level search shown in
+Figure~\ref{qdesn2026:fig:desn-specification-selection}, we assessed forecast
+performance at the center and in both tails.
+We used the median (\(p=0.50\)) and the lowest and highest probabilities
+in the grid planned for the final fits, denoted by \(p_1\) and \(p_K\),
+respectively. For each remaining specification, we used VB to fit a
+separate Q--DESN regression under the asymmetric Laplace (AL) likelihood
+at each of these three levels. We fitted the regressions to earlier
+observations and compared their forecasts at the same validation origins
+and horizons, using the same observed history and covariate inputs at each
+origin. At each probability we averaged check loss over those forecasts.
+We gave the three probabilities equal weight and selected the
+specification with the lowest overall mean. For a single-quantile analysis,
+we compared Q--DESN forecasts only at the target probability after the
+Gaussian comparisons. The selection criterion and evaluation period
+varied by study, as described in the simulation and application sections.
+\end{advisorrevision}
+
+\begin{figure}[!htbp]
+\begin{advisorrevision}
+\ifAdvisorRevisionColor
+\captionsetup{font={color=advisorrevisionblue},labelfont={bf,color=advisorrevisionblue}}
+\fi
+\centering
+\figalt{Gaussian ridge regression identifies promising ranges of reservoir
+settings. Gaussian regression with a regularized horseshoe prior narrows
+the set of specifications. Separate AL quantile regressions at the median
+and the lowest and highest probabilities in the full grid are fitted by
+variational Bayes. The mean forecast check loss across these three levels
+selects a reservoir shared by the separate and joint fits on the full grid.
+In the multiquantile simulation, dashed arrows link each MCMC fit to
+its corresponding variational fit for initialization.}
+\input{figures/ch04-qdesn/desn_selection_picture.tex}
+\caption[Selection of DESN specifications]{Three-level reservoir search using
+forecasts at the median (\(0.50\)) and the lowest and highest grid
+probabilities (\(p_1\) and \(p_K\)). The full-grid fits share the selected
+DESN. Dashed arrows show how the VB fits initialize MCMC in the
+multiquantile simulation. RHS denotes the regularized horseshoe prior, AL and
+exAL the asymmetric and extended asymmetric Laplace likelihoods, and VB
+variational Bayes.}
+\label{qdesn2026:fig:desn-specification-selection}
+\end{advisorrevision}
+\end{figure}
+
+\begin{advisorrevision}
+\begin{samepage}
+We kept the selected reservoir settings and the corresponding weight
+matrices fixed for the final fits. Using VB, we fitted Q--DESN separately
+at every probability in the grid under both AL and exAL. We then fitted
+MQ--DESN jointly over the same grid under each likelihood. In the
+multiquantile simulation, the VB fits supplied initial values for the
+corresponding MCMC fits (Appendix~\ref{app:qdesn-computation}).
+\par
+\end{samepage}
+
+\begin{samepage}
+In development comparisons, reservoir settings with low Gaussian
+forecast loss generally also gave low median AL check loss, and
+settings with low loss at the median tended to perform well at nearby
+levels. In an exploratory streamflow analysis, each of the four
+specifications retained after the median comparison occasionally gave
+fitted \(0.95\) quantiles well above the observed discharge range.
+\par
+\end{samepage}
+
+\begin{samepage}
+We assessed sensitivity to the prior specifications by considering
+different values of the global shrinkage hyperparameter \(\tau_0\), using
+the grid
+\[
+\tau_0\in\{10^{-4},10^{-3},10^{-2},10^{-1},1\}
+\]
+as a reference and exploring additional values for each study as needed.
+For MQ--DESN, we also considered different global shrinkage scales for
+the anchor coefficients and adjacent coefficient differences.
+We assessed sensitivity to reservoir construction by generating the
+reservoir matrices under several random seeds for selected DESN
+specifications. Overall, their forecast performance was relatively stable
+across the reservoir realizations examined. We checked for states near
+the bounds of \(\tanh\), near-constant predictors, and low effective rank
+or poor conditioning of the predictor matrix.
+\par
+\end{samepage}
+\end{advisorrevision}
+\endgroup
 
 
 % ============================================================
@@ -666,6 +797,31 @@ quantile ordering, not as a uniformly better forecasting rule. Appendix
 \ref{app:qdesn-simulation-support} gives the recursive-feature sensitivity and
 its uncertainty interpretation.
 
+% Keep the primary multiquantile figure with its results, before the
+% supplementary grid and RNNC comparisons.
+\clearpage
+\begin{advisorrevision}
+We examined whether fitting additional quantiles improves existing quantile
+estimates or changes their posterior uncertainty. In a supplementary
+regime-shift experiment, we jointly fitted \(K_{\mathrm{fit}}=7,19,37\)
+levels using MQ--DESN under AL and VB, evaluating all fits at the original
+seven levels (\(K_{\mathrm{eval}}=7\)). Forecast \(\aCRPS\) changed
+little, while fitted and forecast quantile RMSE increased. The mean
+separation between the 0.05 and 0.95 quantiles narrowed modestly.
+Fitted quantile intervals narrowed more substantially despite larger
+median marginal slope standard deviations; forecast interval widths
+changed little overall (Appendix~\ref{qdesn2026:app:grid-sensitivity}).
+\end{advisorrevision}
+
+\begin{advisorrevision}
+We also compared the four quantile regressions with RNNC under the
+regime-shift mechanism, for which both the conditional location and scale
+vary over time. The models attained similar finite-grid forecast scores,
+but the quantile regressions recovered the generating forecast quantiles
+more accurately in this experiment. Appendix~\ref{qdesn2026:app:rnnc-comparison}
+presents the supplementary comparison of fitted and forecast quantiles.
+\end{advisorrevision}
+
 \section{Application: streamflow quantile forecast correction}
 \label{qdesn2026:sec:data}
 
@@ -756,8 +912,9 @@ The comparison uses the seven levels \(0.05\), \(0.20\), \(0.35\), \(0.50\),
 \(0.65\), \(0.80\), and \(0.95\). Q--DESN fits the levels separately under
 AL or exAL; MQ--DESN applies adjacent-quantile RHS shrinkage within the
 reference and discrepancy coefficient paths, retaining a separate future-path
-factor for each level. Gaussian DESN baselines with ridge or RHS regularization
-and the raw GloFAS ensemble complete the comparison.
+factor for each level. \begin{advisorrevision}Two Gaussian DESN regressions,
+one with a ridge prior and one with a regularized horseshoe prior, and the
+raw GloFAS ensemble complete the comparison.\end{advisorrevision}
 
 The reservoir and prior specifications were selected using historical
 development and confirmation periods, without using the held-out issued
@@ -783,8 +940,11 @@ all four quantile regressions improve on both Gaussian baselines
 (Table~\ref{qdesn2026:tab:glofas-application-score}). The quantile-model
 scores range from \GlofasApplicationCurrentQdesnAcrps{} to
 \GlofasApplicationCurrentJointExalAcrps{}, compared with
-\GlofasApplicationCurrentNormalRhsAcrps{} for Gaussian RHS,
-\GlofasApplicationCurrentNormalRidgeAcrps{} for Gaussian ridge, and
+\begin{advisorrevision}
+\GlofasApplicationCurrentNormalRhsAcrps{} and
+\GlofasApplicationCurrentNormalRidgeAcrps{} for the Gaussian regressions with
+RHS and ridge priors, respectively, and
+\end{advisorrevision}
 \GlofasApplicationCurrentRawAcrps{} for raw GloFAS. Q--DESN under AL has
 the lowest loss, \GlofasApplicationCurrentAcrpsReduction{} below the raw
 ensemble. MQ--DESN remains close to independent estimation: its AL and exAL
@@ -800,10 +960,13 @@ historical and forecast window.
 \begin{table}[!htbp]
 \centering
 \TableStyle
+\ifAdvisorRevisionColor
+\captionsetup{font={color=advisorrevisionblue},labelfont={bf,color=advisorrevisionblue}}
+\fi
 \caption[Streamflow forecast comparison]{Streamflow forecast comparison. Grid \(\aCRPS\) is evaluated on
 the \(\log(1+\mathrm{flow})\) scale and averaged with equal weight over the
-\GlofasApplicationCurrentScoredHorizons{} issued horizons. All seven models
-use the same dates and quantile grid; lower scores are better.}
+\GlofasApplicationCurrentScoredHorizons{} issued horizons. All seven forecasts
+are scored on the same dates and probability grid. Lower scores are better.}
 \label{qdesn2026:tab:glofas-application-score}
 \input{\GlofasApplicationCurrentScoreTable}
 \end{table}
@@ -971,3 +1134,9 @@ Further work should assess variation across repeated simulated series and
 uncertainty from reservoir selection and recursively generated predictors.
 Multi-origin GloFAS evaluation with covariates available at issuance and
 paired PriceFM uncertainty analyses would extend the present comparisons.
+
+\begin{advisorrevision}
+A comparison with RNNC across generating mechanisms and replicate series,
+including an extension of the copula model to DESN features, would allow
+us to study the two approaches with comparable recurrent representations.
+\end{advisorrevision}

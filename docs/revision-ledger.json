@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "recorded_at": "2026-12-04",
+  "recorded_at": "2026-12-05",
   "baseline": {
     "id": "manuscript-first-20260915",
     "integration_commit": "79dbb9cc8348d9cc0ece2f23d5ade33570275055",
@@ -131,7 +131,7 @@
     {
       "path": "chapters/04-research-c.tex",
       "baseline_sha256": "0fd68d096d321bc1d3c1380bc40265355cf5220a8b1a60e3c3df6f5f4e756b2a",
-      "current_sha256": "e8b2e0b5d54170859adce9969ace85418af42cf4715a91899c50f7993919adbd",
+      "current_sha256": "06b547065aec4edfc3063977b89630711d154a2cbabb5c3e9b7b375686f860c6",
       "state": "EDITED",
       "revision_ids": [
         "REV-GLOBAL-BIB-20260916",
@@ -152,7 +152,13 @@
         "REV-POST-BRUNO-FINAL-POLISH-20261109",
         "REV-AUTHOR-COMMENTS-20261110",
         "REV-FINAL-AUTHOR-STYLE-20261110",
-        "REV-FINAL-VOICE-EXDQLM-MTI-20261110"
+        "REV-FINAL-VOICE-EXDQLM-MTI-20261110",
+        "REV-POSTDEFENSE-QDESN-SELECTION-20261204",
+        "REV-POSTDEFENSE-QDESN-SPECIFICATIONS-20261204",
+        "REV-POSTDEFENSE-QDESN-SENSITIVITY-20261204",
+        "REV-POSTDEFENSE-QDESN-RNNC-20261205",
+        "REV-POSTDEFENSE-QDESN-RNNC-COMPARISON-20261205",
+        "REV-POSTDEFENSE-QDESN-GRID-CQR-20261205"
       ]
     },
     {
@@ -320,7 +326,7 @@
     {
       "path": "appendices/d-qdesn-technical.tex",
       "baseline_sha256": null,
-      "current_sha256": "7c1d71a51d15c895761736f46837ffb2fad991fd64e69c21a2374e48d57955a1",
+      "current_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
       "state": "DERIVED_NEW",
       "derived_from": [
         "chapters/04-research-c.tex"
@@ -334,7 +340,23 @@
         "REV-APPENDIX-CURATION-20261107",
         "REV-BRUNO-QDESN-20261109",
         "REV-AUTHOR-COMMENTS-20261110",
-        "REV-FINAL-AUTHOR-STYLE-20261110"
+        "REV-FINAL-AUTHOR-STYLE-20261110",
+        "REV-POSTDEFENSE-QDESN-SELECTION-20261204",
+        "REV-POSTDEFENSE-QDESN-SPECIFICATIONS-20261204",
+        "REV-POSTDEFENSE-QDESN-RNNC-COMPARISON-20261205",
+        "REV-POSTDEFENSE-QDESN-GRID-CQR-20261205"
+      ]
+    },
+    {
+      "path": "figures/ch04-qdesn/desn_selection_picture.tex",
+      "baseline_sha256": null,
+      "current_sha256": "c15bf84016ca43c6a39c1ea23fe9e3b3958601564a040bce135d3226fee4252e",
+      "state": "DERIVED_NEW",
+      "derived_from": [
+        "figures/ch04-qdesn/quantile_initialization/quantile_initialization_picture.tex"
+      ],
+      "revision_ids": [
+        "REV-POSTDEFENSE-QDESN-SELECTION-20261204"
       ]
     },
     {
@@ -361,13 +383,15 @@
     {
       "path": "references.bib",
       "baseline_sha256": "fbbfc59d5108015168e9e46e181109a4f4da3a038b6a337995e3e3f1a8c13b47",
-      "current_sha256": "bdbd862204a945a1c679d18f6e095f63eb1412ef7a7a9af3383a53debf112c27",
+      "current_sha256": "d6da7b9e7aee4aa09328ab46d017c7ff04e025354c94183f01768337b5ab47d5",
       "state": "EDITED",
       "revision_ids": [
         "REV-GLOBAL-BIB-20260916",
         "REV-CURRENT-SOURCES-20261026",
         "REV-COMMITTEE-COPY-20261107",
-        "REV-ADVISOR-HYDROLOGY-20261109"
+        "REV-ADVISOR-HYDROLOGY-20261109",
+        "REV-POSTDEFENSE-QDESN-RNNC-20261205",
+        "REV-POSTDEFENSE-QDESN-RNNC-COMPARISON-20261205"
       ]
     },
     {
@@ -674,6 +698,58 @@
       "state": "EDITED",
       "revision_ids": [
         "REV-CH05-MTI-ECM-GIBBS-20261111"
+      ]
+    },
+    {
+      "path": "tables/ch04-qdesn/rnnc_supplementary_score_display.tex",
+      "baseline_sha256": null,
+      "current_sha256": "cac12532fc57da11c5c9a8090ef7d97db15d126efbcdb75d21f3a2b9f867a1e8",
+      "state": "DERIVED_NEW",
+      "derived_from": [
+        "source-manifest.json",
+        "docs/claim-evidence.json"
+      ],
+      "revision_ids": [
+        "REV-POSTDEFENSE-QDESN-RNNC-COMPARISON-20261205"
+      ]
+    },
+    {
+      "path": "tables/ch04-qdesn/rnnc_supplementary_rmse_figure_display.tex",
+      "baseline_sha256": null,
+      "current_sha256": "478fc83b611d8e4f89bfeab01618ac022a50d90e7c10bbd244ace84b1a52b739",
+      "state": "DERIVED_NEW",
+      "derived_from": [
+        "source-manifest.json",
+        "docs/claim-evidence.json"
+      ],
+      "revision_ids": [
+        "REV-POSTDEFENSE-QDESN-RNNC-COMPARISON-20261205"
+      ]
+    },
+    {
+      "path": "figures/ch04-qdesn/joint_qdesn_simulation/rnnc_supplementary_quantile_rmse.pdf",
+      "baseline_sha256": null,
+      "current_sha256": "e149e4f60eec9c3f5c41c78b4dbba9ff98a48148f829a023711d70962e686bb6",
+      "state": "DERIVED_NEW",
+      "derived_from": [
+        "source-manifest.json",
+        "docs/claim-evidence.json"
+      ],
+      "revision_ids": [
+        "REV-POSTDEFENSE-QDESN-RNNC-COMPARISON-20261205"
+      ]
+    },
+    {
+      "path": "tables/ch04-qdesn/mqdesn_grid_sensitivity_display.tex",
+      "baseline_sha256": null,
+      "current_sha256": "8bd1df46197dd525fbaf286f81586a2ca4f56f873f1cbe85a296c797048dff57",
+      "state": "DERIVED_NEW",
+      "derived_from": [
+        "source-manifest.json",
+        "docs/claim-evidence.json"
+      ],
+      "revision_ids": [
+        "REV-POSTDEFENSE-QDESN-GRID-CQR-20261205"
       ]
     }
   ],
@@ -1414,6 +1490,84 @@
       "summary": "Defines the source discrepancy, gives its variational moments from the historical fit and active forecast state, and identifies the fitted gauge quantiles. Removes repeated qualifications and clarifies table notes and fitted-quantile panel headings. The forecasts and numerical table entries are unchanged.",
       "evidence": "docs/post-defense-river-discrepancy-20261204.md; AntonioAPDL/Evironmetrics----Corrected-3 at c0bfccaa7cec698c016626ee30187f18a56d495c; fixed state-space observation equations; ignored river-analysis implementation plan.",
       "validation": "Focused discrepancy regression tests, fixed-source table checks, blue and black builds, extracted-text comparison, TeX diagnostics, and rendered review recorded in the dated river discrepancy note."
+    },
+    {
+      "id": "REV-POSTDEFENSE-QDESN-SELECTION-20261204",
+      "date": "2026-12-04",
+      "paths": [
+        "chapters/04-research-c.tex",
+        "appendices/d-qdesn-technical.tex",
+        "figures/ch04-qdesn/desn_selection_picture.tex",
+        "docs/claim-evidence.json"
+      ],
+      "summary": "States the settings considered and held fixed in specifying the DESN. Explains how Gaussian ridge regression identifies ranges, Gaussian horseshoe regression narrows them, and mean check loss across three separately fitted AL quantiles chooses a reservoir. Updates the diagram to show selection and the subsequent separate, joint, and MCMC fits. Appendix D gives the conjugate ridge posterior and starting values.",
+      "evidence": "Author account on 2026-12-04. Fixed Q-DESN manuscript at aa613b056b054edd9347eeb4739bd4bce0c92818, earlier selection records, and Gaussian supplement at legacy 82a8e70b1306aa2f36cf67ac8da65e6052df2c91.",
+      "validation": "Local build and inspection in docs/VALIDATION.md."
+    },
+    {
+      "id": "REV-POSTDEFENSE-QDESN-SPECIFICATIONS-20261204",
+      "date": "2026-12-04",
+      "paths": [
+        "chapters/04-research-c.tex",
+        "appendices/d-qdesn-technical.tex",
+        "docs/claim-evidence.json"
+      ],
+      "summary": "Adds three Appendix D tables cited in Section 4.4.3. They report nine AL configurations used for single-quantile forecast check loss, eight shared multiquantile designs, and two streamflow reservoirs. The author requested the AL-only presentation following committee discussion. A fourth table reports the 38 regional reservoir settings for the electricity-price Q--DESN comparison.",
+      "evidence": "CLM-QDESN-014 and the point 2 audit. Single-quantile forecast contracts at exdqlm 94bd95784f413f3edde88a35cb991f2a56b6afef, multiquantile configurations at legacy 82a8e70b1306aa2f36cf67ac8da65e6052df2c91, the current application supplement at aa613b056b054edd9347eeb4739bd4bce0c92818, and the historical region-frozen registry at 757522db0f85815244370ec92a194de132268883 (CLM-QDESN-015).",
+      "validation": "Source comparisons, fast validation and rendered review are recorded in docs/VALIDATION.md."
+    },
+    {
+      "id": "REV-POSTDEFENSE-QDESN-SENSITIVITY-20261204",
+      "date": "2026-12-04",
+      "paths": [
+        "chapters/04-research-c.tex",
+        "docs/claim-evidence.json"
+      ],
+      "summary": "Explains the reference global-shrinkage grid, additional study-specific prior settings, joint anchor and adjacent-difference prior comparisons, and repeated draws of selected reservoirs.",
+      "evidence": "CLM-QDESN-016 and the ignored point 3 audit; documented Gaussian RHS, joint prior, and streamflow seed comparisons.",
+      "validation": "Local build, fast validation and rendered review recorded in docs/VALIDATION.md."
+    },
+    {
+      "id": "REV-POSTDEFENSE-QDESN-RNNC-20261205",
+      "date": "2026-12-05",
+      "paths": [
+        "chapters/04-research-c.tex",
+        "references.bib"
+      ],
+      "summary": "Positions the RNNC distributional model in the Chapter 4 literature and compares its ridge prior and implied quantiles with the direct quantile regressions and adjacent-coefficient shrinkage used here.",
+      "evidence": "Klein, Smith and Nott (2023), Journal of Applied Econometrics 38(4), 493--511, DOI 10.1002/jae.2959, Sections 3.1 and 4.1--4.5; author-approved wording.",
+      "validation": "Local build, fast validation and rendered review recorded in docs/VALIDATION.md."
+    },
+    {
+      "id": "REV-POSTDEFENSE-QDESN-RNNC-COMPARISON-20261205",
+      "date": "2026-12-05",
+      "paths": [
+        "chapters/04-research-c.tex",
+        "appendices/d-qdesn-technical.tex",
+        "references.bib",
+        "tables/ch04-qdesn/rnnc_supplementary_score_display.tex",
+        "tables/ch04-qdesn/rnnc_supplementary_rmse_figure_display.tex",
+        "figures/ch04-qdesn/joint_qdesn_simulation/rnnc_supplementary_quantile_rmse.pdf",
+        "source-manifest.json",
+        "docs/claim-evidence.json"
+      ],
+      "summary": "Adds the committee-requested supplementary RNNC regime-shift comparison and future comparative-work sentence to Chapter 4, with a compact Appendix D design and calibration description, a five-model score table, and a fitted/forecast quantile RMSE figure. Original eight-mechanism results are unchanged; K=73 sensitivity remains separate.",
+      "evidence": "CLM-QDESN-017, CLM-QDESN-018, ART-QDESN-RNNC-001, ART-QDESN-RNNC-002 and frozen source snapshots in source-manifest.json. Independent R implementation based on Klein, Smith and Nott (2023) and their versioned 2021 preprint appendix.",
+      "validation": "Source receipt hashes and display values verified; integrated proof and rendered review recorded in docs/VALIDATION.md."
+    },
+    {
+      "id": "REV-POSTDEFENSE-QDESN-GRID-CQR-20261205",
+      "date": "2026-12-05",
+      "paths": [
+        "chapters/04-research-c.tex",
+        "appendices/d-qdesn-technical.tex",
+        "tables/ch04-qdesn/mqdesn_grid_sensitivity_display.tex",
+        "source-manifest.json",
+        "docs/claim-evidence.json"
+      ],
+      "summary": "Adds and refines the common-slope CQR connection and supplementary preliminary AL/VB sensitivity at K_fit=7,19,37 with K_eval=7. The revision addresses predictor-dependent conditional quantile separation, explicitly distinguishes quantile span from posterior interval width, and adds two mean-span rows to the compact table and interpretation. The original simulations and RNNC supplementary comparison remain unchanged; K_fit=73 is pending.",
+      "evidence": "CLM-QDESN-019, CLM-QDESN-020, ART-QDESN-GRID-001, ART-QDESN-GRID-002, ART-QDESN-GRID-003, ART-QDESN-GRID-004; frozen nested-grid result snapshots, the existing Zou and Yuan (2008) citation and local literature receipt.",
+      "validation": "Source artifact hashes, common-grid metrics and uncertainty summaries checked; mean quantile gaps derived and forecast means independently verified at shared levels against frozen archived paths; integrated proof and validation in docs/VALIDATION.md."
     }
   ]
 }

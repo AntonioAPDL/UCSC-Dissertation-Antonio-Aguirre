@@ -1,5 +1,121 @@
 # Project status
 
+## 2026-12-05 reader refinement of the quantile-grid comparison
+
+The author's review of the CQR and grid-sensitivity discussion is
+implemented and locally validated. Section 4.2.4 explains why common
+slopes imply predictor-independent conditional quantile separation,
+whereas adjacent-slope shrinkage allows predictor-dependent separation.
+The fitted-versus-evaluated distinction is localized to Section 4.5.4
+and Appendix D.3.2, which use K_fit for the varied fitted grid and
+K_eval=7 for common evaluation. At the author's request, the general
+forecast-score clarification was removed from Section 4.4.2. Revised Table D.5
+includes the two verified mean 0.95-minus-0.05 quantile spans and is
+centered at 86% of text width with the established font and rules.
+
+From K_fit=7 to 37, average fitted and forecast quantile separation
+decreases by 1.3% and 3.4%, respectively, with the forecast difference
+mainly above the median. This modest change is distinct from the
+approximately 25% relative reduction in fitted posterior quantile
+interval width. The discussion leads with these findings and the
+increase in RMSE despite similar forecast scores; it then explains
+the covariance effect and relates CQR's common slopes to the growing
+MQ--DESN parameter dimension. The concluding paragraph explicitly
+connects the correlated quantile estimating functions, repeated-response
+loss contributions, and averaged loss ell_G/K_fit as a topic for
+posterior calibration research. Conclusions are confined to the
+particular AL/VB experiment.
+
+The current 209-page review proof locates these changes on printed
+pages 72, 75, 87 and 165--166 (Table D.5 on page 165). A float boundary
+keeps the primary multiquantile figure from interrupting the new
+paragraph. The RNNC subsection is unchanged and now occupies
+pages 163--164. All 74 fast tests passed; both review and black proofs
+were checked. No numerical results were changed or new fits run.
+The K_fit=73 extension remains the sole outstanding scientific
+update. Review markup remains active. The DESN revisions are
+checkpointed separately from the advisor-reviewed main; integration
+and Overleaf synchronization await the author's review.
+
+## 2026-12-05 post-defense quantile-grid sensitivity and CQR
+
+The preliminary part of Chapter 4 revision item 5 is implemented and
+locally validated on `post-defense/qdesn-selection-20261204`.
+Section 4.2.4 relates the common-slope restriction of MQ--DESN to the
+composite quantile regression criterion of Zou and Yuan (2008), retaining
+quantile-specific intercepts. Section 4.5.4 introduces the completed
+K=7,19,37 AL/VB sensitivity comparison on the supplementary regime-shift
+series. Appendix D.3.2 presents the matched-grid design, the seven-row
+Table D.5, the within-level covariance explanation, and the implications
+of refining the summed loss and indexed difference prior. The observed
+narrowing of the fitted intervals alongside greater marginal slope
+standard deviations and RMSE motivates uncertainty-calibration research;
+it is not presented as established undercoverage. No prior, fit, result,
+or research implementation was changed.
+
+The new appendix subsection occupies printed pages 164--165. The
+previous RNNC comparison remains on pages 162--163. A focused typography
+repair uses bold Greek symbols for Sigma and Omega in the existing
+Appendix D equations, correcting missing glyphs without changing the
+equations. The 208-page blue and black proofs have identical extracted
+text; all 74 fast-gate tests pass. See `docs/VALIDATION.md`.
+
+The only outstanding scientific update in the approved DESN revision
+list is the K=73 extension. Add the fourth table column and update the
+interpretation only after its completed source outputs are verified.
+The current comparison is ready for review, with blue markup active
+and no synchronization performed.
+
+## 2026-12-05 post-defense RNNC supplementary experiment
+
+Item 6 of the Chapter 4 committee revision is implemented and locally
+validated on `post-defense/qdesn-selection-20261204`. Section 4.5.4
+summarizes the illustrative RNNC comparison, and Appendix D.3.1 contains
+the design, RNNC specification selection, posterior summaries, Table D.4
+and Figure D.1. The two appendix pages explain the distinct inferential
+targets using a five-model forecast aCRPS table and fitted/forecast
+quantile RMSE panels for MQ--DESN under AL and RNNC. The discussion
+identifies a deeper copula representation and comparisons across
+generating mechanisms and replicate series as future work.
+
+All four quantile regressions attain slightly smaller DGP-integrated
+and realized finite-grid aCRPS than RNNC for the one supplementary
+trajectory; the differences in quantile RMSE are more pronounced.
+The original eight-mechanism study and its figures, tables and numerical
+results are unchanged. No new model fitting or forecasting was needed.
+The independent R implementation and its versioned preprint source
+are attributed accurately. Full numerical and calibration receipts remain
+in the ignored local evidence records; the thesis build is self-contained.
+
+The 205-page blue and black proofs pass the fast validation suite
+(74 tests) and have identical extracted text. The new subsection occupies
+two pages (162--163), with the table and figure together on page 163.
+See `docs/VALIDATION.md` for the proof locations and checks.
+Item 5 (K=73 sensitivity comparison) remains deferred. The earlier
+Chapter 4 revisions are preserved. The review color switch remains on;
+these changes await the author's review before the synchronization handoff.
+
+## 2026-12-04 post-defense DESN selection revision
+
+The first Chapter 4 revision is implemented locally on
+`post-defense/qdesn-selection-20261204`. Section 4.4.3 describes the
+reservoir settings held fixed, the two Gaussian comparisons, and the
+three-level AL comparison by mean forecast check loss. Figure 4.1 follows
+the selected reservoir through the full separate and joint quantile fits
+and MCMC where used. The chapter also explains the single-quantile case
+and reports the preliminary and sensitivity comparisons. Appendix D
+gives the exact ridge posterior and numerical starting values. The first
+item passed final review. Item 2 adds four reservoir tables cited from
+Section 4.4.3. They cover the single-quantile AL check-loss comparison,
+the multiquantile simulation, and streamflow correction. At the author's
+request following committee discussion, the single-quantile table is
+restricted to nine AL specifications. A specifications table
+for electricity prices is included using the author's verified 38-zone
+Q--DESN specifications. Item 3 now summarizes the reference prior-scale
+grid, alternative joint shrinkage scales, and repeated reservoir draws
+in Section 4.4.3. Item 4 adds the RNNC discussion and reference in Section
+4.1. Item 5 is ready for review of the proposed quantile-grid comparison.
+
 ## 2026-12-04 river chapter presentation pass
 
 Chapter 2 and Appendix B incorporate the author's prose cuts and the final
