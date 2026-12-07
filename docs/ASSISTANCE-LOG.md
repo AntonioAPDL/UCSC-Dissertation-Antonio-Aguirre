@@ -1,5 +1,13 @@
 # Assistance log
 
+2026-12-07: AI assistance monitored the author's completed K73
+forecast replay and verified the frozen source, canonical forecasts,
+all archived posterior score rows and pointwise interval endpoints
+against the saved draw array. It completed Table D.5 and revised the
+interpretation to distinguish stable aggregate forecast interval
+width from its probability-specific changes. No new fit, retuning
+or forecast replay was initiated by AI assistance.
+
 2026-12-07: AI assistance verified the completed K=73 AL/VB
 grid-sensitivity extension against the earlier fits, reproduced the
 reported accuracy, span and covariance summaries, and reconstructed

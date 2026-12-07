@@ -132,7 +132,7 @@
     {
       "path": "chapters/04-research-c.tex",
       "baseline_sha256": "0fd68d096d321bc1d3c1380bc40265355cf5220a8b1a60e3c3df6f5f4e756b2a",
-      "current_sha256": "e19e74d1b1cbe2f811707d876c88bae51fe3abceff83e44756d5ba1339c66288",
+      "current_sha256": "d73dfcfc918a16591af8d3959ebc927b77d816b61ae88b2db0fb0f11f0b78eb4",
       "state": "EDITED",
       "revision_ids": [
         "REV-GLOBAL-BIB-20260916",
@@ -161,7 +161,8 @@
         "REV-POSTDEFENSE-QDESN-RNNC-COMPARISON-20261205",
         "REV-POSTDEFENSE-QDESN-GRID-CQR-20261205",
         "REV-POSTDEFENSE-QDESN-RNNC-ADVISOR-20261207",
-        "REV-POSTDEFENSE-QDESN-GRID-K73-20261207"
+        "REV-POSTDEFENSE-QDESN-GRID-K73-20261207",
+        "REV-POSTDEFENSE-QDESN-GRID-K73-FORECAST-UQ-20261207"
       ]
     },
     {
@@ -329,7 +330,7 @@
     {
       "path": "appendices/d-qdesn-technical.tex",
       "baseline_sha256": null,
-      "current_sha256": "ae276faa045b831878c5c9c9272c65c9033cb9489f391727dc1a0c785ade9af3",
+      "current_sha256": "32863551da7e319ef16fe0468a6972ef905e53bbac813bcce398837970c1fbd9",
       "state": "DERIVED_NEW",
       "derived_from": [
         "chapters/04-research-c.tex"
@@ -349,7 +350,8 @@
         "REV-POSTDEFENSE-QDESN-RNNC-COMPARISON-20261205",
         "REV-POSTDEFENSE-QDESN-GRID-CQR-20261205",
         "REV-POSTDEFENSE-QDESN-RNNC-ADVISOR-20261207",
-        "REV-POSTDEFENSE-QDESN-GRID-K73-20261207"
+        "REV-POSTDEFENSE-QDESN-GRID-K73-20261207",
+        "REV-POSTDEFENSE-QDESN-GRID-K73-FORECAST-UQ-20261207"
       ]
     },
     {
@@ -747,7 +749,7 @@
     {
       "path": "tables/ch04-qdesn/mqdesn_grid_sensitivity_display.tex",
       "baseline_sha256": null,
-      "current_sha256": "db13b4a96a2219eb79e5ce9305df28f106d993f91d381e8f5d89a7dbdd295b7c",
+      "current_sha256": "9d2813f6d3c5e50e7c45195b7c3c2b39a7e6c20bf583f79fff17e0ac8bbb0a1f",
       "state": "DERIVED_NEW",
       "derived_from": [
         "source-manifest.json",
@@ -755,7 +757,8 @@
       ],
       "revision_ids": [
         "REV-POSTDEFENSE-QDESN-GRID-CQR-20261205",
-        "REV-POSTDEFENSE-QDESN-GRID-K73-20261207"
+        "REV-POSTDEFENSE-QDESN-GRID-K73-20261207",
+        "REV-POSTDEFENSE-QDESN-GRID-K73-FORECAST-UQ-20261207"
       ]
     }
   ],
@@ -1618,6 +1621,22 @@
       "summary": "Integrates completed K_fit=73 into the existing common-grid AL/VB sensitivity with the same seven evaluation levels, updating quantified quantile recovery, score stability, reported spans and the fitted-uncertainty discussion. Forecast interval width for K73 remains unevaluated; prior investigations and RNNC comparison unchanged.",
       "evidence": "CLM-QDESN-022, ART-QDESN-GRID-005, ART-QDESN-GRID-006, ART-QDESN-GRID-007, ART-QDESN-GRID-008; pinned final worker output and source manifests; deterministic saved-fit summaries and matched comparison.",
       "validation": "Archived source hash reconciliation, common-grid table reproduction, saved-fit/posterior/covariance and canonical forecast path checks; integrated document proof and validation in docs/VALIDATION.md. No model refit or forecast replay."
+    },
+    {
+      "id": "REV-POSTDEFENSE-QDESN-GRID-K73-FORECAST-UQ-20261207",
+      "date": "2026-12-07",
+      "paths": [
+        "chapters/04-research-c.tex",
+        "appendices/d-qdesn-technical.tex",
+        "tables/ch04-qdesn/mqdesn_grid_sensitivity_display.tex",
+        "source-manifest.json",
+        "docs/claim-evidence.json",
+        "docs/appendix-essentiality-map.json",
+        "docs/display-ledger.json"
+      ],
+      "summary": "Completes K73 pointwise posterior forecast-quantile widths and interprets the contrasting effects at lower and upper quantile levels. The K73 frozen fitted model and all earlier numerical results are unchanged.",
+      "evidence": "ART-QDESN-GRID-009; verified replay source and transfer inventory, exact archive comparison and type-8 interval endpoint verification.",
+      "validation": "Source and replay hashes and archive equality verified; all 36 common-grid table values checked; manuscript proof and validation in docs/VALIDATION.md. No model refit or retuning."
     }
   ]
 }

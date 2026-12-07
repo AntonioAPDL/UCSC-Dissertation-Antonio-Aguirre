@@ -1,5 +1,56 @@
 # Validation record
 
+## 2026-12-07 completed K73 pointwise forecast uncertainty
+
+The completed replay source is commit
+`db2bfb3a4f12803177ea0f48b377c086be4edf7f`, using the original
+K73 fit at `303bc53017909711cf36980dfa2b23dea152bae5` and the
+K7/K19/K37 audit carrier at `e0e024120deed66563312423b0a39a201441219e`.
+The runtime's DONE marker and all 13 transfer-inventory entries
+were verified, together with all 13 declared source hashes and
+the 14 final and 17 worker manifest entries from the frozen run.
+The transfer inventory SHA-256 is
+`d49b394a437b602761f793655ef2aa2e84a35a9ada4976c2e4d337914a389b15`.
+The canonical receipt covers all 72,270 forecast values with maximum
+absolute difference 5.107e-15. An independent comparison of all 378
+direct archived posterior score rows agrees at stored precision,
+including integer crossing diagnostics. No model was refit or retuned.
+
+All 6,930 common-grid pointwise forecast interval widths were
+reconstructed from the verified endpoints; all 20,790 interval
+endpoints and medians were independently checked using R type-8
+quantiles of the saved 990 x 7 x 126 posterior quantile array,
+with maximum absolute differences 5.107e-15. The original K7
+baseline was verified and the median of its seven level-specific
+ratios with K73 reproduced as 0.9953987453549554. Per-level ratios
+are 1.133835, 1.106518, 1.042991, 0.995399, 0.929306, 0.860319
+and 0.817871. These are posterior widths for estimated forecast
+quantiles, not predictive intervals for future responses. The
+overall median masks changes in the direction of uncertainty
+across probabilities. The 36 table cells and both true mean spans
+are reproduced by the completed deterministic renderer.
+
+The full fast gate passed (74 tests; 9 sources, 68 evidence records,
+47 displays, 110 cited keys, 209 active labels and 20 visual records).
+The source-blob recheck requiring an explicit audit root was not
+rerun by this tier. Both blue and isolated black proofs remain
+208 US-Letter pages, identical extracted layout text, 11 underfull
+notices, zero overfull boxes, no missing characters, unresolved
+citations/references or blocking TeX diagnostics, 34 embedded fonts,
+and no Type 3 fonts. Printed pages 86 and 164--165 and the black
+table page were rendered and inspected. The previously approved
+RNNC passages and all other figures, tables, numerical results and
+bibliography are unchanged. Both proofs are untagged.
+
+- Blue proof: `build/postdefense-grid73-complete-blue/main.pdf`
+  (SHA-256 `d5093d7946c6c86705ed27dbb93132c1d915e5a070cca0df04e4877cb73f2ad2`).
+- Black proof: `build/postdefense-grid73-complete-black-source/build-final/main.pdf`
+  (SHA-256 `18f858673fdd5eace15e40d076452e10f81cb43ae33765d293309211e27d4559`).
+- Table D.5: SHA-256 `9d2813f6d3c5e50e7c45195b7c3c2b39a7e6c20bf583f79fff17e0ac8bbb0a1f`.
+- Ignored local verification: `audit-inputs/post-defense-revisions/grid73-forecast-replay/verify-replay.py`,
+  `verify-pointwise-array.R`, and `verified-replay.json` in that directory.
+- Deterministic table: `audit-inputs/post-defense-revisions/render-mqdesn-grid-sensitivity-complete.py`.
+
 ## 2026-12-07 completed K_fit=73 grid extension
 
 The clean research continuation `303bc53017909711cf36980dfa2b23dea152bae5`

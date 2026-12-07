@@ -497,6 +497,13 @@
           "commit": "303bc53017909711cf36980dfa2b23dea152bae5",
           "role": "Supplementary comparison only; completed K73 nested-grid fit and common seven-level accuracy and fitted uncertainty audit",
           "document": "docs/implementation_notes/joint_qdesn_regime_dense73_vb_al_v1_plan_20261203.md"
+        },
+        {
+          "id": "SNAP-QDESN-GRID-K73-FORECAST-UQ-20261207",
+          "ref": "K73 pointwise forecast posterior quantile replay",
+          "commit": "db2bfb3a4f12803177ea0f48b377c086be4edf7f",
+          "role": "Supplementary sensitivity only; completed frozen-model replay reconstructing missing pointwise K73 posterior forecast-quantile widths on the seven common levels",
+          "document": "docs/implementation_notes/joint_qdesn_regime_dense73_forecast_uq_replay_v1_20261207.md"
         }
       ],
       "relationship": "Superseded QDESN article lineage and computational provenance",
@@ -957,6 +964,13 @@
       "result": "PASS",
       "evidence_level": "E2",
       "summary": "Final and worker manifests (14 and 17 entries) and fixed source hashes independently verified. Deterministic read-only saved-fit and forecast-path summaries; no model refit or recursive forecast replay. K73 common-grid forecast score and quantile recovery, reported spans, marginal slope SD and fitted-quantile intervals verified. K73 pointwise forecast width remains unevaluated; original K7/19/37 records preserved."
+    },
+    {
+      "id": "RUN-QDESN-GRID-K73-FORECAST-UQ-20261207-RECONCILIATION",
+      "source_id": "SRC-QDESN-LEGACY",
+      "result": "PASS",
+      "evidence_level": "E2",
+      "summary": "The completed replay is pinned to frozen K73 and K7/19/37 source heads. All 13 replay artifacts and 13 declared source hashes verify. Canonical forecast path qhat values (72,270 cells) reproduce within 5.11e-15; all 378 saved posterior score rows reproduce to the archived CSV precision, with crossing counts exactly matched. A separate verification reconstructed all 20,790 type-8 pointwise interval endpoints and medians from the 990 x 7 x 126 posterior quantile array within 5.11e-15. No model refit, retuning, new DGP simulation or model selection."
     }
   ]
 }

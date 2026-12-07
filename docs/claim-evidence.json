@@ -920,6 +920,20 @@
       "verification_status": "Final and worker manifests (14 and 17 entries) and fixed source hashes independently verified. Deterministic read-only saved-fit and forecast-path summaries; no model refit or recursive forecast replay.",
       "qualification": "Within-level VB covariance diagnostic; fixed features and intercepts, not projected-quantile or recursively forecast variance decomposition. The off-diagonal cancellation remains pronounced on denser grids, without a monotone per-level claim. It does not establish undercoverage or isolate cross-level borrowing.",
       "dissertation_disposition": "Appendix D, qdesn2026:app:grid-sensitivity; Table qdesn2026:tab:supp-grid-sensitivity."
+    },
+    {
+      "id": "ART-QDESN-GRID-009",
+      "classification": "empirical_result",
+      "claim": "Relative median pointwise 95% posterior forecast-quantile widths, calculated on the same seven probabilities as the K_fit=7 baseline, are 1.000, 0.975, 0.983 and 0.995 for K_fit=7,19,37,73, respectively. At K_fit=73 the per-probability relative widths (p=0.05,0.10,0.25,0.50,0.75,0.90,0.95) are 1.134, 1.107, 1.043, 0.995, 0.929, 0.860, 0.818. The median ratio across the seven levels is close to one, despite wider lower-quantile and narrower upper-quantile posterior intervals relative to K_fit=7.",
+      "source_id": "SRC-QDESN-LEGACY",
+      "commit": "db2bfb3a4f12803177ea0f48b377c086be4edf7f",
+      "snapshot_id": "SNAP-QDESN-GRID-K73-FORECAST-UQ-20261207",
+      "source_path": "docs/implementation_notes/joint_qdesn_regime_dense73_forecast_uq_replay_v1_20261207.md",
+      "locator": "Replay qualification and output contracts; grid_relative_forecast_width_completion.csv, k73_relative_forecast_width_by_tau.csv, and k73_shared7_forecast_pointwise_intervals.csv from the verified replay inventory (SHA-256 d49b394a437b602761f793655ef2aa2e84a35a9ada4976c2e4d337914a389b15).",
+      "evidence_level": "E2",
+      "verification_status": "The completed replay is pinned to frozen K73 and K7/19/37 source heads. All 13 replay artifacts and 13 declared source hashes verify. Canonical forecast path qhat values (72,270 cells) reproduce within 5.11e-15; all 378 saved posterior score rows reproduce to the archived CSV precision, with crossing counts exactly matched. A separate verification reconstructed all 20,790 type-8 pointwise interval endpoints and medians from the 990 x 7 x 126 posterior quantile array within 5.11e-15.",
+      "qualification": "These pointwise intervals quantify posterior uncertainty in estimated forecast quantiles, conditional on the selected reservoir and fitted intercepts, and integrate recursive future histories. They are not future-observation predictive intervals or quantile span. Ratios are per-level medians over 990 forecast targets relative to K_fit=7, summarized by the median across seven probabilities. This single AL/VB regime-shift example does not establish calibrated coverage or uniform contraction. The earlier K73 source lacked this pointwise posterior array, recovered by replaying the same frozen model; there is no new independent test trajectory.",
+      "dissertation_disposition": "Chapter 4 and Appendix D, qdesn2026:app:grid-sensitivity; completed Table qdesn2026:tab:supp-grid-sensitivity."
     }
   ]
 }

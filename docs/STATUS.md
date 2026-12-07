@@ -1,5 +1,31 @@
 # Project status
 
+## 2026-12-07 completed K73 forecast uncertainty replay
+
+The author-requested read-only monitoring ended when the K73 replay
+published its completed output. The replay reused the frozen AL/VB fit,
+126 posterior slope draws, 16 recursive paths per draw and original
+seeds. All 378 archived direct posterior score rows reproduced, and
+canonical forecasts matched within 5.11e-15. Independent pointwise
+interval and ratio verification completed successfully.
+
+Table D.5 now has all 36 numerical cells. The final K73 relative
+forecast interval width is 0.995 (median over seven common
+probabilities, relative to K7), confirming that overall forecast
+interval widths remain similar across grids. At K73 the per-level
+ratios decrease from 1.134 at probability 0.05 to 0.818 at 0.95:
+lower-quantile intervals widen and upper-quantile intervals narrow
+relative to K7. This contrasts with the fitted interval ratio 0.702.
+The main-text summary and compact covariance discussion now reflect
+the completed evaluation without claiming systematic undercoverage.
+
+The latest proof is still 208 pages, with the update on printed
+page 86 and pages 164--165 (Table D.5). Both prior RNNC corrections
+and all other numerical results, references, tables and figures
+remain intact. The four-grid supplementary analysis is complete
+within the agreed scope; no missing numerical cell or further run
+is required. See the latest validation record.
+
 ## 2026-12-07 completed four-grid MQ--DESN sensitivity
 
 The author's requested K_fit=73 extension is incorporated in Section 4.5

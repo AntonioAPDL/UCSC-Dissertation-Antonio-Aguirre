@@ -569,7 +569,7 @@
       "baseline_line": 9,
       "disposition": "KEEP",
       "claim_role": "nested quantile grid sensitivity at shared evaluation probabilities",
-      "rationale": "Compact nine-row common-grid comparison of all four completed fitted-grid counts K_fit=7,19,37,73 at fixed K_eval=7. Distinguishes quantile estimation accuracy, reported response-quantile spans, forecasting scores and relative posterior uncertainty. Pointwise forecast interval width for K73 is explicitly unevaluated, not inferred from aggregate scores.",
+      "rationale": "Compact nine-row common-grid comparison for four completed fitted grids K_fit=7,19,37,73 at the same K_eval=7. Separates quantile accuracy, reported response-quantile spans, overall forecast scores, marginal slope variability, and fitted and forecast posterior quantile interval widths; the last K73 cell has been completed from the verified frozen-model replay.",
       "status": "POST_DEFENSE_REVISION",
       "implementation_status": "IMPLEMENTED"
     }
