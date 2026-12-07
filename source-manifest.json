@@ -490,6 +490,13 @@
           "commit": "e0e024120deed66563312423b0a39a201441219e",
           "role": "Supplementary comparison only; frozen nested grid, matched seven-level score and uncertainty results",
           "document": "docs/implementation_notes/joint_qdesn_regime_dense37_vb_al_v1_plan_20261203.md"
+        },
+        {
+          "id": "SNAP-QDESN-GRID-K73-20261203",
+          "ref": "nested K=73 AL/VB grid and completed common-grid audit",
+          "commit": "303bc53017909711cf36980dfa2b23dea152bae5",
+          "role": "Supplementary comparison only; completed K73 nested-grid fit and common seven-level accuracy and fitted uncertainty audit",
+          "document": "docs/implementation_notes/joint_qdesn_regime_dense73_vb_al_v1_plan_20261203.md"
         }
       ],
       "relationship": "Superseded QDESN article lineage and computational provenance",
@@ -943,6 +950,13 @@
       "result": "PASS",
       "evidence_level": "E2",
       "summary": "Literature and implementation attribution reviewed for the two RNNC clarifications: Klein, Smith and Nott (2023), DOI 10.1002/jae.2959, Sections 4--5 and 7; their arXiv:2010.01844v2 appendix; and frozen supplementary comparison source notes. The author reports numerical equivalence tests with the MATLAB implementation; the external tests were not independently rerun in this audit. No change to the comparison design, calculations or results."
+    },
+    {
+      "id": "RUN-QDESN-GRID-K73-20261207-RECONCILIATION",
+      "source_id": "SRC-QDESN-LEGACY",
+      "result": "PASS",
+      "evidence_level": "E2",
+      "summary": "Final and worker manifests (14 and 17 entries) and fixed source hashes independently verified. Deterministic read-only saved-fit and forecast-path summaries; no model refit or recursive forecast replay. K73 common-grid forecast score and quantile recovery, reported spans, marginal slope SD and fitted-quantile intervals verified. K73 pointwise forecast width remains unevaluated; original K7/19/37 records preserved."
     }
   ]
 }

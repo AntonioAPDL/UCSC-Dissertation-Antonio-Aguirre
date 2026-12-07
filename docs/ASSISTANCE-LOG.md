@@ -1,5 +1,14 @@
 # Assistance log
 
+2026-12-07: AI assistance verified the completed K=73 AL/VB
+grid-sensitivity extension against the earlier fits, reproduced the
+reported accuracy, span and covariance summaries, and reconstructed
+the fitted quantile intervals using the saved variational distribution
+and original draw seed. The fourth table column and interpretation
+were updated from those results and checked in the compiled proofs.
+The pointwise K=73 forecast interval width was not evaluated; no
+new model fit or recursive forecast computation was performed.
+
 2026-12-07: AI assistance reviewed the published RNNC model and
 its regional forecasting construction, prepared the author-approved
 comparison and software clarification, and checked the source of the

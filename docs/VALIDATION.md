@@ -1,5 +1,63 @@
 # Validation record
 
+## 2026-12-07 completed K_fit=73 grid extension
+
+The clean research continuation `303bc53017909711cf36980dfa2b23dea152bae5`
+was complete on December 6. All 14 final and 17 worker manifest
+entries were checked against their byte sizes and SHA-256. The frozen
+K7/K37/K73 design matrices, training indices, forecast maps and
+true quantiles at common levels agree exactly, and K37 is nested
+in K73. The matching-source reproduction checks pass within 1e-10;
+the K73 partial VB objective is finite and monotone. This is one
+AL/VB sensitivity example with fixed prior hyperparameters, not new
+theory or a uniform-in-grid convergence result.
+
+The ignored extraction uses the saved K73 VB packet, original
+fitted-feature design, archived slope-draw seed and canonical
+forecast paths. The common-grid canonical RMSE values were
+independently reconstructed, and all 126 draw-specific fitted RMSE
+values reproduced to maximum absolute difference 4.996e-16.
+The fitted 95% quantile interval-width ratio is 0.7016644771390093.
+The same within-level covariance diagnostic and slope SD medians
+were reproduced; the K73 median marginal slope SD ratio is
+7.97024855875844. Forecast pointwise posterior interval width was
+not evaluated for K73, since the saved aggregate posterior score
+draws do not determine those pointwise widths. No recursive forecast
+replay or model refit was undertaken. Reported numerical results
+for the first three grids are unchanged.
+
+The four-grid renderer rechecks all 35 numerical cells and both
+true mean spans against pinned old and new sources. The 73-level
+forecast interval-width cell is explicitly unevaluated, not imputed.
+The fitted and forecast RMSE increases versus K7 are 34.31% and
+46.41%, with less than 0.4% change in both forecast scores. The
+extreme-quantile spans plateau around the K37 values; the fitted
+intervals contract appreciably more. The discussion does not
+attribute the behavior exclusively to VB or claim undercoverage.
+
+The full fast gate passed (74 tests; 9 sources, 67 evidence records,
+47 displays, 110 cited keys, 209 active labels and 20 visual records).
+The source-blob recheck requiring an explicit audit root was not
+rerun by this tier. All unrelated manuscript assets and the earlier
+RNNC revision remain unchanged. The blue and isolated black proofs
+have 208 US-Letter pages, identical extracted layout text, 11
+underfull notices, zero overfull boxes, no missing characters or
+unresolved citations/references, and no blocking TeX diagnostics.
+Both have 34 embedded fonts and no Type 3 fonts. The changed
+printed pages 86 and 164--165 were rendered and inspected, along
+with the black table page. The four-column table fits the existing
+width and its discussion remains on a single page. The proofs are
+untagged; filing-stage accessibility remains separate.
+
+- Blue proof: `build/postdefense-grid73-blue/main.pdf`
+  (SHA-256 `7d4a541df165b954cb32087244dd7b3708e59fce7b3534b5f133bd6b2cb3ca61`).
+- Black proof: `build/postdefense-grid73-black-source/build-final/main.pdf`
+  (SHA-256 `29dfcec3e38e58063a76c621a6ba1754bdce95e3314f273ee8c2b3bcd96bf4fc`).
+- Table D.5: SHA-256 `db13b4a96a2219eb79e5ce9305df28f106d993f91d381e8f5d89a7dbdd295b7c`.
+- Local extraction: `audit-inputs/post-defense-revisions/grid73-source-extraction/extract-k73-shared-grid.R`.
+- Local table verifier: `audit-inputs/post-defense-revisions/render-mqdesn-grid-sensitivity-k73.py`.
+- Local provenance verifier: `audit-inputs/post-defense-revisions/update_mqdesn_grid73_records.py`.
+
 ## 2026-12-07 RNNC advisor follow-up
 
 The two December 6 red annotations in `ae1c73a` were resolved in

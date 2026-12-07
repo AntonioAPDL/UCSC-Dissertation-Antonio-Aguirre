@@ -850,6 +850,76 @@
         "scope": "Author reports numerical equivalence tests with the authors' MATLAB implementation outside the server audit.",
         "verification": "Author-supplied statement only; test quantities, tolerances and results are not independently established in this audit. No inference of identical implementation or complete empirical replication."
       }
+    },
+    {
+      "id": "CLM-QDESN-022",
+      "classification": "definition_or_setup",
+      "claim": "The completed supplementary MQ--DESN AL/VB K_fit=73 continuation retains the same 72-state DESN, 1,300 fitted observations, 990 forecast targets, seven evaluation probabilities and score weights, and the finite indexed-difference prior hyperparameters as K_fit=7,19,37. K_fit=37 is exactly nested in K_fit=73; both dense runs are separate continuations of the same frozen K19 source.",
+      "source_id": "SRC-QDESN-LEGACY",
+      "commit": "303bc53017909711cf36980dfa2b23dea152bae5",
+      "snapshot_id": "SNAP-QDESN-GRID-K73-20261203",
+      "source_path": "docs/implementation_notes/joint_qdesn_regime_dense73_vb_al_v1_plan_20261203.md",
+      "locator": "Frozen-input and grid contracts in the implementation plan; final/decision.csv, provenance.csv, prior_grid_audit.csv; direct byte-verified saved design comparison with K7/K37 confirmed identical feature and training/forecast maps and generating quantiles at common levels.",
+      "evidence_level": "E2",
+      "verification_status": "Final and worker manifests (14 and 17 entries) and fixed source hashes independently verified. Deterministic read-only saved-fit and forecast-path summaries; no model refit or recursive forecast replay.",
+      "qualification": "Single regime-shift trajectory under AL/VB, not the eight-mechanism study and not the RNNC MCMC comparison. Refining the indexed grid changes parameter dimension and the number of prior blocks; no continuous-process prior equivalence or automatic promotion is implied.",
+      "dissertation_disposition": "Chapter 4 comparison and Appendix D, qdesn2026:app:grid-sensitivity; Table qdesn2026:tab:supp-grid-sensitivity."
+    },
+    {
+      "id": "ART-QDESN-GRID-005",
+      "classification": "empirical_result",
+      "claim": "At K_fit=73 evaluated on the same seven levels, fitted quantile RMSE is 0.144785, forecast quantile RMSE is 0.094198, forecast DGP-integrated aCRPS is 0.463479, and realized aCRPS is 0.485980. Relative to K_fit=7, the two quantile RMSEs increase by 34.3% and 46.4%; the corresponding forecast scores change by 0.13% and 0.34%.",
+      "source_id": "SRC-QDESN-LEGACY",
+      "commit": "303bc53017909711cf36980dfa2b23dea152bae5",
+      "snapshot_id": "SNAP-QDESN-GRID-K73-20261203",
+      "source_path": "docs/implementation_notes/joint_qdesn_regime_dense73_vb_al_v1_plan_20261203.md",
+      "locator": "final/canonical_action_summary.csv (SHA-256 caa8a9a01721f2714e7574c69ade59e290817b29b1aeb91861f14208cc31dc21), dense_k73_shared7 fit/forecast rows. Prior K7/19/37 result records retained.",
+      "evidence_level": "E2",
+      "verification_status": "Final and worker manifests (14 and 17 entries) and fixed source hashes independently verified. Deterministic read-only saved-fit and forecast-path summaries; no model refit or recursive forecast replay.",
+      "qualification": "Reported common-grid quantile scores, not averages of draw-specific scores; descriptive comparison on one trajectory, not formal equivalence, convergence or a general performance claim.",
+      "dissertation_disposition": "Appendix D, qdesn2026:app:grid-sensitivity; Table qdesn2026:tab:supp-grid-sensitivity."
+    },
+    {
+      "id": "ART-QDESN-GRID-006",
+      "classification": "empirical_result",
+      "claim": "At K_fit=73 the mean reported q_0.95 minus q_0.05 is 2.524292 for fitted values and 2.735998 for forecasts, relative to true mean spans 2.570284 and 2.842499. Relative to K_fit=7, the mean spans narrow 1.34% and 3.35%. The mean spans change little between K_fit=37 and K_fit=73.",
+      "source_id": "SRC-QDESN-LEGACY",
+      "commit": "303bc53017909711cf36980dfa2b23dea152bae5",
+      "snapshot_id": "SNAP-QDESN-GRID-K73-20261203",
+      "source_path": "docs/implementation_notes/joint_qdesn_regime_dense73_vb_al_v1_plan_20261203.md",
+      "locator": "Ignored audited shared_quantile_mean_action.csv from the K73 saved fit's projected mean action and canonical full-grid forecast paths at the seven common probabilities. The common targets and truths were checked against K7/19/37.",
+      "evidence_level": "E2",
+      "verification_status": "Final and worker manifests (14 and 17 entries) and fixed source hashes independently verified. Deterministic read-only saved-fit and forecast-path summaries; no model refit or recursive forecast replay.",
+      "qualification": "The difference of means equals the mean paired difference over the same targets. Reported quantile separation is not posterior interval width and does not establish uniform compression toward the median.",
+      "dissertation_disposition": "Appendix D, qdesn2026:app:grid-sensitivity; Table qdesn2026:tab:supp-grid-sensitivity."
+    },
+    {
+      "id": "ART-QDESN-GRID-007",
+      "classification": "empirical_result",
+      "claim": "The median common-probability ratio of per-level median marginal slope SDs is 7.970 at K_fit=73 relative to K_fit=7. The relative median pointwise 95% fitted quantile posterior interval width is 0.702. The K_fit=73 pointwise forecast interval width was not evaluated.",
+      "source_id": "SRC-QDESN-LEGACY",
+      "commit": "303bc53017909711cf36980dfa2b23dea152bae5",
+      "snapshot_id": "SNAP-QDESN-GRID-K73-20261203",
+      "source_path": "docs/implementation_notes/joint_qdesn_regime_dense73_vb_al_v1_plan_20261203.md",
+      "locator": "Ignored audited coefficient_uq_summary.csv and action_uq_summary.csv extracted from saved K73 variational slope covariance and reconstructed fitted actions from 126 archived-seed draws. Ratios use per-level medians and common K7 baselines, then take the median over seven probabilities.",
+      "evidence_level": "E2",
+      "verification_status": "Final and worker manifests (14 and 17 entries) and fixed source hashes independently verified. Deterministic read-only saved-fit and forecast-path summaries; no model refit or recursive forecast replay. Archived-seed fitted draw RMSE reconciled on the common grid against the frozen fit_score_draws.csv.",
+      "qualification": "Fitted quantile intervals condition on fitted intercepts and selected DESN; marginal slope SD summarizes the median, not every coefficient. The pointwise forecast width is not recoverable from the archived aggregate forecast score intervals without forecast replay; reported as unevaluated, not estimated from the score interval. Narrowing intervals do not establish undercoverage.",
+      "dissertation_disposition": "Appendix D, qdesn2026:app:grid-sensitivity; Table qdesn2026:tab:supp-grid-sensitivity."
+    },
+    {
+      "id": "ART-QDESN-GRID-008",
+      "classification": "empirical_result",
+      "claim": "Across the seven common levels at K_fit=73, per-level medians of the full-to-diagonal-only fitted linear-predictor variance ratio range from 0.00298% to 0.01817%, all below 0.019%. The median ratio over the seven levels is 0.00391%.",
+      "source_id": "SRC-QDESN-LEGACY",
+      "commit": "303bc53017909711cf36980dfa2b23dea152bae5",
+      "snapshot_id": "SNAP-QDESN-GRID-K73-20261203",
+      "source_path": "docs/implementation_notes/joint_qdesn_regime_dense73_vb_al_v1_plan_20261203.md",
+      "locator": "Ignored audited covariance_decomposition.csv, per-level median_retained_fraction; independently reproduced using direct within-level covariance blocks and unchanged fitted design.",
+      "evidence_level": "E2",
+      "verification_status": "Final and worker manifests (14 and 17 entries) and fixed source hashes independently verified. Deterministic read-only saved-fit and forecast-path summaries; no model refit or recursive forecast replay.",
+      "qualification": "Within-level VB covariance diagnostic; fixed features and intercepts, not projected-quantile or recursively forecast variance decomposition. The off-diagonal cancellation remains pronounced on denser grids, without a monotone per-level claim. It does not establish undercoverage or isolate cross-level borrowing.",
+      "dissertation_disposition": "Appendix D, qdesn2026:app:grid-sensitivity; Table qdesn2026:tab:supp-grid-sensitivity."
     }
   ]
 }

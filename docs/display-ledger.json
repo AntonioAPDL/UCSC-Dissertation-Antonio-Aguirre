@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "recorded_at": "2026-12-05",
+  "recorded_at": "2026-12-07",
   "scope": "All labeled figure, table, and longtable environments transitively included by research Chapters 2--5 and their technical appendices after the current-source refresh.",
   "decision_meanings": {
     "KEEP": "retain as a distinct thesis display",
@@ -569,7 +569,7 @@
       "baseline_line": 9,
       "disposition": "KEEP",
       "claim_role": "nested quantile grid sensitivity at shared evaluation probabilities",
-      "rationale": "Compact nine-row common-grid comparison separates quantile accuracy, mean reported response-quantile span, overall forecast scores, marginal slope variability, and fitted and forecast posterior quantile interval widths. Fitted counts K_fit vary while K_eval=7 is identical; the K_fit=73 extension is reserved until verified.",
+      "rationale": "Compact nine-row common-grid comparison of all four completed fitted-grid counts K_fit=7,19,37,73 at fixed K_eval=7. Distinguishes quantile estimation accuracy, reported response-quantile spans, forecasting scores and relative posterior uncertainty. Pointwise forecast interval width for K73 is explicitly unevaluated, not inferred from aggregate scores.",
       "status": "POST_DEFENSE_REVISION",
       "implementation_status": "IMPLEMENTED"
     }

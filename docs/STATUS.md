@@ -1,5 +1,39 @@
 # Project status
 
+## 2026-12-07 completed four-grid MQ--DESN sensitivity
+
+The author's requested K_fit=73 extension is incorporated in Section 4.5
+and Appendix D.3.2, in addition to K_fit=7,19,37. The four fits are
+evaluated at the same seven probabilities; the archived design, targets,
+prior hyperparameters and propagation contract were verified.
+Table D.5 now gives all four grids. From 7 to 73 levels, fitted and
+forecast quantile RMSE increase by 34% and 46%, while both forecast
+aCRPS scores change by less than 0.4%. The mean extreme-quantile spans
+narrow modestly and change little beyond 37 levels. The median slope
+SD ratio reaches 7.970 and the fitted posterior quantile interval-width
+ratio falls to 0.702. The fixed-feature covariance diagnostic
+supports the observed contrast. The two lowest probabilities have
+smaller median slope SDs at 73 than at 37, so the text does not
+claim monotonic growth at each probability.
+
+The K_fit=73 pointwise forecast interval width is not evaluated in
+the table; the available archived forecasts contain the canonical
+quantiles and aggregate score draws, not the pointwise posterior
+quantile draws needed for that summary. No lengthy forecast replay
+or model refit was required. The fitted width was reconstructed
+from the saved VB packet and archived seed, reproducing all 126
+draw-specific RMSE values. The earlier three forecast-width ratios
+remain unchanged. The findings motivate further posterior calibration
+research rather than establish undercoverage.
+
+The updated blue and black proofs retain 208 pages. Review the
+Chapter 4 summary on printed page 86 and Appendix D.3.2 on pages
+164--165 (Table D.5 on page 164). Both recent RNNC advisor corrections,
+all river revisions, numerical figures, other tables and bibliography
+are unchanged. All 74 tests and full fast validation pass.
+This closes the approved supplementary K sensitivity extension for
+the current advisor review.
+
 ## 2026-12-07 final RNNC advisor follow-up
 
 The two new advisor notes in `ae1c73a` (Update last revisions.) have

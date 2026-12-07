@@ -10,26 +10,26 @@
 \noindent\makebox[\linewidth][c]{%
 \begin{minipage}{0.86\linewidth}
 \centering
-\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
 \toprule
-Quantity & \(K_{\mathrm{fit}}=7\) & \(K_{\mathrm{fit}}=19\) & \(K_{\mathrm{fit}}=37\) \\
+Quantity & \(K_{\mathrm{fit}}=7\) & \(K_{\mathrm{fit}}=19\) & \(K_{\mathrm{fit}}=37\) & \(K_{\mathrm{fit}}=73\) \\
 \midrule
-\multicolumn{4}{@{}l}{\textit{Quantile RMSE}} \\
-\quad Fitting & 0.1078 & 0.1253 & 0.1372 \\
-\quad Forecasting & 0.0643 & 0.0790 & 0.0878 \\
+\multicolumn{5}{@{}l}{\textit{Quantile RMSE}} \\
+\quad Fitting & 0.1078 & 0.1253 & 0.1372 & 0.1448 \\
+\quad Forecasting & 0.0643 & 0.0790 & 0.0878 & 0.0942 \\
 \addlinespace
-\multicolumn{4}{@{}l}{\textit{Mean quantile span \(q_{0.95}-q_{0.05}\)}} \\
-\quad Fitting & 2.5586 & 2.5455 & 2.5243 \\
-\quad Forecasting & 2.8308 & 2.7565 & 2.7332 \\
+\multicolumn{5}{@{}l}{\textit{Mean quantile span \(q_{0.95}-q_{0.05}\)}} \\
+\quad Fitting & 2.5586 & 2.5455 & 2.5243 & 2.5243 \\
+\quad Forecasting & 2.8308 & 2.7565 & 2.7332 & 2.7360 \\
 \addlinespace
-\multicolumn{4}{@{}l}{\textit{Forecast scores}} \\
-\quad DGP-integrated \(\aCRPS\) & 0.4629 & 0.4631 & 0.4633 \\
-\quad Realized \(\aCRPS\) & 0.4843 & 0.4854 & 0.4856 \\
+\multicolumn{5}{@{}l}{\textit{Forecast scores}} \\
+\quad DGP-integrated \(\aCRPS\) & 0.4629 & 0.4631 & 0.4633 & 0.4635 \\
+\quad Realized \(\aCRPS\) & 0.4843 & 0.4854 & 0.4856 & 0.4860 \\
 \addlinespace
-\multicolumn{4}{@{}l}{\textit{Relative posterior uncertainty}} \\
-\quad Marginal slope SD & 1.000 & 2.987 & 6.111 \\
-\quad Fitted quantile interval width & 1.000 & 0.833 & 0.753 \\
-\quad Forecast quantile interval width & 1.000 & 0.975 & 0.983 \\
+\multicolumn{5}{@{}l}{\textit{Relative posterior uncertainty}} \\
+\quad Marginal slope SD & 1.000 & 2.987 & 6.111 & 7.970 \\
+\quad Fitted quantile interval width & 1.000 & 0.833 & 0.753 & 0.702 \\
+\quad Forecast quantile interval width & 1.000 & 0.975 & 0.983 & \textemdash \\
 \bottomrule
 \end{tabular*}
 
@@ -42,7 +42,7 @@ At each probability, posterior uncertainty is summarized by the median
 marginal SD across 72 slopes and the median width of pointwise 95\%
 posterior quantile intervals across the 1,300 fitted or 990 forecast targets.
 Ratios are medians over the seven probabilities of these summaries
-relative to \(K_{\mathrm{fit}}=7\).
+relative to \(K_{\mathrm{fit}}=7\). The forecast interval width was not evaluated for \(K_{\mathrm{fit}}=73\).
 \end{minipage}
 \end{minipage}}
 \end{advisorrevision}

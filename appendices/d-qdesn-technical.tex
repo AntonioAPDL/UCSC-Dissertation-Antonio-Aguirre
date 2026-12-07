@@ -448,13 +448,13 @@ and lower posterior mean RMSE at every level in both periods
 \label{qdesn2026:app:grid-sensitivity}
 
 \begin{advisorrevision}
-We jointly fitted \(K_{\mathrm{fit}}=7,19,37\) quantiles using MQ--DESN
+We jointly fitted \(K_{\mathrm{fit}}=7,19,37,73\) quantiles using MQ--DESN
 under AL and VB on one regime-shift series, with the same 72-state DESN,
 prior hyperparameters, 1,300 fitting observations and 990 forecast targets.
 The grids are nested; all comparisons use the original seven evaluation
 levels (\(K_{\mathrm{eval}}=7\)) and common scoring weights.
-Quantile intervals use 126 VB slope draws with intercepts held at their
-fitted values. Fitted grids use isotonic projection; forecast quantiles
+Posterior quantile intervals use 126 VB slope draws with intercepts held
+at their fitted values. Fitted grids use isotonic projection; forecast quantiles
 integrate over 16 recursive paths per draw.
 \end{advisorrevision}
 
@@ -462,41 +462,40 @@ integrate over 16 recursive paths per draw.
 
 \clearpage
 \begin{advisorrevision}
-As shown in Table~\ref{qdesn2026:tab:supp-grid-sensitivity}, increasing
-\(K_{\mathrm{fit}}\) had little effect on forecast \(\aCRPS\), but fitted
-and forecast quantile RMSE increased. From 7 to
-37 fitted levels, the mean separation between the estimated 0.05 and
-0.95 quantiles decreased by 1.3\% in fitting and 3.4\% in forecasting,
-with the forecast reduction mainly above the median. These changes
-were smaller than the approximately 25\% reduction in median fitted
-quantile posterior interval widths.
+From seven to 73 fitted levels (Table~\ref{qdesn2026:tab:supp-grid-sensitivity}),
+fitted and forecast quantile RMSE rose by 34\% and 46\%, respectively,
+whereas both forecast \(\aCRPS\) scores changed by less than 0.4\%.
+The mean 0.05--0.95 quantile span narrowed by 1.3\% in fitting and 3.4\%
+in forecasting (mainly above the median), with little change beyond 37
+levels. By contrast, the median relative width of posterior intervals
+for fitted quantiles fell by 30\%.
 
-Median marginal slope standard deviations increased at all seven
-evaluation levels. With the feature vector and intercept fixed, the
-variance of the fitted linear predictor is
+Median marginal slope SDs at 73 levels exceeded those at seven levels
+at every evaluation probability, with a median ratio of 7.97.
+The two lowest probabilities had smaller medians at 73 than at 37.
+For fixed features and intercept, the fitted linear predictor variance is
 \[
 \operatorname{Var}_q(\tilde{\vect x}_t^\top\vect\beta_k)
 =\tilde{\vect x}_t^\top\boldsymbol{\Sigma}_{kk}\tilde{\vect x}_t,
 \]
 where \(\boldsymbol{\Sigma}_{kk}\) is the VB covariance of \(\vect\beta_k\).
-The covariance terms offset much of the contribution from the individual
-slope variances. At each evaluation level, the median ratio over fitting observations
-of the full to the diagonal-only predictor variance is below 0.06\%
-for \(K_{\mathrm{fit}}=19,37\), compared with 0.44--0.95\% for
-\(K_{\mathrm{fit}}=7\). Forecast interval widths changed little;
-forecast quantiles also integrate over recursively generated histories.
+Covariance terms offset the individual slope variances. At each
+probability, the median ratio over fitting observations of full to
+diagonal-only predictor variance was 0.44--0.95\% at seven levels,
+below 0.06\% at 19 and 37, and below 0.019\% at 73.
+Forecast interval widths were similar across the first three grids;
+forecast quantiles also integrate over recursive histories.
 
 CQR has \(r\) common slopes and MQ--DESN has \(rK_{\mathrm{fit}}\);
 both have \(K_{\mathrm{fit}}\) intercepts.
-\citet{qdesn-ZouYuan2008CompositeQR} account for the correlation between
+\citet{qdesn-ZouYuan2008CompositeQR} account for dependence among
 check-loss estimating functions for the same response in the asymptotic
 covariance of the common slope estimator. Increasing \(K_{\mathrm{fit}}\)
-adds loss contributions, not observations, and changes the MQ--DESN prior
-through new difference blocks. Narrower fitted intervals despite larger
-RMSE suggest possible excessive posterior concentration in this AL/VB
-experiment. Further work could assess calibration under the averaged
-loss \(\ell_G/K_{\mathrm{fit}}\) and difference priors that account
-for probability spacing.
+adds correlated loss contributions, not observations, and changes the
+prior through new difference blocks. Narrower fitted intervals despite
+larger RMSE suggest possible excessive posterior concentration in this
+AL/VB experiment. Further work could assess calibration under the
+averaged loss \(\ell_G/K_{\mathrm{fit}}\) and spacing-dependent difference priors.
 \end{advisorrevision}
 
 \clearpage

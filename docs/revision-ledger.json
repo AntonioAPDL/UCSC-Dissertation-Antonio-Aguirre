@@ -132,7 +132,7 @@
     {
       "path": "chapters/04-research-c.tex",
       "baseline_sha256": "0fd68d096d321bc1d3c1380bc40265355cf5220a8b1a60e3c3df6f5f4e756b2a",
-      "current_sha256": "32cc7b64d165b30d7bce358b692fba6ad709dfe7729c11a2f507870046f88e4b",
+      "current_sha256": "e19e74d1b1cbe2f811707d876c88bae51fe3abceff83e44756d5ba1339c66288",
       "state": "EDITED",
       "revision_ids": [
         "REV-GLOBAL-BIB-20260916",
@@ -160,7 +160,8 @@
         "REV-POSTDEFENSE-QDESN-RNNC-20261205",
         "REV-POSTDEFENSE-QDESN-RNNC-COMPARISON-20261205",
         "REV-POSTDEFENSE-QDESN-GRID-CQR-20261205",
-        "REV-POSTDEFENSE-QDESN-RNNC-ADVISOR-20261207"
+        "REV-POSTDEFENSE-QDESN-RNNC-ADVISOR-20261207",
+        "REV-POSTDEFENSE-QDESN-GRID-K73-20261207"
       ]
     },
     {
@@ -328,7 +329,7 @@
     {
       "path": "appendices/d-qdesn-technical.tex",
       "baseline_sha256": null,
-      "current_sha256": "fcab2f2ac5efa8fc9e1cde9928213488359a8cdfb45ec4d5a81d00771f43b30b",
+      "current_sha256": "ae276faa045b831878c5c9c9272c65c9033cb9489f391727dc1a0c785ade9af3",
       "state": "DERIVED_NEW",
       "derived_from": [
         "chapters/04-research-c.tex"
@@ -347,7 +348,8 @@
         "REV-POSTDEFENSE-QDESN-SPECIFICATIONS-20261204",
         "REV-POSTDEFENSE-QDESN-RNNC-COMPARISON-20261205",
         "REV-POSTDEFENSE-QDESN-GRID-CQR-20261205",
-        "REV-POSTDEFENSE-QDESN-RNNC-ADVISOR-20261207"
+        "REV-POSTDEFENSE-QDESN-RNNC-ADVISOR-20261207",
+        "REV-POSTDEFENSE-QDESN-GRID-K73-20261207"
       ]
     },
     {
@@ -745,14 +747,15 @@
     {
       "path": "tables/ch04-qdesn/mqdesn_grid_sensitivity_display.tex",
       "baseline_sha256": null,
-      "current_sha256": "8bd1df46197dd525fbaf286f81586a2ca4f56f873f1cbe85a296c797048dff57",
+      "current_sha256": "db13b4a96a2219eb79e5ce9305df28f106d993f91d381e8f5d89a7dbdd295b7c",
       "state": "DERIVED_NEW",
       "derived_from": [
         "source-manifest.json",
         "docs/claim-evidence.json"
       ],
       "revision_ids": [
-        "REV-POSTDEFENSE-QDESN-GRID-CQR-20261205"
+        "REV-POSTDEFENSE-QDESN-GRID-CQR-20261205",
+        "REV-POSTDEFENSE-QDESN-GRID-K73-20261207"
       ]
     }
   ],
@@ -1599,6 +1602,22 @@
       "summary": "Resolves the two RNNC advisor remarks from ae1c73a: distinguishes the scalar response and regional joint forecasting application, implied versus directly estimated quantiles, regularization and computation; identifies the R implementation and numerical tests reported by the author, with the software detail in Appendix D. The supplementary empirical comparison and nested-grid sensitivity results are unchanged.",
       "evidence": "CLM-QDESN-021; Klein, Smith and Nott (2023), DOI 10.1002/jae.2959, Sections 4--5 and 7, and arXiv:2010.01844v2 appendix; frozen R source attribution and author attestation of external MATLAB equivalence tests.",
       "validation": "Exact advisor intake at ae1c73a checked; comparison and numerical assets preserved; immutable specification-selection plan inspected; external MATLAB tests not independently rerun; integrated proof and checks in docs/VALIDATION.md."
+    },
+    {
+      "id": "REV-POSTDEFENSE-QDESN-GRID-K73-20261207",
+      "date": "2026-12-07",
+      "paths": [
+        "chapters/04-research-c.tex",
+        "appendices/d-qdesn-technical.tex",
+        "tables/ch04-qdesn/mqdesn_grid_sensitivity_display.tex",
+        "source-manifest.json",
+        "docs/claim-evidence.json",
+        "docs/appendix-essentiality-map.json",
+        "docs/display-ledger.json"
+      ],
+      "summary": "Integrates completed K_fit=73 into the existing common-grid AL/VB sensitivity with the same seven evaluation levels, updating quantified quantile recovery, score stability, reported spans and the fitted-uncertainty discussion. Forecast interval width for K73 remains unevaluated; prior investigations and RNNC comparison unchanged.",
+      "evidence": "CLM-QDESN-022, ART-QDESN-GRID-005, ART-QDESN-GRID-006, ART-QDESN-GRID-007, ART-QDESN-GRID-008; pinned final worker output and source manifests; deterministic saved-fit summaries and matched comparison.",
+      "validation": "Archived source hash reconciliation, common-grid table reproduction, saved-fit/posterior/covariance and canonical forecast path checks; integrated document proof and validation in docs/VALIDATION.md. No model refit or forecast replay."
     }
   ]
 }
