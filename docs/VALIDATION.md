@@ -1,5 +1,28 @@
 # Validation record
 
+## 2026-12-07 RNNC acknowledgment clarification
+
+The author-approved sentence is the only active manuscript change
+relative to `a683179`. Its existing bibliography key resolves to the
+published Klein et al. (2023) article. The original contribution
+paragraphs, general disclosure and responsibility statement remain
+unchanged. The current acknowledgment derivative hashes were
+refreshed in the revision ledger and the earlier MTI polish override;
+no historical baseline hash or chapter content was changed.
+
+All 74 tests and the full fast gate passed (9 sources, 68 evidence
+records, 110 cited keys, 209 active labels). Both blue and isolated
+black proofs have 208 US-Letter pages, identical extracted text,
+11 underfull notices, no overfull boxes, no missing characters,
+unresolved references/citations or blocking TeX diagnostics, 34
+embedded fonts and no Type 3 fonts. Page xiii was rendered and
+inspected; the new sentence is blue. Both proofs are untagged.
+
+- Blue proof: `build/postdefense-rnnc-acknowledgment-blue/main.pdf`
+  (SHA-256 `47af37f85040843882f2150008a6ed1db9d21556becfa18ffa8e9589e16230af`).
+- Black proof: `build/postdefense-rnnc-acknowledgment-black-source/build-final/main.pdf`
+  (SHA-256 `a9dacf671a5e48e4e8b7fdc9e8c3707d8d78ab2e95cf7c5fc4ff2b7e3cec02c2`).
+
 ## 2026-12-07 completed K73 pointwise forecast uncertainty
 
 The completed replay source is commit

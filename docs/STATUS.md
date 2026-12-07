@@ -1,5 +1,16 @@
 # Project status
 
+## 2026-12-07 RNNC acknowledgment clarification
+
+Added the author's approved sentence to the acknowledgment on page
+xiii, identifying AI assistance with numerical equivalence testing of
+our R implementation against the original MATLAB implementation
+provided as supplementary material by Klein et al. (2023). The
+existing disclosure and responsibility statement remain unchanged.
+The sentence is blue for review. No chapter, numerical result, table,
+figure or bibliography entry has changed. Both proofs retain 208
+pages; all 74 fast tests and validation gates pass.
+
 ## 2026-12-07 completed K73 forecast uncertainty replay
 
 The author-requested read-only monitoring ended when the K73 replay

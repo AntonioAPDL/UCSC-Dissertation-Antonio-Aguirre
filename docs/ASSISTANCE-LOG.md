@@ -1,5 +1,11 @@
 # Assistance log
 
+2026-12-07: AI assistance inserted the author's approved specific
+acknowledgment of assistance with RNNC numerical equivalence tests.
+The existing disclosure was retained. The author supplied the scope
+of those tests; they were not repeated in this edit. The compiled
+page and current derivative records were checked.
+
 2026-12-07: AI assistance monitored the author's completed K73
 forecast replay and verified the frozen source, canonical forecasts,
 all archived posterior score rows and pointwise interval endpoints

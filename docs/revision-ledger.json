@@ -46,7 +46,7 @@
     {
       "path": "frontmatter/acknowledgments.tex",
       "baseline_sha256": null,
-      "current_sha256": "8443cef7e82528d5120807dea9bc1b8d3c92ee2240fc4dc7c235deb2a5541e54",
+      "current_sha256": "d058f60d55758bbc48f7434110c09165a19b1ba3b7e22d889c9032caa83d884a",
       "state": "EDITED",
       "revision_ids": [
         "REV-ADVISOR-GLOBAL-20261109",
@@ -55,7 +55,8 @@
         "REV-FINAL-AUTHOR-STYLE-20261110",
         "REV-FINAL-VOICE-EXDQLM-MTI-20261110",
         "REV-CH05-MTI-ECM-GIBBS-20261111",
-        "REV-CH05-POSTMIGRATION-POLISH-20261112"
+        "REV-CH05-POSTMIGRATION-POLISH-20261112",
+        "REV-POSTDEFENSE-RNNC-ACKNOWLEDGMENT-20261207"
       ]
     },
     {
@@ -1637,6 +1638,16 @@
       "summary": "Completes K73 pointwise posterior forecast-quantile widths and interprets the contrasting effects at lower and upper quantile levels. The K73 frozen fitted model and all earlier numerical results are unchanged.",
       "evidence": "ART-QDESN-GRID-009; verified replay source and transfer inventory, exact archive comparison and type-8 interval endpoint verification.",
       "validation": "Source and replay hashes and archive equality verified; all 36 common-grid table values checked; manuscript proof and validation in docs/VALIDATION.md. No model refit or retuning."
+    },
+    {
+      "id": "REV-POSTDEFENSE-RNNC-ACKNOWLEDGMENT-20261207",
+      "date": "2026-12-07",
+      "paths": [
+        "frontmatter/acknowledgments.tex"
+      ],
+      "summary": "Adds the author-approved acknowledgement of AI assistance with numerical equivalence tests between our R RNNC implementation and the original MATLAB implementation accompanying Klein et al. (2023). The existing general disclosure and responsibility statement remain unchanged.",
+      "evidence": "Author-supplied scope of external equivalence tests; advisor request of December 7; existing article citation qdesn-KleinSmithNott2023RNNC and CLM-QDESN-021. No claim of new or independently repeated MATLAB tests.",
+      "validation": "Focused diff, local document proofs and fast validation recorded in docs/VALIDATION.md."
     }
   ]
 }
