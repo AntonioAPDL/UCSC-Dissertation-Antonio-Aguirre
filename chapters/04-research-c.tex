@@ -104,7 +104,9 @@ to vary across probability levels while sharing information through
 shrinkage of adjacent coefficient differences. Our regressions estimate
 response quantiles without bootstrap aggregation, a residual-quantile
 second stage, or post-fit calibration.
-\end{advisorrevision}
+\end{advisorrevision} 
+
+\color{red} Estan bien los dos parrafos, pero no enfatizan mucho cual es la diferencia/ventaja entre el metodo propuesto y el RNNC. Por ejemplo, computacionalmente deben ser distintos. Otra pregunta, el RNNC es para una variable de respuesta univariada o es multivariado? \color{black} 
 
 Quantile crossing has been addressed through monotone rearrangement and
 isotonic regression after estimation
@@ -803,7 +805,7 @@ its uncertainty interpretation.
 \begin{advisorrevision}
 We examined whether fitting additional quantiles improves existing quantile
 estimates or changes their posterior uncertainty. In a supplementary
-regime-shift experiment, we jointly fitted \(K_{\mathrm{fit}}=7,19,37\)
+regime-shift  experiment, we jointly fitted \(K_{\mathrm{fit}}=7,19,37\)
 levels using MQ--DESN under AL and VB, evaluating all fits at the original
 seven levels (\(K_{\mathrm{eval}}=7\)). Forecast \(\aCRPS\) changed
 little, while fitted and forecast quantile RMSE increased. The mean
@@ -821,6 +823,8 @@ but the quantile regressions recovered the generating forecast quantiles
 more accurately in this experiment. Appendix~\ref{qdesn2026:app:rnnc-comparison}
 presents the supplementary comparison of fitted and forecast quantiles.
 \end{advisorrevision}
+
+\color{red} To do this comparison with RNNC did you use their software? I see the appendix says independent R implementation, does that mean their code? If not what code? \color{black}
 
 \section{Application: streamflow quantile forecast correction}
 \label{qdesn2026:sec:data}
