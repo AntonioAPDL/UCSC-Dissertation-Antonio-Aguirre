@@ -1,5 +1,15 @@
 # Assistance log
 
+2026-12-07: AI assistance reviewed the published RNNC model and
+its regional forecasting construction, prepared the author-approved
+comparison and software clarification, and checked the source of the
+R implementation and publisher's supplementary code listing. The
+author supplied the statement about external numerical equivalence
+tests against MATLAB; these were not rerun by AI assistance. The
+two advisor remarks were resolved, the appendix wording compacted
+for pagination, and both review proofs checked. No research fitting,
+numerical results, figures, tables or references were changed.
+
 2026-12-05: AI assistance reconciled the five advisor comments on
 the river chapter with the author's approved responses, verified the
 covariate reminder and CRPSS interpretation, and updated the predictive

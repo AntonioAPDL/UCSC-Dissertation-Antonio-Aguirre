@@ -80,33 +80,35 @@ quantile sheets and calibrate the resulting intervals.
 
 \begin{advisorrevision}
 \citet{qdesn-KleinSmithNott2023RNNC} develop a recurrent neural network
-copula (RNNC) for intraday electricity-price forecasting by combining an
-implicit Gaussian copula induced by an ESN with a nonparametric estimate
-of the marginal response distribution. Conditional on a reservoir
-realization, RNNC uses a single set of regression coefficients with a
-Bayesian ridge prior. This provides a parsimonious representation of the
-predictive distribution, supporting marginal calibration and ordered
-quantile forecasts at arbitrary probability levels. Their forecasting
-procedure combines multiple reservoir realizations and uses posterior
-mean parameter estimates.
+copula (RNNC) to model the distribution of a scalar time series using an
+implicit Gaussian copula induced by a single-layer ESN and a nonparametric
+estimate of the marginal distribution. They apply their model to electricity
+prices in five regions, fitting each series separately using lagged prices
+from all regions and jointly simulating future prices. Conditional on a
+reservoir realization, RNNC uses a single vector of regression coefficients
+with a Gaussian ridge prior. Its conditional quantiles are obtained from a
+common Gaussian location--scale model on the transformed response scale,
+yielding ordered quantiles at arbitrary probability levels. In contrast, we
+estimate conditional quantiles directly under AL and exAL working likelihoods,
+without separately estimating the marginal distribution. MQ--DESN shares a
+multilayer reservoir across quantiles and allows the regression coefficients
+to vary across probability levels. Regularized horseshoe priors on the slopes
+at the first probability level and the differences between adjacent slope
+vectors allow for information sharing while retaining quantile-specific
+predictor effects, at the cost of estimating additional parameters.
 
-RNNC requires separate estimation of the marginal distribution and
-assumes Gaussian dependence on the transformed scale. Posterior
-uncertainty in the implied conditional quantiles can be assessed across
-posterior draws, while propagating uncertainty in the estimated marginal
-distribution requires additional procedures.
-
-We estimate conditional
-quantiles directly through Bayesian regression under AL and exAL working
-likelihoods. MQ--DESN uses a common DESN with quantile-specific regression
-coefficients and regularized horseshoe priors, allowing predictor effects
-to vary across probability levels while sharing information through
-shrinkage of adjacent coefficient differences. Our regressions estimate
-response quantiles without bootstrap aggregation, a residual-quantile
-second stage, or post-fit calibration.
-\end{advisorrevision} 
-
-\color{red} Estan bien los dos parrafos, pero no enfatizan mucho cual es la diferencia/ventaja entre el metodo propuesto y el RNNC. Por ejemplo, computacionalmente deben ser distintos. Otra pregunta, el RNNC es para una variable de respuesta univariada o es multivariado? \color{black} 
+Estimation in RNNC proceeds in two stages: nonparametric estimation of
+the marginal distribution, followed by Bayesian estimation of the copula
+parameters conditional on the estimated marginal. Posterior uncertainty
+in the implied conditional quantiles can be assessed through parameter
+draws, whereas propagating uncertainty in the estimated marginal
+distribution requires an additional procedure. RNNC uses MCMC for each
+reservoir realization and combines the resulting predictive distributions.
+Our inference and forecasts condition on a selected DESN realization,
+with sensitivity analyses conducted across alternative draws of the
+reservoir matrices. We develop both MCMC and VB procedures, the latter
+facilitating repeated model fits.
+\end{advisorrevision}
 
 Quantile crossing has been addressed through monotone rearrangement and
 isotonic regression after estimation
@@ -821,10 +823,9 @@ regime-shift mechanism, for which both the conditional location and scale
 vary over time. The models attained similar finite-grid forecast scores,
 but the quantile regressions recovered the generating forecast quantiles
 more accurately in this experiment. Appendix~\ref{qdesn2026:app:rnnc-comparison}
-presents the supplementary comparison of fitted and forecast quantiles.
+describes our R implementation of RNNC and presents the supplementary
+comparison of fitted and forecast quantiles.
 \end{advisorrevision}
-
-\color{red} To do this comparison with RNNC did you use their software? I see the appendix says independent R implementation, does that mean their code? If not what code? \color{black}
 
 \section{Application: streamflow quantile forecast correction}
 \label{qdesn2026:sec:data}

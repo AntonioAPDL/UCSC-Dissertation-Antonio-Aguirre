@@ -1,5 +1,33 @@
 # Project status
 
+## 2026-12-07 final RNNC advisor follow-up
+
+The two new advisor notes in `ae1c73a` (Update last revisions.) have
+been resolved on `post-defense/rnnc-advisor-final-20261207`. Section
+4.1 now compares RNNC's scalar-series distributional model and
+cross-region forecasting construction with direct conditional quantile
+regression. It clarifies the common transformed-distribution structure,
+ridge versus quantile-specific horseshoe regularization, separate
+marginal estimation and uncertainty, MCMC across RNNC reservoirs,
+and our MCMC/VB procedures conditional on a selected DESN realization
+with separate reservoir sensitivity analyses. The author-approved
+software clarification in Section 4.5 and Appendix D.3.1 identifies
+our R implementation, the published formulation and preprint appendix,
+and the numerical equivalence tests with MATLAB reported by the author.
+
+The five earlier river comments and all numerical results, study
+specifications, figures, tables and bibliography entries remain
+unchanged. Both new corrections are blue; the two red notes are absent.
+The validated proof remains 208 pages. Review the methodological
+comparison on printed pages 65--66, software pointer on page 86,
+and implementation description on page 162, followed by Table D.4
+and Figure D.1 on page 163. The K sensitivity results on pages
+164--165 are unchanged. All 74 tests and the full fast validation
+gate passed. No additional research analysis is required within the
+agreed scope. The combined review candidate is ready for the final
+GitHub/Overleaf handoff and advisor review; neither Overleaf
+synchronization nor final filing approval is asserted here.
+
 ## 2026-12-05 approved post-defense review handoff
 
 The author approved proceeding with the combined river and DESN

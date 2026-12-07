@@ -404,14 +404,16 @@ and predictive-score improvement are separate findings. \\
 \label{qdesn2026:app:rnnc-comparison}
 
 \begin{advisorrevision}
-We compared the four quantile regressions with RNNC on a separate
-regime-shift series with 1,300 fitting observations, 33 common rolling
-origins, and 30 horizons per origin, using the seven probability levels
-and score weights from the multiquantile study.
+We compared RNNC and the four quantile regressions on a separate
+regime-shift series: 1,300 fitting observations, 33 common rolling
+origins, 30 horizons per origin, and the seven levels and score weights
+of the multiquantile study.
 
-We fitted RNNC with an independent R implementation following
+We implemented RNNC in R following the formulation of
 \citet{qdesn-KleinSmithNott2023RNNC} and their preprint appendix
-\citep{qdesn-KleinSmithNott2021RNNCPreprint}. Selection by mean
+\citep{qdesn-KleinSmithNott2021RNNCPreprint}. We established numerical
+equivalence with the authors' MATLAB implementation through a series of
+numerical tests. Selection by mean
 DGP-integrated \(\aCRPS\) on separate series varied reservoir sizes,
 response lags, leak rates, spectral radii, and weight settings.
 Of 64 specifications compared on two series, 12 were compared on five.
@@ -431,11 +433,11 @@ of coefficients and prior variances across the RNNC reservoirs (two
 antithetic paths per reservoir). The intervals condition on the selected
 reservoirs and, for RNNC, the estimated marginal distribution.
 
-All four quantile regressions had slightly smaller DGP-integrated and
-realized \(\aCRPS\) than RNNC, with larger differences in quantile RMSE.
-Figure~\ref{qdesn2026:fig:supp-rnnc-quantile-rmse} compares RNNC with
-MQ--DESN under AL (the lowest DGP-integrated forecast score).
-MQ--DESN had lower posterior mean RMSE at every probability in both periods.
+All four quantile regressions had slightly lower DGP-integrated and
+realized \(\aCRPS\) and substantially lower quantile RMSE than RNNC.
+MQ--DESN under AL attained the lowest DGP-integrated forecast score
+and lower posterior mean RMSE at every level in both periods
+(Figure~\ref{qdesn2026:fig:supp-rnnc-quantile-rmse}).
 \end{advisorrevision}
 
 \input{tables/ch04-qdesn/rnnc_supplementary_score_display.tex}

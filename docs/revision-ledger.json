@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "recorded_at": "2026-12-05",
+  "recorded_at": "2026-12-07",
   "baseline": {
     "id": "manuscript-first-20260915",
     "integration_commit": "79dbb9cc8348d9cc0ece2f23d5ade33570275055",
@@ -132,7 +132,7 @@
     {
       "path": "chapters/04-research-c.tex",
       "baseline_sha256": "0fd68d096d321bc1d3c1380bc40265355cf5220a8b1a60e3c3df6f5f4e756b2a",
-      "current_sha256": "06b547065aec4edfc3063977b89630711d154a2cbabb5c3e9b7b375686f860c6",
+      "current_sha256": "32cc7b64d165b30d7bce358b692fba6ad709dfe7729c11a2f507870046f88e4b",
       "state": "EDITED",
       "revision_ids": [
         "REV-GLOBAL-BIB-20260916",
@@ -159,7 +159,8 @@
         "REV-POSTDEFENSE-QDESN-SENSITIVITY-20261204",
         "REV-POSTDEFENSE-QDESN-RNNC-20261205",
         "REV-POSTDEFENSE-QDESN-RNNC-COMPARISON-20261205",
-        "REV-POSTDEFENSE-QDESN-GRID-CQR-20261205"
+        "REV-POSTDEFENSE-QDESN-GRID-CQR-20261205",
+        "REV-POSTDEFENSE-QDESN-RNNC-ADVISOR-20261207"
       ]
     },
     {
@@ -327,7 +328,7 @@
     {
       "path": "appendices/d-qdesn-technical.tex",
       "baseline_sha256": null,
-      "current_sha256": "188ec24acef98374e33bee1a7d3b0de32e9ed5064c56abb2ca111b13508ca82b",
+      "current_sha256": "fcab2f2ac5efa8fc9e1cde9928213488359a8cdfb45ec4d5a81d00771f43b30b",
       "state": "DERIVED_NEW",
       "derived_from": [
         "chapters/04-research-c.tex"
@@ -345,7 +346,8 @@
         "REV-POSTDEFENSE-QDESN-SELECTION-20261204",
         "REV-POSTDEFENSE-QDESN-SPECIFICATIONS-20261204",
         "REV-POSTDEFENSE-QDESN-RNNC-COMPARISON-20261205",
-        "REV-POSTDEFENSE-QDESN-GRID-CQR-20261205"
+        "REV-POSTDEFENSE-QDESN-GRID-CQR-20261205",
+        "REV-POSTDEFENSE-QDESN-RNNC-ADVISOR-20261207"
       ]
     },
     {
@@ -1583,6 +1585,20 @@
       "summary": "Resolves five advisor comments: develops the seasonal lower- and upper-quantile motivation; gives a compact transfer-covariate reminder and cross-reference; removes repeated prospective MCMC sentences; explains CRPSS; and identifies the synthesized predictive quantiles shown in Figure 2.3. Existing blue revisions, full model specification, results and figure assets are retained.",
       "evidence": "Advisor-comment commit 8ed393919e04a455530477382728ec9a38ba9ffb; frozen Corrected-3 source c0bfccaa7cec698c016626ee30187f18a56d495c; CLM-ENV-012, CLM-ENV-013 and CLM-ENV-014; local author-approved integration plan.",
       "validation": "Fixed-source verification and figure hash check; structural, research, editorial, import and full-document build checks recorded in docs/VALIDATION.md."
+    },
+    {
+      "id": "REV-POSTDEFENSE-QDESN-RNNC-ADVISOR-20261207",
+      "date": "2026-12-07",
+      "paths": [
+        "chapters/04-research-c.tex",
+        "appendices/d-qdesn-technical.tex",
+        "source-manifest.json",
+        "docs/claim-evidence.json",
+        "docs/appendix-essentiality-map.json"
+      ],
+      "summary": "Resolves the two RNNC advisor remarks from ae1c73a: distinguishes the scalar response and regional joint forecasting application, implied versus directly estimated quantiles, regularization and computation; identifies the R implementation and numerical tests reported by the author, with the software detail in Appendix D. The supplementary empirical comparison and nested-grid sensitivity results are unchanged.",
+      "evidence": "CLM-QDESN-021; Klein, Smith and Nott (2023), DOI 10.1002/jae.2959, Sections 4--5 and 7, and arXiv:2010.01844v2 appendix; frozen R source attribution and author attestation of external MATLAB equivalence tests.",
+      "validation": "Exact advisor intake at ae1c73a checked; comparison and numerical assets preserved; immutable specification-selection plan inspected; external MATLAB tests not independently rerun; integrated proof and checks in docs/VALIDATION.md."
     }
   ]
 }

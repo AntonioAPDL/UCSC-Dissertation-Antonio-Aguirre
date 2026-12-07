@@ -1,5 +1,48 @@
 # Validation record
 
+## 2026-12-07 RNNC advisor follow-up
+
+The two December 6 red annotations in `ae1c73a` were resolved in
+the approved literature and software paragraphs. An independent
+scientific review checked the scalar-response formulation and
+regional joint forecast construction against Klein, Smith and Nott
+(2023), Sections 4--5, and confirmed the statistical and computational
+comparison. The publisher's supporting-information listing identifies
+the authors' MATLAB archive. The R implementation attribution is
+checked against the pinned research module and preprint appendix.
+The statement of numerical equivalence is based on the author's
+separate tests outside this server; these tests were not independently
+rerun. The additional claim record explicitly distinguishes the
+author attestation from the verified source attribution.
+
+Compared with `ae1c73a`, the only active manuscript changes are
+in Chapter 4 and Appendix D.3.1. The latter's surrounding prose was
+compacted to keep the comparison discussion on one page, preserving
+the experimental design and interpretation. Figure D.1, Table D.4,
+the grid-sensitivity Table D.5, all other numerical assets,
+Chapter 2 and bibliography are byte-identical. No simulations,
+model fits or new numerical calculations were performed.
+
+The full fast gate passed (74 tests, 9 sources, 62 evidence records,
+47 displays, 110 cited keys, 209 active labels, 20 visual records).
+The source-blob recheck requiring an explicit audit root was not
+rerun by this tier. Both blue and isolated black proofs have 208
+US-Letter pages, identical extracted layout text, 11 underfull
+notices, zero overfull boxes, no missing characters, unresolved
+citations or references, or blocking TeX diagnostics. Each contains
+34 embedded fonts, no Type 3 fonts. Printed pages 65--66, 86 and
+162--165 were rendered and checked; the appendix discussion fits
+on page 162 and the table and figure remain together on page 163.
+Blue revision markup is retained, and neither red annotation appears.
+The proofs are untagged; filing-stage accessibility remains separate.
+
+- Blue proof: `build/postdefense-rnnc-advisor-final-blue/main.pdf`
+  (SHA-256 `51f804d4e87096dd23a2387e6283edf84ffb505c5d07748a9898797a76d8a990`).
+- Black proof: `build/postdefense-rnnc-advisor-final-black-source/build-final/main.pdf`
+  (SHA-256 `98fdca6092ce3aefcf003d3cb1543fabde1d29033476ccac0cc2d9918478ffdf`).
+- Local reconciliation: `audit-inputs/post-defense-revisions/update_rnnc_advisor_records.py`
+  and the ignored comment-by-comment plan.
+
 ## 2026-12-05 integrated advisor responses and DESN checkpoint
 
 Merged the advisor-reviewed main (`8ed3939`) into the DESN revision

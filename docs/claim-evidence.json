@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "recorded_at": "2026-12-05",
+  "recorded_at": "2026-12-07",
   "evidence_scale": {
     "E0": "assertion only",
     "E1": "exact locator at an immutable snapshot",
@@ -826,6 +826,30 @@
       "verification_status": "Verified exact renderer semantics and byte identity of the frozen figure with the active thesis PDF asset (SHA-256 48fc5c19a82454783826f1750676c4461ec6e648f1d11fd44774dd8a76dba9eb).",
       "qualification": "The interval boundaries are synthesized predictive quantiles, not separately fitted 0.025 and 0.975 curves, parameter credible intervals, or a simultaneous trajectory band. No new figure or simulation was generated.",
       "dissertation_disposition": "Chapter 2 advisor-response clarification; existing analysis and results unchanged"
+    },
+    {
+      "id": "CLM-QDESN-021",
+      "classification": "definition_or_setup",
+      "claim": "The supplementary RNNC comparison uses an R implementation of the model formulation of Klein, Smith and Nott (2023) and their versioned preprint appendix.",
+      "source_id": "SRC-QDESN-LEGACY",
+      "commit": "f3746be1ea2d84b77df13dd67c4969a7bce6c082",
+      "snapshot_id": "SNAP-QDESN-RNNC-CALIBRATION-20261203",
+      "source_path": "docs/implementation_notes/joint_qdesn_regime_rnnc_calibration_v2_plan_20261203.md",
+      "locator": "Gates and interpretation: independent R reconstruction; compare Klein, Smith and Nott (2023), Sections 4--5, and arXiv:2010.01844v2 appendix, Algorithms 4--5.",
+      "evidence_level": "E1",
+      "verification_status": "Attribution documented in the frozen specification-selection plan. Related scientific model distinctions checked against the published paper.",
+      "qualification": "The R implementation is not established as a direct port of the published MATLAB code. The author's external equivalence tests are a separate author attestation; they were not independently rerun in the server audit. The illustrative supplementary comparison uses MCMC, not a matched VB timing experiment.",
+      "dissertation_disposition": "Chapter 4 literature comparison and supplementary comparison pointer; Appendix D, qdesn2026:app:rnnc-comparison.",
+      "literature": {
+        "citation_key": "qdesn-KleinSmithNott2023RNNC",
+        "doi": "10.1002/jae.2959",
+        "source_locator": "Sections 4--5 and 7; supporting information lists MATLAB code/data archive"
+      },
+      "author_attestation": {
+        "evidence_level": "E0",
+        "scope": "Author reports numerical equivalence tests with the authors' MATLAB implementation outside the server audit.",
+        "verification": "Author-supplied statement only; test quantities, tolerances and results are not independently established in this audit. No inference of identical implementation or complete empirical replication."
+      }
     }
   ]
 }

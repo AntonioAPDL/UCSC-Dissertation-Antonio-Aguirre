@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "recorded_at": "2026-12-05",
+  "recorded_at": "2026-12-07",
   "status": "SCIENTIFIC_INTEGRATION_COMPLETE_REUSE_REVIEW_PENDING",
   "lifecycle": {
     "research_audit": "COMPLETE",
@@ -936,6 +936,13 @@
       "result": "PASS",
       "evidence_level": "E2",
       "summary": "Compared all five annotations in the incoming advisor-comment commit 8ed393919e04a455530477382728ec9a38ba9ffb with the frozen Corrected-3 manuscript and forecast renderer. Verified the existing transfer covariate specification, CRPSS interpretation, and unchanged synthesized predictive-interval figure and endpoints. The seasonal motivation is contextual, not a claim of demonstrated seasonal source bias or operational use. No new models, predictions, figure generation, or literature entries."
+    },
+    {
+      "id": "RUN-QDESN-RNNC-ADVISOR-20261207-SOURCE-REVIEW",
+      "source_id": "SRC-QDESN-LEGACY",
+      "result": "PASS",
+      "evidence_level": "E2",
+      "summary": "Literature and implementation attribution reviewed for the two RNNC clarifications: Klein, Smith and Nott (2023), DOI 10.1002/jae.2959, Sections 4--5 and 7; their arXiv:2010.01844v2 appendix; and frozen supplementary comparison source notes. The author reports numerical equivalence tests with the MATLAB implementation; the external tests were not independently rerun in this audit. No change to the comparison design, calculations or results."
     }
   ]
 }
